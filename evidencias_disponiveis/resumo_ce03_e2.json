@@ -1,0 +1,19 @@
+{
+  "total": 18,
+  "por_status": {
+    "SIGABRT": 15,
+    "SIGSEGV": 2,
+    "FAIL": 1
+  },
+  "transicoes": {
+    "SIGABRT -> SIGABRT": 15,
+    "SIGSEGV -> SIGSEGV": 2,
+    "FAIL -> FAIL": 1
+  },
+  "novos_sucessos": 0,
+  "avisos_mypy_ausente": 0,
+  "tempo_acumulado_s": 83.604429,
+  "timeout_s": 60,
+  "modelos_alterados": 0,
+  "modelos_bem_sucedidos_reexecutados": 0
+}

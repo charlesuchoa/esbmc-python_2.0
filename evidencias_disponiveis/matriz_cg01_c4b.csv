@@ -1,0 +1,6 @@
+id,programa,funcao,resultado_original,resultado_mutante,excecao_original,excecao_mutante,propriedade_original,propriedade_mutante,erro_absoluto,erro_relativo_percentual,contraexemplo_reproduzido
+01,01_lei_de_ohm_circuito_cc.py,corrente,1.2557411817525387e+299,,,ZeroDivisionError,True,False,,,True
+02,02_divisor_de_tensao.py,divisor_sem_carga,0.9097525473071322,9.090247452692868,,,True,False,8.180494905385736,899.2000000000003,True
+03,03_associacao_resistores.py,serie,384.0000000000018,-384.0000000000018,,,True,False,768.0000000000036,200.0,True
+04,04_ponte_wheatstone.py,saida_ponte,0.0,5.0,,,True,False,5.0,,True
+05,05_rc_carga_descarga.py,tensao_carga,0.0,2.0,,,True,False,2.0,,True

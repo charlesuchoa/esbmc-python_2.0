@@ -1,0 +1,48 @@
+{
+  "python": {
+    "habilitado": true,
+    "comando": [
+      "python3",
+      "{arquivo}"
+    ],
+    "ambiente": {}
+  },
+  "esbmc": {
+    "habilitado": false,
+    "comando": [
+      "/CAMINHO/ESBMC",
+      "{arquivo}"
+    ],
+    "ambiente": {}
+  },
+  "crosshair": {
+    "habilitado": false,
+    "comando": [
+      "/home/USUARIO/mestrado/ambientes/crosshair/.venv/bin/crosshair",
+      "check",
+      "--analysis_kind=PEP316",
+      "{arquivo}"
+    ],
+    "ambiente": {}
+  },
+  "mopsa": {
+    "habilitado": false,
+    "comando": [
+      "/CAMINHO/MOPSA",
+      "{arquivo}"
+    ],
+    "ambiente": {}
+  },
+  "nagini": {
+    "habilitado": false,
+    "comando": [
+      "/home/USUARIO/mestrado/ambientes/nagini/.venv/bin/nagini",
+      "--verifier",
+      "silicon",
+      "{arquivo}"
+    ],
+    "ambiente": {
+      "JAVA_HOME": "/usr/lib/jvm/java-17-openjdk-amd64"
+    }
+  }
+}

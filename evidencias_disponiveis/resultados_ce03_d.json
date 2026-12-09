@@ -1,0 +1,847 @@
+[
+  {
+    "id": "P01",
+    "variante": "mutante",
+    "arquivo": "01_lei_de_ohm_circuito_cc.py",
+    "sha256": "03ca7a5327d63f0c3261f1df495b7849752c33e7b8eb4e1dea6ac7a34ea9320d",
+    "inicio_utc": "2026-12-08T19:19:27.473335+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.42260558099951595,
+    "rss_kib": "35040",
+    "status": "FAIL",
+    "chamadas": 111,
+    "contraexemplo": {
+      "entradas": [
+        1.0,
+        1.0
+      ],
+      "tipo": "ZeroDivisionError",
+      "mensagem": "float division by zero"
+    }
+  },
+  {
+    "id": "P01",
+    "variante": "original_referencia",
+    "arquivo": "01_lei_de_ohm_circuito_cc.py",
+    "sha256": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "inicio_utc": "2026-12-08T19:19:27.896776+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8631716330000927,
+    "rss_kib": "34272",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P02",
+    "variante": "mutante",
+    "arquivo": "02_divisor_de_tensao.py",
+    "sha256": "81ba192583c042bd88168871849d78ae45418dbe0f44fb74acb5bbe1f2386363",
+    "inicio_utc": "2026-12-08T19:19:28.760702+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.4292341549999037,
+    "rss_kib": "34788",
+    "status": "FAIL",
+    "chamadas": 111,
+    "contraexemplo": {
+      "entradas": [
+        0.0,
+        1000.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P02",
+    "variante": "original_referencia",
+    "arquivo": "02_divisor_de_tensao.py",
+    "sha256": "0d3d1f9f40eb64c955c5cdf3e084537f95f8141d819f1c3d4b65fbb9713b9d60",
+    "inicio_utc": "2026-12-08T19:19:29.191254+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8577480610001658,
+    "rss_kib": "34396",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P03",
+    "variante": "mutante",
+    "arquivo": "03_associacao_resistores.py",
+    "sha256": "e86d39689645ad1d2ed825b770e3dc44a9267bddc5a36ccefd66d978573e531c",
+    "inicio_utc": "2026-12-08T19:19:30.050181+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.4263123489999998,
+    "rss_kib": "35172",
+    "status": "FAIL",
+    "chamadas": 112,
+    "contraexemplo": {
+      "entradas": [
+        100.0,
+        100.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P03",
+    "variante": "original_referencia",
+    "arquivo": "03_associacao_resistores.py",
+    "sha256": "a1b3b7690027cdadf489c5e5854c4d227e61afffa66bb08ac1f4c6b06a953b39",
+    "inicio_utc": "2026-12-08T19:19:30.477297+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.875187040000128,
+    "rss_kib": "34276",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P04",
+    "variante": "mutante",
+    "arquivo": "04_ponte_wheatstone.py",
+    "sha256": "8b8dd0c718c1a624920b3f94d188e8d8c83c4de829f92578e60b0014d513ebc1",
+    "inicio_utc": "2026-12-08T19:19:31.353271+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.4441620889992919,
+    "rss_kib": "34912",
+    "status": "FAIL",
+    "chamadas": 110,
+    "contraexemplo": {
+      "entradas": [
+        100.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P04",
+    "variante": "original_referencia",
+    "arquivo": "04_ponte_wheatstone.py",
+    "sha256": "355f3b248412a430ba4a15ff305dece860c7d6fc7742e5cb7c126581b3fb14f0",
+    "inicio_utc": "2026-12-08T19:19:31.798415+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.7129818900002647,
+    "rss_kib": "33628",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P05",
+    "variante": "mutante",
+    "arquivo": "05_rc_carga_descarga.py",
+    "sha256": "64576b9b2e1e163fcc266ad6ce6c6697c093c0116f749a97a4b6174dcc8dad31",
+    "inicio_utc": "2026-12-08T19:19:32.512307+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.3804468540001835,
+    "rss_kib": "34272",
+    "status": "FAIL",
+    "chamadas": 95,
+    "contraexemplo": {
+      "entradas": [
+        1.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P05",
+    "variante": "original_referencia",
+    "arquivo": "05_rc_carga_descarga.py",
+    "sha256": "be5c798b0c0a416221d3c9afb228cdcfa266a351b769cc8026836a6ef394e943",
+    "inicio_utc": "2026-12-08T19:19:32.893537+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.6908228170004804,
+    "rss_kib": "33628",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P06",
+    "variante": "sem_mutacao",
+    "arquivo": "06_filtro_rc_passa_baixa.py",
+    "sha256": "ee5204165e029ae2e07d742a445d2591465cd95465692dbd24678fc8828df956",
+    "inicio_utc": "2026-12-08T19:19:33.585429+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8511766740002713,
+    "rss_kib": "34264",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P07",
+    "variante": "sem_mutacao",
+    "arquivo": "07_filtro_rc_passa_alta.py",
+    "sha256": "e773c64255b5bdae6eb44412a5ce45a57b7f874f510196c22be3c8adf67ccdbd",
+    "inicio_utc": "2026-12-08T19:19:34.437591+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8283876639998198,
+    "rss_kib": "34264",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P08",
+    "variante": "sem_mutacao",
+    "arquivo": "08_filtro_rl_passa_baixa.py",
+    "sha256": "a192498d5f11f1741e5c034f77c7a91772ef0e7ebb6d062e2347acfbeb131fd3",
+    "inicio_utc": "2026-12-08T19:19:35.266848+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8709567010000683,
+    "rss_kib": "34268",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P09",
+    "variante": "mutante",
+    "arquivo": "09_circuito_rl_transitorio.py",
+    "sha256": "b638e795f6f9200c987f9e03c7a17875ce32674a66d73fb419bfdc5463d6db09",
+    "inicio_utc": "2026-12-08T19:19:36.139157+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.37999915099953796,
+    "rss_kib": "34276",
+    "status": "FAIL",
+    "chamadas": 95,
+    "contraexemplo": {
+      "entradas": [
+        1.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P09",
+    "variante": "original_referencia",
+    "arquivo": "09_circuito_rl_transitorio.py",
+    "sha256": "cf1f688d007bc0a6cad17e1ecb04c23c96c2399c1ca15312fd33fabdcf811c62",
+    "inicio_utc": "2026-12-08T19:19:36.519978+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.6922740230002091,
+    "rss_kib": "33632",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P10",
+    "variante": "sem_mutacao",
+    "arquivo": "10_ressonancia_rlc.py",
+    "sha256": "22578e91b7d787048fd60e3ccae0ee16b05bb55ae785117353328f3bf2225ac4",
+    "inicio_utc": "2026-12-08T19:19:37.213616+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 1.4562246100003904,
+    "rss_kib": "34780",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P11",
+    "variante": "sem_mutacao",
+    "arquivo": "11_impedancia_complexa_ac.py",
+    "sha256": "d1fcb0eb03d2315af59c62e9bb341b5917a1d4daf069cbc66320aa660850b2b9",
+    "inicio_utc": "2026-12-08T19:19:38.671108+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 1.2072838939993744,
+    "rss_kib": "35548",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P12",
+    "variante": "mutante",
+    "arquivo": "12_potencia_ac_fp.py",
+    "sha256": "35823435887c771177e9aaffe965d7dbfe443ec43431c5ebf9418189e040454d",
+    "inicio_utc": "2026-12-08T19:19:39.879326+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.27723730799971236,
+    "rss_kib": "30692",
+    "status": "FAIL",
+    "chamadas": 13,
+    "contraexemplo": {
+      "entradas": [
+        0.5
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P12",
+    "variante": "original_referencia",
+    "arquivo": "12_potencia_ac_fp.py",
+    "sha256": "99483b2497c98d0c9531941752ee6fc4e7dadb45eae8d534db768df27a93f9fb",
+    "inicio_utc": "2026-12-08T19:19:40.157963+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.6820547309998801,
+    "rss_kib": "33632",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P13",
+    "variante": "sem_mutacao",
+    "arquivo": "13_correcao_fator_potencia.py",
+    "sha256": "96f987958e1cd2b67e245ae8881b49534d2d95300950d852d22260d2decc56c5",
+    "inicio_utc": "2026-12-08T19:19:40.841866+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.9864006170000721,
+    "rss_kib": "34652",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P14",
+    "variante": "sem_mutacao",
+    "arquivo": "14_sistema_trifasico_equilibrado.py",
+    "sha256": "348f3693b0887f442194544b8d63cfba751f9523c1e5880ddf79a2903524ad00",
+    "inicio_utc": "2026-12-08T19:19:41.829354+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.6846875700002784,
+    "rss_kib": "33624",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P15",
+    "variante": "mutante",
+    "arquivo": "15_transformador_ideal.py",
+    "sha256": "3926d17e7398e6b5e86b862847d54738d9f81e0ed25aa4d07b65505d936319c1",
+    "inicio_utc": "2026-12-08T19:19:42.515412+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.3913801750004495,
+    "rss_kib": "35048",
+    "status": "FAIL",
+    "chamadas": 110,
+    "contraexemplo": {
+      "entradas": [
+        110.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P15",
+    "variante": "original_referencia",
+    "arquivo": "15_transformador_ideal.py",
+    "sha256": "7b6971fc13c74f29b3f88663550e8e086f39cbf66ac94eecb11ad14adf4dc056",
+    "inicio_utc": "2026-12-08T19:19:42.907828+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.6698377820002861,
+    "rss_kib": "33536",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P16",
+    "variante": "sem_mutacao",
+    "arquivo": "16_transformador_regulacao.py",
+    "sha256": "fdaa51af5b00cd74302a17bd62b14696716c0bd235f5471d14380075a47df6b0",
+    "inicio_utc": "2026-12-08T19:19:43.579160+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8989942110001721,
+    "rss_kib": "34136",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P17",
+    "variante": "sem_mutacao",
+    "arquivo": "17_motor_cc_modelo.py",
+    "sha256": "617f9adbd1522d239e0d22aa89833eb9193434aee95e1262a4b0001bcdcba5ce",
+    "inicio_utc": "2026-12-08T19:19:44.479143+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.9829734430004464,
+    "rss_kib": "34268",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P18",
+    "variante": "mutante",
+    "arquivo": "18_motor_inducao_escorregamento.py",
+    "sha256": "f453dbd54988f964b0e669f9e26a6de916726bb2a3195d8f46bbe65a8df565f7",
+    "inicio_utc": "2026-12-08T19:19:45.463546+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.3894072069997492,
+    "rss_kib": "33920",
+    "status": "FAIL",
+    "chamadas": 90,
+    "contraexemplo": {
+      "entradas": [
+        1500
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P18",
+    "variante": "original_referencia",
+    "arquivo": "18_motor_inducao_escorregamento.py",
+    "sha256": "de1c047d23e200082639c452816faf4f976830f9d43d73f29c0ed052db6ce20c",
+    "inicio_utc": "2026-12-08T19:19:45.854743+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.41335465099928115,
+    "rss_kib": "31104",
+    "status": "PASS",
+    "chamadas": 300,
+    "contraexemplo": null
+  },
+  {
+    "id": "P19",
+    "variante": "sem_mutacao",
+    "arquivo": "19_partida_motor_corrente.py",
+    "sha256": "1787b3a8b309e9c81b82490ca46c82decffc28147110f6ec07c0d87c0e7189b3",
+    "inicio_utc": "2026-12-08T19:19:46.270054+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8735489259997848,
+    "rss_kib": "34264",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P20",
+    "variante": "sem_mutacao",
+    "arquivo": "20_retificador_meia_onda.py",
+    "sha256": "6086febf3401b7dfc1bcee3b1befa0e30a7819965fcb9b3a29bb918ffbf8c6a3",
+    "inicio_utc": "2026-12-08T19:19:47.144903+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.6839427519998935,
+    "rss_kib": "33632",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P21",
+    "variante": "sem_mutacao",
+    "arquivo": "21_retificador_onda_completa.py",
+    "sha256": "e40b8de0cf549789648e704e8ca956c03974f21ace612eab82adcf1105cdab0a",
+    "inicio_utc": "2026-12-08T19:19:47.830490+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.4158555129997694,
+    "rss_kib": "34776",
+    "status": "FAIL",
+    "chamadas": 104,
+    "contraexemplo": {
+      "entradas": [
+        0.0,
+        1.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P22",
+    "variante": "mutante",
+    "arquivo": "22_regulador_zener.py",
+    "sha256": "cb8d49becb87a83e8b33b1459f709f4d62eedece73ca2995ce944b698ebd0e37",
+    "inicio_utc": "2026-12-08T19:19:48.247961+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.4070614039992506,
+    "rss_kib": "35200",
+    "status": "FAIL",
+    "chamadas": 110,
+    "contraexemplo": {
+      "entradas": [
+        200.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P22",
+    "variante": "original_referencia",
+    "arquivo": "22_regulador_zener.py",
+    "sha256": "177e0468993a9a56fe8dae563357c0a359a53db9da20ea07c4cafc21775d97fa",
+    "inicio_utc": "2026-12-08T19:19:48.656644+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.6869240739997622,
+    "rss_kib": "33664",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P23",
+    "variante": "sem_mutacao",
+    "arquivo": "23_transistor_bjt_polarizacao.py",
+    "sha256": "1be0b807ab3e38c51ff59694c98ab258c17d62284cc617fd0ad7481a901cbcf2",
+    "inicio_utc": "2026-12-08T19:19:49.344693+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.2913436310000179,
+    "rss_kib": "30560",
+    "status": "FAIL",
+    "chamadas": 12,
+    "contraexemplo": {
+      "entradas": [
+        1000.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P24",
+    "variante": "sem_mutacao",
+    "arquivo": "24_mosfet_chaveamento.py",
+    "sha256": "d4d272979db0c87bb0b5c8ef0442463f8d97e4273923694fca0635feba527069",
+    "inicio_utc": "2026-12-08T19:19:49.637236+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8822102929998437,
+    "rss_kib": "34400",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P25",
+    "variante": "mutante",
+    "arquivo": "25_amplificador_operacional_inversor.py",
+    "sha256": "eecba172d532086e687180790fba48a19e05a6aedb8bc6ad3426d547bdc8b854",
+    "inicio_utc": "2026-12-08T19:19:50.521100+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.4317494759998226,
+    "rss_kib": "35200",
+    "status": "FAIL",
+    "chamadas": 110,
+    "contraexemplo": {
+      "entradas": [
+        1000.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P25",
+    "variante": "original_referencia",
+    "arquivo": "25_amplificador_operacional_inversor.py",
+    "sha256": "bd02c56a260711e28dc5b34f580410be06735cb101f00a949bb186e2ae16d83a",
+    "inicio_utc": "2026-12-08T19:19:50.954539+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.7102750400008517,
+    "rss_kib": "33664",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P26",
+    "variante": "sem_mutacao",
+    "arquivo": "26_amplificador_operacional_nao_inversor.py",
+    "sha256": "21a866c1ef816d1a002634f46d865e9851aea02224dbbca4bfab4c54dac8a8a7",
+    "inicio_utc": "2026-12-08T19:19:51.666487+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8875479850003103,
+    "rss_kib": "34272",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P27",
+    "variante": "sem_mutacao",
+    "arquivo": "27_diodo_equacao_shockley.py",
+    "sha256": "78e518edd18e47b32df6856864a30a9baca0afa6843f8336d7ec9d3ef835b40b",
+    "inicio_utc": "2026-12-08T19:19:52.555330+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8480070420000629,
+    "rss_kib": "34268",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P28",
+    "variante": "mutante",
+    "arquivo": "28_adc_quantizacao.py",
+    "sha256": "606d25ecbe4fb5b4de8551b981d9caed273605961a73b3f975215e735ba4f73e",
+    "inicio_utc": "2026-12-08T19:19:53.405008+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.2874918120005532,
+    "rss_kib": "30592",
+    "status": "FAIL",
+    "chamadas": 16,
+    "contraexemplo": {
+      "entradas": [
+        4.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P28",
+    "variante": "original_referencia",
+    "arquivo": "28_adc_quantizacao.py",
+    "sha256": "07ec15576004b70dd1e1cdecf331518c168f5ba5ac6788acdbeacc043aba3e79",
+    "inicio_utc": "2026-12-08T19:19:53.693753+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.6919191849992785,
+    "rss_kib": "33664",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P29",
+    "variante": "sem_mutacao",
+    "arquivo": "29_dac_pwm_media.py",
+    "sha256": "9f412f1ed67056354d5cd830afe948e5e5689fe42102c51289dc7ab3cf50f143",
+    "inicio_utc": "2026-12-08T19:19:54.387492+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.994751592999819,
+    "rss_kib": "34272",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P30",
+    "variante": "sem_mutacao",
+    "arquivo": "30_amostragem_aliasing.py",
+    "sha256": "97a4c15c1391f079f5651e20afd88536210d2612339e950ee19b26194aa46063",
+    "inicio_utc": "2026-12-08T19:19:55.383564+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.868033910000122,
+    "rss_kib": "34272",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P31",
+    "variante": "mutante",
+    "arquivo": "31_estimador_rms.py",
+    "sha256": "f582950ddf8e3e63447f298af9876f74fbf7f78dc269c2bad667e2455b6c50fc",
+    "inicio_utc": "2026-12-08T19:19:56.253479+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 2.536108346999754,
+    "rss_kib": "88960",
+    "status": "FAIL",
+    "chamadas": 1204,
+    "contraexemplo": {
+      "entradas": [
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P31",
+    "variante": "original_referencia",
+    "arquivo": "31_estimador_rms.py",
+    "sha256": "92f46b63cb6ad8a6930a879cba583cae5a348a5253bd42563817f299f4fb0a62",
+    "inicio_utc": "2026-12-08T19:19:58.791800+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8606561699998565,
+    "rss_kib": "35584",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P32",
+    "variante": "sem_mutacao",
+    "arquivo": "32_thd_harmonicos.py",
+    "sha256": "c3b1fb76d55cee3d805a0f9b5aa215c996f17e27d777de6d4af81936652d560c",
+    "inicio_utc": "2026-12-08T19:19:59.654348+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.9098282369996014,
+    "rss_kib": "34268",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P33",
+    "variante": "sem_mutacao",
+    "arquivo": "33_queda_tensao_cabo.py",
+    "sha256": "48adc94f01b342424d9e96eda0a93bc52183fadd1c614b9a9e8ef095bf29cde3",
+    "inicio_utc": "2026-12-08T19:20:00.566017+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8736001770002986,
+    "rss_kib": "34532",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P34",
+    "variante": "sem_mutacao",
+    "arquivo": "34_curto_circuito_simples.py",
+    "sha256": "bc96ff911ee71ddca529e50ff433872053a8f50c991f104723295d987002f414",
+    "inicio_utc": "2026-12-08T19:20:01.441498+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.9266556849997869,
+    "rss_kib": "34780",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P35",
+    "variante": "mutante",
+    "arquivo": "35_protecao_sobrecorrente.py",
+    "sha256": "91147a1735421d91a30882f284bf5cb4a68d428cf500e93674e704354ed3df33",
+    "inicio_utc": "2026-12-08T19:20:02.369478+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.38300821199936763,
+    "rss_kib": "34528",
+    "status": "FAIL",
+    "chamadas": 95,
+    "contraexemplo": {
+      "entradas": [
+        1.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P35",
+    "variante": "original_referencia",
+    "arquivo": "35_protecao_sobrecorrente.py",
+    "sha256": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "inicio_utc": "2026-12-08T19:20:02.754378+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.667746397000883,
+    "rss_kib": "33664",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P36",
+    "variante": "sem_mutacao",
+    "arquivo": "36_fluxo_potencia_duas_barras.py",
+    "sha256": "86c8dadaaaadf694bcfcb59ec7b569e37df22ed50e5b34d5fb6ce0e71f285715",
+    "inicio_utc": "2026-12-08T19:20:03.424043+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8346585539993612,
+    "rss_kib": "34272",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P37",
+    "variante": "sem_mutacao",
+    "arquivo": "37_painel_solar_modelo.py",
+    "sha256": "13eeede1be68309c8379f36a07a76148750de63aa4d86f485cc4ee348fbb8e7f",
+    "inicio_utc": "2026-12-08T19:20:04.260234+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8501649310001085,
+    "rss_kib": "34268",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P38",
+    "variante": "mutante",
+    "arquivo": "38_bateria_soc.py",
+    "sha256": "7957ead212071a0113afa6995c3176f349b32925dbe8f7007b7c6d97b96bf17f",
+    "inicio_utc": "2026-12-08T19:20:05.112407+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.4175581429999511,
+    "rss_kib": "35584",
+    "status": "FAIL",
+    "chamadas": 111,
+    "contraexemplo": {
+      "entradas": [
+        0.0,
+        1.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P38",
+    "variante": "original_referencia",
+    "arquivo": "38_bateria_soc.py",
+    "sha256": "b3776547ac4ab0ea9e9169e3a9ad2f84287135e62e400df7d4f1a199e90b7fee",
+    "inicio_utc": "2026-12-08T19:20:05.531831+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8456035159997555,
+    "rss_kib": "34304",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P39",
+    "variante": "mutante",
+    "arquivo": "39_mppt_perturba_observa.py",
+    "sha256": "2a0275234eee58b8f422a370fcef863a5dde1e5188bc58526c5db87ca16a16c3",
+    "inicio_utc": "2026-12-08T19:20:06.378970+00:00",
+    "codigo_saida": 1,
+    "duracao_s": 0.42988180499924056,
+    "rss_kib": "35552",
+    "status": "FAIL",
+    "chamadas": 112,
+    "contraexemplo": {
+      "entradas": [
+        10.0,
+        0.0
+      ],
+      "tipo": "AssertionError",
+      "mensagem": "Propriedade violada"
+    }
+  },
+  {
+    "id": "P39",
+    "variante": "original_referencia",
+    "arquivo": "39_mppt_perturba_observa.py",
+    "sha256": "5fe51c3d0f4983b660b21060e00b4b3a5516cbb54f1a5847ea6e5240440722ae",
+    "inicio_utc": "2026-12-08T19:20:06.810840+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 0.8785156819994882,
+    "rss_kib": "34304",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  },
+  {
+    "id": "P40",
+    "variante": "sem_mutacao",
+    "arquivo": "40_inversor_pwm_trifasico.py",
+    "sha256": "7f141dc17e46e651eb29b5f428c2771692277f12bc7885172612d38a6d23289e",
+    "inicio_utc": "2026-12-08T19:20:07.691343+00:00",
+    "codigo_saida": 0,
+    "duracao_s": 1.017068295000172,
+    "rss_kib": "34264",
+    "status": "PASS",
+    "chamadas": 1000,
+    "contraexemplo": null
+  }
+]

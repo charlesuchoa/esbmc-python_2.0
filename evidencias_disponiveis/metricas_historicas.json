@@ -1,0 +1,387 @@
+[
+  {
+    "id": "31",
+    "arquivo": "resultados/esbmc/instrumentados/31/dominio/c4/metricas_composicionais.csv",
+    "linha": 2,
+    "dados": {
+      "experimento;obrigacao;resultado;tempo_real_s;tempo_z3_s;tempo_bmc_s;memoria_max_kib": "P31-C2A;Multiplicacao;VERIFICATION_SUCCESSFUL;8.06;4.476;4.486;167812"
+    }
+  },
+  {
+    "id": "31",
+    "arquivo": "resultados/esbmc/instrumentados/31/dominio/c4/metricas_composicionais.csv",
+    "linha": 3,
+    "dados": {
+      "experimento;obrigacao;resultado;tempo_real_s;tempo_z3_s;tempo_bmc_s;memoria_max_kib": "P31-C3A;Primeira acumulacao;VERIFICATION_SUCCESSFUL;3.57;0.003;0.013;151808"
+    }
+  },
+  {
+    "id": "31",
+    "arquivo": "resultados/esbmc/instrumentados/31/dominio/c4/metricas_composicionais.csv",
+    "linha": 4,
+    "dados": {
+      "experimento;obrigacao;resultado;tempo_real_s;tempo_z3_s;tempo_bmc_s;memoria_max_kib": "P31-C3B;Segunda acumulacao;VERIFICATION_SUCCESSFUL;3.76;0.209;0.219;156800"
+    }
+  },
+  {
+    "id": "31",
+    "arquivo": "resultados/esbmc/instrumentados/31/dominio/c4/metricas_composicionais.csv",
+    "linha": 5,
+    "dados": {
+      "experimento;obrigacao;resultado;tempo_real_s;tempo_z3_s;tempo_bmc_s;memoria_max_kib": "P31-C3C;Terceira acumulacao;VERIFICATION_SUCCESSFUL;3.75;0.193;0.203;156928"
+    }
+  },
+  {
+    "id": "31",
+    "arquivo": "resultados/esbmc/instrumentados/31/dominio/c4/metricas_composicionais.csv",
+    "linha": 6,
+    "dados": {
+      "experimento;obrigacao;resultado;tempo_real_s;tempo_z3_s;tempo_bmc_s;memoria_max_kib": "P31-C2B;Quarta acumulacao;VERIFICATION_SUCCESSFUL;3.71;0.167;0.176;156544"
+    }
+  },
+  {
+    "id": "31",
+    "arquivo": "resultados/esbmc/instrumentados/31/dominio/c4/metricas_composicionais.csv",
+    "linha": 7,
+    "dados": {
+      "experimento;obrigacao;resultado;tempo_real_s;tempo_z3_s;tempo_bmc_s;memoria_max_kib": "P31-C2C;Divisao final;VERIFICATION_SUCCESSFUL;7.32;3.776;3.786;167588"
+    }
+  },
+  {
+    "id": "35",
+    "arquivo": "resultados/esbmc/instrumentados/35/metricas_p35.csv",
+    "linha": 2,
+    "dados": {
+      "programa": "P35",
+      "versao": "original",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "exit_code": "0",
+      "tempo_real_s": "3.56",
+      "tempo_usuario_s": "3.42",
+      "tempo_sistema_s": "0.13",
+      "memoria_max_kib": "148992",
+      "memoria_max_mib": "145.500000",
+      "goto_criacao_s": "3.418",
+      "goto_processamento_s": "0.018",
+      "symex_s": "0.001",
+      "atribuicoes_geradas": "82",
+      "atribuicoes_removidas": "73",
+      "atribuicoes_restantes": "9",
+      "slicing_percentual": "89.024390",
+      "vcc_geradas": "1",
+      "vcc_restantes": "1",
+      "encoding_s": "0.001",
+      "solver_s": "0.000"
+    }
+  },
+  {
+    "id": "35",
+    "arquivo": "resultados/esbmc/instrumentados/35/metricas_p35.csv",
+    "linha": 3,
+    "dados": {
+      "programa": "P35",
+      "versao": "mutante",
+      "classificacao": "VERIFICATION_FAILED",
+      "exit_code": "1",
+      "tempo_real_s": "3.56",
+      "tempo_usuario_s": "3.42",
+      "tempo_sistema_s": "0.13",
+      "memoria_max_kib": "152064",
+      "memoria_max_mib": "148.500000",
+      "goto_criacao_s": "3.414",
+      "goto_processamento_s": "0.019",
+      "symex_s": "0.002",
+      "atribuicoes_geradas": "82",
+      "atribuicoes_removidas": "73",
+      "atribuicoes_restantes": "9",
+      "slicing_percentual": "89.024390",
+      "vcc_geradas": "1",
+      "vcc_restantes": "1",
+      "encoding_s": "0.000",
+      "solver_s": "0.004"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/consolidacao/metricas_p38.csv",
+    "linha": 2,
+    "dados": {
+      "experimento;modelo;classificacao;exit_code;tempo_real_s;tempo_usuario_s;tempo_sistema_s;memoria_max_kib;incluido_comparacao_formal": "P38-C;ORIGINAL_INICIAL;SIGSEGV;139;4.65;3.35;0.13;124544;NAO"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/consolidacao/metricas_p38.csv",
+    "linha": 3,
+    "dados": {
+      "experimento;modelo;classificacao;exit_code;tempo_real_s;tempo_usuario_s;tempo_sistema_s;memoria_max_kib;incluido_comparacao_formal": "P38-C3;ORIGINAL_C2;VERIFICATION_SUCCESSFUL;0;22.83;22.59;0.22;322004;SIM"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/consolidacao/metricas_p38.csv",
+    "linha": 4,
+    "dados": {
+      "experimento;modelo;classificacao;exit_code;tempo_real_s;tempo_usuario_s;tempo_sistema_s;memoria_max_kib;incluido_comparacao_formal": "P38-D;MUTANTE_C2;VERIFICATION_FAILED;1;13.99;13.75;0.24;320456;SIM"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/dominio/diagnosticos/p38_c1/resumo_diagnosticos.csv",
+    "linha": 2,
+    "dados": {
+      "diagnostico;exit_code;classificacao;tempo_real;memoria_max_kib;goto_concluido;solver_acionado": "P38-C1A;0;VERIFICATION_SUCCESSFUL;3.57;151680;SIM;SIM"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/dominio/diagnosticos/p38_c1/resumo_diagnosticos.csv",
+    "linha": 3,
+    "dados": {
+      "diagnostico;exit_code;classificacao;tempo_real;memoria_max_kib;goto_concluido;solver_acionado": "P38-C1B;0;VERIFICATION_SUCCESSFUL;7.39;284464;SIM;SIM"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/dominio/diagnosticos/p38_c1/resumo_diagnosticos.csv",
+    "linha": 4,
+    "dados": {
+      "diagnostico;exit_code;classificacao;tempo_real;memoria_max_kib;goto_concluido;solver_acionado": "P38-C1C;0;VERIFICATION_SUCCESSFUL;13.06;309912;SIM;SIM"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/dominio/diagnosticos/p38_c1/resumo_diagnosticos.csv",
+    "linha": 5,
+    "dados": {
+      "diagnostico;exit_code;classificacao;tempo_real;memoria_max_kib;goto_concluido;solver_acionado": "P38-C1D;0;VERIFICATION_SUCCESSFUL;4.68;157952;SIM;SIM"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/dominio/diagnosticos/p38_c1/resumo_diagnosticos.csv",
+    "linha": 6,
+    "dados": {
+      "diagnostico;exit_code;classificacao;tempo_real;memoria_max_kib;goto_concluido;solver_acionado": "P38-C1E;0;VERIFICATION_SUCCESSFUL;22.83;322464;SIM;SIM"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/dominio/diagnosticos/p38_c1/resumo_diagnosticos.csv",
+    "linha": 7,
+    "dados": {
+      "diagnostico;exit_code;classificacao;tempo_real;memoria_max_kib;goto_concluido;solver_acionado": "P38-C1F;139;SIGSEGV;4.59;124672;NAO;NAO"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/dominio/diagnosticos/p38_c1/resumo_diagnosticos.csv",
+    "linha": 8,
+    "dados": {
+      "diagnostico;exit_code;classificacao;tempo_real;memoria_max_kib;goto_concluido;solver_acionado": "P38-C1G;139;SIGSEGV;4.58;124672;NAO;NAO"
+    }
+  },
+  {
+    "id": "38",
+    "arquivo": "resultados/esbmc/instrumentados/38/dominio/diagnosticos/p38_c1/resumo_diagnosticos.csv",
+    "linha": 9,
+    "dados": {
+      "diagnostico;exit_code;classificacao;tempo_real;memoria_max_kib;goto_concluido;solver_acionado": "P38-C1H;0;VERIFICATION_SUCCESSFUL;22.70;322016;SIM;SIM"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/consolidacao/metricas_p39.csv",
+    "linha": 2,
+    "dados": {
+      "experimento": "P39-C",
+      "modelo": "ORIGINAL_INICIAL",
+      "classificacao": "SIGSEGV",
+      "exit_code": "139",
+      "tempo_real_s": "4.61",
+      "tempo_usuario_s": "3.33",
+      "tempo_sistema_s": "0.12",
+      "memoria_max_kib": "124544",
+      "goto_criacao_s": "",
+      "goto_processamento_s": "",
+      "symex_s": "",
+      "atribuicoes": "",
+      "atribuicoes_removidas": "",
+      "vcc_geradas": "",
+      "vcc_restantes": "",
+      "solver_s": "",
+      "comparacao_definitiva": "NAO",
+      "origem_evidencia": "resultados/esbmc/instrumentados/39/dominio/original"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/consolidacao/metricas_p39.csv",
+    "linha": 3,
+    "dados": {
+      "experimento": "P39-C3",
+      "modelo": "ORIGINAL_C2",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "exit_code": "0",
+      "tempo_real_s": "16.22",
+      "tempo_usuario_s": "16.06",
+      "tempo_sistema_s": "0.15",
+      "memoria_max_kib": "167776",
+      "goto_criacao_s": "3.439",
+      "goto_processamento_s": "0.019",
+      "symex_s": "0.003",
+      "atribuicoes": "123",
+      "atribuicoes_removidas": "88",
+      "vcc_geradas": "1",
+      "vcc_restantes": "1",
+      "solver_s": "12.631",
+      "comparacao_definitiva": "SIM",
+      "origem_evidencia": "resultados/esbmc/instrumentados/39/dominio/c2/original"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/consolidacao/metricas_p39.csv",
+    "linha": 4,
+    "dados": {
+      "experimento": "P39-D",
+      "modelo": "MUTANTE_C2",
+      "classificacao": "VERIFICATION_FAILED",
+      "exit_code": "1",
+      "tempo_real_s": "3.98",
+      "tempo_usuario_s": "3.84",
+      "tempo_sistema_s": "0.13",
+      "memoria_max_kib": "163428",
+      "goto_criacao_s": "3.471",
+      "goto_processamento_s": "0.019",
+      "symex_s": "0.003",
+      "atribuicoes": "123",
+      "atribuicoes_removidas": "88",
+      "vcc_geradas": "1",
+      "vcc_restantes": "1",
+      "solver_s": "0.362",
+      "comparacao_definitiva": "SIM",
+      "origem_evidencia": "resultados/esbmc/instrumentados/39/dominio/c2/mutante"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 2,
+    "dados": {
+      "diagnostico": "P39-C1A",
+      "exit_code": "0",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "tempo_real_s": "3.57",
+      "memoria_max_kib": "150912"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 3,
+    "dados": {
+      "diagnostico": "P39-C1B",
+      "exit_code": "0",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "tempo_real_s": "12.64",
+      "memoria_max_kib": "160880"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 4,
+    "dados": {
+      "diagnostico": "P39-C1C",
+      "exit_code": "0",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "tempo_real_s": "5.70",
+      "memoria_max_kib": "158208"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 5,
+    "dados": {
+      "diagnostico": "P39-C1D",
+      "exit_code": "0",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "tempo_real_s": "18.96",
+      "memoria_max_kib": "169088"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 6,
+    "dados": {
+      "diagnostico": "P39-C1E",
+      "exit_code": "0",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "tempo_real_s": "16.03",
+      "memoria_max_kib": "167344"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 7,
+    "dados": {
+      "diagnostico": "P39-C1F",
+      "exit_code": "0",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "tempo_real_s": "3.55",
+      "memoria_max_kib": "129852"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 8,
+    "dados": {
+      "diagnostico": "P39-C1G",
+      "exit_code": "139",
+      "classificacao": "SIGSEGV",
+      "tempo_real_s": "4.63",
+      "memoria_max_kib": "124672"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 9,
+    "dados": {
+      "diagnostico": "P39-C1H",
+      "exit_code": "139",
+      "classificacao": "SIGSEGV",
+      "tempo_real_s": "4.60",
+      "memoria_max_kib": "125184"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 10,
+    "dados": {
+      "diagnostico": "P39-C1I",
+      "exit_code": "0",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "tempo_real_s": "16.16",
+      "memoria_max_kib": "167948"
+    }
+  },
+  {
+    "id": "39",
+    "arquivo": "resultados/esbmc/instrumentados/39/dominio/diagnosticos/p39_c1/resumo_diagnosticos.csv",
+    "linha": 11,
+    "dados": {
+      "diagnostico": "P39-C1J",
+      "exit_code": "0",
+      "classificacao": "VERIFICATION_SUCCESSFUL",
+      "tempo_real_s": "3.60",
+      "memoria_max_kib": "152448"
+    }
+  }
+]

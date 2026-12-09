@@ -1,0 +1,77 @@
+{
+  "programas": 40,
+  "semeados": 16,
+  "casos_distintos": 56,
+  "campanhas": {
+    "c": {
+      "total": 168,
+      "status": {
+        "ERRO_EXECUCAO": 3,
+        "NO_FINDINGS": 87,
+        "EXECUCAO_SEM_EXCECAO": 53,
+        "FINDINGS": 25
+      }
+    },
+    "d": {
+      "total": 56,
+      "status": {
+        "FAIL": 18,
+        "PASS": 38
+      }
+    },
+    "e": {
+      "total": 26,
+      "status": {
+        "SIGABRT": 15,
+        "SUCCESS": 8,
+        "SIGSEGV": 2,
+        "FAIL": 1
+      }
+    },
+    "e2": {
+      "total": 18,
+      "status": {
+        "SIGABRT": 15,
+        "SIGSEGV": 2,
+        "FAIL": 1
+      }
+    },
+    "e3": {
+      "total": 18,
+      "status": {
+        "SIGABRT": 5,
+        "SUCCESS": 10,
+        "SIGKILL_CAUSA_INDETERMINADA": 1,
+        "FAIL": 2
+      }
+    },
+    "f": {
+      "total": 52,
+      "status": {
+        "FAIL": 19,
+        "PASS": 33
+      }
+    }
+  },
+  "formal_por_programa": {
+    "DEFEITO_SEMEADO_DETECTADO": 16,
+    "INCONCLUSIVO": 6,
+    "PROPRIEDADE_SATISFEITA": 16,
+    "VIOLACAO_ADICIONAL": 2
+  },
+  "ce02": {
+    "TIMEOUT": 21,
+    "FALHA_INTERNA_SIGSEGV": 1,
+    "TIMEOUT_SIGKILL_PROVAVEL": 15,
+    "FALHA_INTERNA_SIGABRT": 2,
+    "ERRO_CONVERSAO": 1
+  },
+  "deteccao_semeados": {
+    "cpython": 3,
+    "hypothesis": 16,
+    "esbmc_instrumentado_sintese_historica": 16
+  },
+  "pendencias": 0,
+  "historico_classificacao": "Síntese revisada; não é nova validação automática dos logs",
+  "fixture": false
+}

@@ -1,0 +1,74 @@
+{
+  "etapa": "CE04-A",
+  "raiz": "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1",
+  "base": {
+    "OK": 80
+  },
+  "classes": {
+    "defeito_semeado": 16,
+    "sem_mutacao": 24
+  },
+  "manifestos": {
+    "OK": 14,
+    "PENDENTE": 140
+  },
+  "referencias": {
+    "OK": 1835,
+    "AUSENTE": 3712
+  },
+  "inventario": {
+    "NOVA_REFERENCIA": 1267,
+    "CONFIRMADO": 1915
+  },
+  "campanhas": {
+    "c": [
+      {
+        "diretorio": "resultados/CE03-C_20261208T183131671959Z",
+        "ausentes": []
+      }
+    ],
+    "d": [
+      {
+        "diretorio": "resultados/CE03-D_20261208T191927195465Z",
+        "ausentes": []
+      }
+    ],
+    "e": [
+      {
+        "diretorio": "resultados/CE03-E_20261208T194652380859Z",
+        "ausentes": []
+      }
+    ],
+    "e2": [
+      {
+        "diretorio": "resultados/CE03-E2_20261208T202621629903Z",
+        "ausentes": []
+      }
+    ],
+    "e3": [
+      {
+        "diretorio": "resultados/CE03-E3_20261208T220229139543Z",
+        "ausentes": []
+      }
+    ],
+    "f": [
+      {
+        "diretorio": "resultados/CE03-F_20261208T222053235299Z",
+        "ausentes": []
+      }
+    ]
+  },
+  "pendencias": {
+    "AUSENTE": 3712
+  },
+  "status": "PENDENTE",
+  "exclusoes": [
+    ".git",
+    ".hypothesis",
+    ".pytest_cache",
+    ".venv",
+    "__pycache__",
+    "consolidado"
+  ],
+  "novas_execucoes": false
+}

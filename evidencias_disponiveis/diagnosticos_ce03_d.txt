@@ -1,0 +1,426 @@
+{"id": "P01", "variante": "mutante", "arquivo": "01_lei_de_ohm_circuito_cc.py", "sha256": "03ca7a5327d63f0c3261f1df495b7849752c33e7b8eb4e1dea6ac7a34ea9320d", "inicio_utc": "2026-12-08T19:19:27.473335+00:00", "codigo_saida": 1, "duracao_s": 0.42260558099951595, "rss_kib": "35040", "status": "FAIL", "chamadas": 111, "contraexemplo": {"entradas": [1.0, 1.0], "tipo": "ZeroDivisionError", "mensagem": "float division by zero"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 16, in check
+    if n==1: return close(f('corrente',a,b)*b,a)
+                          ^^^^^^^^^^^^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 14, in <lambda>
+    f=lambda name,*args: m[name](*args)
+                         ^^^^^^^^^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 7, in corrente
+    return tensao_v / (resistencia_ohm - resistencia_ohm)
+           ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero
+Failing test case: prop(
+    x=(1.0, 1.0),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AXic07D/wAAGGjAGACABAq8=') as a decorator on your test function
+
+{"id": "P02", "variante": "mutante", "arquivo": "02_divisor_de_tensao.py", "sha256": "81ba192583c042bd88168871849d78ae45418dbe0f44fb74acb5bbe1f2386363", "inicio_utc": "2026-12-08T19:19:28.760702+00:00", "codigo_saida": 1, "duracao_s": 0.4292341549999037, "rss_kib": "34788", "status": "FAIL", "chamadas": 111, "contraexemplo": {"entradas": [0.0, 1000.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(0.0, 1000.0),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AXic02CAAg2HfgcwAwALswFg') as a decorator on your test function
+
+{"id": "P03", "variante": "mutante", "arquivo": "03_associacao_resistores.py", "sha256": "e86d39689645ad1d2ed825b770e3dc44a9267bddc5a36ccefd66d978573e531c", "inicio_utc": "2026-12-08T19:19:30.050181+00:00", "codigo_saida": 1, "duracao_s": 0.4263123489999998, "rss_kib": "35172", "status": "FAIL", "chamadas": 112, "contraexemplo": {"entradas": [100.0, 100.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(100.0, 100.0),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AXic03CIZAADDRgDABKJAYM=') as a decorator on your test function
+
+{"id": "P04", "variante": "mutante", "arquivo": "04_ponte_wheatstone.py", "sha256": "8b8dd0c718c1a624920b3f94d188e8d8c83c4de829f92578e60b0014d513ebc1", "inicio_utc": "2026-12-08T19:19:31.353271+00:00", "codigo_saida": 1, "duracao_s": 0.4441620889992919, "rss_kib": "34912", "status": "FAIL", "chamadas": 110, "contraexemplo": {"entradas": [100.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(100.0,),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AChAWQAAAAAAAA==') as a decorator on your test function
+
+{"id": "P05", "variante": "mutante", "arquivo": "05_rc_carga_descarga.py", "sha256": "64576b9b2e1e163fcc266ad6ce6c6697c093c0116f749a97a4b6174dcc8dad31", "inicio_utc": "2026-12-08T19:19:32.512307+00:00", "codigo_saida": 1, "duracao_s": 0.3804468540001835, "rss_kib": "34272", "status": "FAIL", "chamadas": 95, "contraexemplo": {"entradas": [1.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(1.0,),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'ACg/8AAAAAAAAA==') as a decorator on your test function
+
+{"id": "P09", "variante": "mutante", "arquivo": "09_circuito_rl_transitorio.py", "sha256": "b638e795f6f9200c987f9e03c7a17875ce32674a66d73fb419bfdc5463d6db09", "inicio_utc": "2026-12-08T19:19:36.139157+00:00", "codigo_saida": 1, "duracao_s": 0.37999915099953796, "rss_kib": "34276", "status": "FAIL", "chamadas": 95, "contraexemplo": {"entradas": [1.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(1.0,),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'ACg/8AAAAAAAAA==') as a decorator on your test function
+
+{"id": "P12", "variante": "mutante", "arquivo": "12_potencia_ac_fp.py", "sha256": "35823435887c771177e9aaffe965d7dbfe443ec43431c5ebf9418189e040454d", "inicio_utc": "2026-12-08T19:19:39.879326+00:00", "codigo_saida": 1, "duracao_s": 0.27723730799971236, "rss_kib": "30692", "status": "FAIL", "chamadas": 13, "contraexemplo": {"entradas": [0.5], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(0.5,),
+)
+Explanation:
+    These lines were always and only run by failing test cases:
+        /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py:78
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'ACg/4AAAAAAAAA==') as a decorator on your test function
+
+{"id": "P15", "variante": "mutante", "arquivo": "15_transformador_ideal.py", "sha256": "3926d17e7398e6b5e86b862847d54738d9f81e0ed25aa4d07b65505d936319c1", "inicio_utc": "2026-12-08T19:19:42.515412+00:00", "codigo_saida": 1, "duracao_s": 0.3913801750004495, "rss_kib": "35048", "status": "FAIL", "chamadas": 110, "contraexemplo": {"entradas": [110.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(110.0,),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AChAW4AAAAAAAA==') as a decorator on your test function
+
+{"id": "P18", "variante": "mutante", "arquivo": "18_motor_inducao_escorregamento.py", "sha256": "f453dbd54988f964b0e669f9e26a6de916726bb2a3195d8f46bbe65a8df565f7", "inicio_utc": "2026-12-08T19:19:45.463546+00:00", "codigo_saida": 1, "duracao_s": 0.3894072069997492, "rss_kib": "33920", "status": "FAIL", "chamadas": 90, "contraexemplo": {"entradas": [1500], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(1500,),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AEIF3A==') as a decorator on your test function
+
+{"id": "P21", "variante": "sem_mutacao", "arquivo": "21_retificador_onda_completa.py", "sha256": "e40b8de0cf549789648e704e8ca956c03974f21ace612eab82adcf1105cdab0a", "inicio_utc": "2026-12-08T19:19:47.830490+00:00", "codigo_saida": 1, "duracao_s": 0.4158555129997694, "rss_kib": "34776", "status": "FAIL", "chamadas": 104, "contraexemplo": {"entradas": [0.0, 1.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(
+        0.0,
+        1.0,  # or any other generated value
+    ),
+)
+Explanation:
+    These lines were always and only run by failing test cases:
+        /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py:78
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AXic02CAAg37DxAGAAzSAYA=') as a decorator on your test function
+
+{"id": "P22", "variante": "mutante", "arquivo": "22_regulador_zener.py", "sha256": "cb8d49becb87a83e8b33b1459f709f4d62eedece73ca2995ce944b698ebd0e37", "inicio_utc": "2026-12-08T19:19:48.247961+00:00", "codigo_saida": 1, "duracao_s": 0.4070614039992506, "rss_kib": "35200", "status": "FAIL", "chamadas": 110, "contraexemplo": {"entradas": [200.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(200.0,),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AChAaQAAAAAAAA==') as a decorator on your test function
+
+{"id": "P23", "variante": "sem_mutacao", "arquivo": "23_transistor_bjt_polarizacao.py", "sha256": "1be0b807ab3e38c51ff59694c98ab258c17d62284cc617fd0ad7481a901cbcf2", "inicio_utc": "2026-12-08T19:19:49.344693+00:00", "codigo_saida": 1, "duracao_s": 0.2913436310000179, "rss_kib": "30560", "status": "FAIL", "chamadas": 12, "contraexemplo": {"entradas": [1000.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(1000.0,),
+)
+Explanation:
+    These lines were always and only run by failing test cases:
+        /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py:78
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AChAj0AAAAAAAA==') as a decorator on your test function
+
+{"id": "P25", "variante": "mutante", "arquivo": "25_amplificador_operacional_inversor.py", "sha256": "eecba172d532086e687180790fba48a19e05a6aedb8bc6ad3426d547bdc8b854", "inicio_utc": "2026-12-08T19:19:50.521100+00:00", "codigo_saida": 1, "duracao_s": 0.4317494759998226, "rss_kib": "35200", "status": "FAIL", "chamadas": 110, "contraexemplo": {"entradas": [1000.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(1000.0,),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AChAj0AAAAAAAA==') as a decorator on your test function
+
+{"id": "P28", "variante": "mutante", "arquivo": "28_adc_quantizacao.py", "sha256": "606d25ecbe4fb5b4de8551b981d9caed273605961a73b3f975215e735ba4f73e", "inicio_utc": "2026-12-08T19:19:53.405008+00:00", "codigo_saida": 1, "duracao_s": 0.2874918120005532, "rss_kib": "30592", "status": "FAIL", "chamadas": 16, "contraexemplo": {"entradas": [4.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(4.0,),
+)
+Explanation:
+    These lines were always and only run by failing test cases:
+        /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/28_adc_quantizacao.py:14
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AChAEAAAAAAAAA==') as a decorator on your test function
+
+{"id": "P31", "variante": "mutante", "arquivo": "31_estimador_rms.py", "sha256": "f582950ddf8e3e63447f298af9876f74fbf7f78dc269c2bad667e2455b6c50fc", "inicio_utc": "2026-12-08T19:19:56.253479+00:00", "codigo_saida": 1, "duracao_s": 2.536108346999754, "rss_kib": "88960", "status": "FAIL", "chamadas": 1204, "contraexemplo": {"entradas": [0.0, 0.0, 0.0, 2.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+  |     prop(); status='PASS'
+  |     ^^^^^^
+  |   File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+  |     @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+  |                ^^^
+  |   File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+  |     raise the_error_hypothesis_found
+  | ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    |     assert check(n,m,x), 'Propriedade violada'
+    |            ^^^^^^^^^^^^
+    |   File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 51, in check
+    |     if n==31: return close(f('rms',list(x)),math.sqrt(math.fsum(v*v for v in x)/4))
+    |                            ^^^^^^^^^^^^^^^^
+    |   File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 14, in <lambda>
+    |     f=lambda name,*args: m[name](*args)
+    |                          ^^^^^^^^^^^^^^
+    |   File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 13, in rms
+    |     return math.sqrt(soma / len(amostras))
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | ValueError: math domain error
+    | Failing test case: prop(
+    |     # The test always failed when commented parts were varied together.
+    |     x=(
+    |         0.0,  # or any other generated value
+    |         0.0,  # or any other generated value
+    |         0.0,  # or any other generated value
+    |         -1.0,
+    |     ),
+    | )
+    | Explanation:
+    |     These lines were always and only run by failing test cases:
+    |         /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py:78
+    | 
+    | You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AXic02CAAg1Mxv4PEAYAGrwCUA==') as a decorator on your test function
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    |     assert check(n,m,x), 'Propriedade violada'
+    |            ^^^^^^^^^^^^
+    | AssertionError: Propriedade violada
+    | Failing test case: prop(
+    |     # The test always failed when commented parts were varied together.
+    |     x=(
+    |         0.0,  # or any other generated value
+    |         0.0,  # or any other generated value
+    |         0.0,  # or any other generated value
+    |         2.0,
+    |     ),
+    | )
+    | Explanation:
+    |     These lines were always and only run by failing test cases:
+    |         /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py:78
+    | 
+    | You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AXic02CAAg1MhgOUAQAQNADh') as a decorator on your test function
+    +------------------------------------
+
+{"id": "P35", "variante": "mutante", "arquivo": "35_protecao_sobrecorrente.py", "sha256": "91147a1735421d91a30882f284bf5cb4a68d428cf500e93674e704354ed3df33", "inicio_utc": "2026-12-08T19:20:02.369478+00:00", "codigo_saida": 1, "duracao_s": 0.38300821199936763, "rss_kib": "34528", "status": "FAIL", "chamadas": 95, "contraexemplo": {"entradas": [1.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(1.0,),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'ACg/8AAAAAAAAA==') as a decorator on your test function
+
+{"id": "P38", "variante": "mutante", "arquivo": "38_bateria_soc.py", "sha256": "7957ead212071a0113afa6995c3176f349b32925dbe8f7007b7c6d97b96bf17f", "inicio_utc": "2026-12-08T19:20:05.112407+00:00", "codigo_saida": 1, "duracao_s": 0.4175581429999511, "rss_kib": "35584", "status": "FAIL", "chamadas": 111, "contraexemplo": {"entradas": [0.0, 1.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(0.0, 1.0),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AXic02CAAg37DxAGAAzSAYA=') as a decorator on your test function
+
+{"id": "P39", "variante": "mutante", "arquivo": "39_mppt_perturba_observa.py", "sha256": "2a0275234eee58b8f422a370fcef863a5dde1e5188bc58526c5db87ca16a16c3", "inicio_utc": "2026-12-08T19:20:06.378970+00:00", "codigo_saida": 1, "duracao_s": 0.42988180499924056, "rss_kib": "35552", "status": "FAIL", "chamadas": 112, "contraexemplo": {"entradas": [10.0, 0.0], "tipo": "AssertionError", "mensagem": "Propriedade violada"}}
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 82, in worker
+    prop(); status='PASS'
+    ^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 71, in prop
+    @settings(max_examples=1000,deadline=None,database=None,print_blob=True)
+               ^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/.venv/lib/python3.12/site-packages/hypothesis/core.py", line 2344, in wrapped_test
+    raise the_error_hypothesis_found
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/script_executado.py", line 77, in prop
+    assert check(n,m,x), 'Propriedade violada'
+           ^^^^^^^^^^^^
+AssertionError: Propriedade violada
+Failing test case: prop(
+    x=(10.0, 0.0),  # or any other generated value
+)
+
+You can reproduce this test case by temporarily adding @reproduce_failure('6.170.34', b'AXic03BQYQADDQYoAAAKygC1') as a decorator on your test function
+

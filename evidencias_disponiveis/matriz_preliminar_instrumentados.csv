@@ -1,0 +1,17 @@
+id,programa,categoria_defeito,descricao_defeito,hash_original_ok,hash_mutante_ok,total_modelos,total_propriedades,total_evidencias,total_manifestos,total_consolidados,arquivos_com_successful,arquivos_com_failed,arquivos_com_counterexample,resultado_original_definitivo,resultado_mutante_definitivo,reproducao_independente
+01,01_lei_de_ohm_circuito_cc.py,ZeroDivisionError,Divisao por zero na corrente,True,True,4,4,12,0,0,1,2,2,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+02,02_divisor_de_tensao.py,Incorrecao funcional,Troca indevida do resistor no divisor,True,True,6,6,18,0,0,3,2,2,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+03,03_associacao_resistores.py,Incorrecao funcional,Soma em serie substituida por subtracao,True,True,7,7,21,0,0,4,1,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+04,04_ponte_wheatstone.py,Incorrecao funcional,Saida diferencial da ponte transformada em soma,True,True,2,2,6,0,0,1,1,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+05,05_rc_carga_descarga.py,Violacao de limite,Carga RC excede a tensao da fonte,True,True,19,19,57,0,0,7,4,4,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+09,09_circuito_rl_transitorio.py,Violacao de limite,Corrente transitoria excede valor final,True,True,2,2,10,1,1,2,2,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+12,12_potencia_ac_fp.py,Incorrecao funcional,Potencia ativa incorreta,True,True,2,2,10,2,1,2,2,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+15,15_transformador_ideal.py,Incorrecao funcional,Relacao de espiras invertida,True,True,2,2,10,2,1,2,2,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+18,18_motor_inducao_escorregamento.py,Incorrecao funcional,Sinal do escorregamento invertido,True,True,2,2,13,2,1,2,2,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+22,22_regulador_zener.py,Incorrecao funcional,Corrente Zener soma corrente de carga,True,True,2,2,10,2,1,2,2,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+25,25_amplificador_operacional_inversor.py,Incorrecao funcional,Ganho inversor perde sinal negativo,True,True,2,2,10,2,1,2,2,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+28,28_adc_quantizacao.py,Violacao de limite,Codigo ADC fora do limite superior,True,True,19,27,131,28,1,10,2,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+31,31_estimador_rms.py,Erro de dominio,Estimador RMS acumula amostras sem quadrado,True,True,10,10,128,30,3,7,2,1,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+35,35_protecao_sobrecorrente.py,ZeroDivisionError,Atuacao no limiar gera singularidade na curva,True,True,2,2,34,10,2,1,3,2,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+38,38_bateria_soc.py,Incorrecao funcional,Descarga aumenta estado de carga,True,True,12,12,119,27,3,8,4,5,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO
+39,39_mppt_perturba_observa.py,Incorrecao funcional,MPPT perturba na direcao contraria para deltaP positivo e deltaV negativo,True,True,14,16,146,27,3,18,4,4,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO,PENDENTE_INTERPRETACAO

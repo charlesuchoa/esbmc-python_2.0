@@ -1,0 +1,631 @@
+[
+  {
+    "id": "P21",
+    "variante": "original",
+    "sha256": "e40b8de0cf549789648e704e8ca956c03974f21ace612eab82adcf1105cdab0a",
+    "codigo_worker": 0,
+    "codigo_nominal": 0,
+    "duracao_s": 0.43109949700010475,
+    "testes": [
+      {
+        "teste": "hypothesis",
+        "entradas": [
+          0.0,
+          1.0
+        ],
+        "resultado": -1.2732395447351628,
+        "status": "FAIL",
+        "erro": null
+      },
+      {
+        "teste": "esbmc",
+        "entradas": [
+          1e-323,
+          1.0
+        ],
+        "resultado": -1.2732395447351628,
+        "status": "FAIL",
+        "erro": null
+      },
+      {
+        "teste": "limiar",
+        "entradas": [
+          2.0,
+          1.0
+        ],
+        "resultado": 0.0,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "acima",
+        "entradas": [
+          2.0000000000000004,
+          1.0
+        ],
+        "resultado": 2.8271597168564594e-16,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "nominal",
+        "entradas": [
+          25.0,
+          0.7
+        ],
+        "resultado": 15.02422662787492,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis_regressao",
+        "status": "FAIL",
+        "chamadas": 103,
+        "contraexemplo": {
+          "entradas": [
+            0.0,
+            1.0
+          ],
+          "erro": "AssertionError()"
+        }
+      }
+    ],
+    "por_status": {
+      "FAIL": 3,
+      "PASS": 3
+    }
+  },
+  {
+    "id": "P21",
+    "variante": "corrigido",
+    "sha256": "834e4be053f4ca432540dc42564e0d0b4373d5edecbfafb146370b974b5f32b6",
+    "codigo_worker": 0,
+    "codigo_nominal": 0,
+    "duracao_s": 0.9996083300011378,
+    "testes": [
+      {
+        "teste": "hypothesis",
+        "entradas": [
+          0.0,
+          1.0
+        ],
+        "resultado": 0.0,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "esbmc",
+        "entradas": [
+          1e-323,
+          1.0
+        ],
+        "resultado": 0.0,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "limiar",
+        "entradas": [
+          2.0,
+          1.0
+        ],
+        "resultado": 0.0,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "acima",
+        "entradas": [
+          2.0000000000000004,
+          1.0
+        ],
+        "resultado": 2.8271597168564594e-16,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "nominal",
+        "entradas": [
+          25.0,
+          0.7
+        ],
+        "resultado": 15.02422662787492,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis_regressao",
+        "status": "PASS",
+        "chamadas": 1000,
+        "contraexemplo": null
+      }
+    ],
+    "por_status": {
+      "PASS": 6
+    }
+  },
+  {
+    "id": "P23",
+    "variante": "original",
+    "sha256": "1be0b807ab3e38c51ff59694c98ab258c17d62284cc617fd0ad7481a901cbcf2",
+    "codigo_worker": 0,
+    "codigo_nominal": 0,
+    "duracao_s": 0.3480403749999823,
+    "testes": [
+      {
+        "teste": "hypothesis",
+        "entradas": [
+          1000.0
+        ],
+        "resultado": [
+          0.011300000000000001,
+          1.1300000000000001,
+          -101.00000000000001
+        ],
+        "status": "FAIL",
+        "erro": null
+      },
+      {
+        "teste": "esbmc",
+        "entradas": [
+          2883.1047479164745
+        ],
+        "resultado": [
+          0.003919385866283957,
+          0.3919385866283957,
+          -27.193858662839567
+        ],
+        "status": "FAIL",
+        "erro": null
+      },
+      {
+        "teste": "nominal",
+        "entradas": [
+          100000.0
+        ],
+        "resultado": [
+          0.00011300000000000001,
+          0.011300000000000001,
+          10.87
+        ],
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "limiar",
+        "entradas": [
+          9576.271186440677
+        ],
+        "resultado": [
+          0.00118,
+          0.11800000000000001,
+          0.1999999999999993
+        ],
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis_regressao",
+        "status": "FAIL",
+        "chamadas": 12,
+        "contraexemplo": {
+          "entradas": [
+            1000.0
+          ],
+          "erro": "AssertionError()"
+        }
+      }
+    ],
+    "por_status": {
+      "FAIL": 3,
+      "PASS": 2
+    }
+  },
+  {
+    "id": "P23",
+    "variante": "corrigido",
+    "sha256": "9bd69c9f8ff8fbf2ba80f1124e6ad381b86ada4fbf2fa410292d404a6e79647b",
+    "codigo_worker": 0,
+    "codigo_nominal": 0,
+    "duracao_s": 0.7987358939990372,
+    "testes": [
+      {
+        "teste": "hypothesis",
+        "entradas": [
+          1000.0
+        ],
+        "resultado": [
+          0.011300000000000001,
+          0.11800000000000001,
+          0.1999999999999993
+        ],
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "esbmc",
+        "entradas": [
+          2883.1047479164745
+        ],
+        "resultado": [
+          0.003919385866283957,
+          0.11800000000000001,
+          0.1999999999999993
+        ],
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "nominal",
+        "entradas": [
+          100000.0
+        ],
+        "resultado": [
+          0.00011300000000000001,
+          0.011300000000000001,
+          10.87
+        ],
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "limiar",
+        "entradas": [
+          9576.271186440677
+        ],
+        "resultado": [
+          0.00118,
+          0.11800000000000001,
+          0.1999999999999993
+        ],
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis_regressao",
+        "status": "PASS",
+        "chamadas": 1000,
+        "contraexemplo": null
+      }
+    ],
+    "por_status": {
+      "PASS": 5
+    }
+  },
+  {
+    "id": "P35",
+    "variante": "original",
+    "sha256": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "codigo_worker": 0,
+    "codigo_nominal": 0,
+    "duracao_s": 1.233385098999861,
+    "testes": [
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          1.0000000000000002,
+          1.0,
+          0.2
+        ],
+        "resultado": null,
+        "status": "FAIL",
+        "erro": "ZeroDivisionError('float division by zero')"
+      },
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          100.00000000000001,
+          100.0,
+          0.2
+        ],
+        "resultado": null,
+        "status": "FAIL",
+        "erro": "ZeroDivisionError('float division by zero')"
+      },
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          500.00000000000006,
+          500.0,
+          0.2
+        ],
+        "resultado": null,
+        "status": "FAIL",
+        "erro": "ZeroDivisionError('float division by zero')"
+      },
+      {
+        "teste": "nominal_tempo",
+        "entradas": [
+          200.0,
+          100.0,
+          0.2
+        ],
+        "resultado": 2.0058054040093745,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "igualdade_fluxo",
+        "entradas": [
+          2.0000000002328306
+        ],
+        "resultado": null,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis",
+        "entradas": [
+          1.0
+        ],
+        "resultado": false,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "esbmc",
+        "entradas": [
+          2.0000000002328306
+        ],
+        "resultado": false,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "nominal",
+        "entradas": [
+          100.0
+        ],
+        "resultado": false,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis_regressao",
+        "status": "PASS",
+        "chamadas": 1000,
+        "contraexemplo": null
+      },
+      {
+        "teste": "hypothesis_numerico",
+        "status": "FAIL",
+        "chamadas": 288,
+        "contraexemplo": {
+          "entradas": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "erro": "ZeroDivisionError('float division by zero')"
+        }
+      }
+    ],
+    "por_status": {
+      "FAIL": 4,
+      "PASS": 6
+    }
+  },
+  {
+    "id": "P35",
+    "variante": "corrigido",
+    "sha256": "55d4b7ba9a410c184a07fbbd844e5ceacd7ddd1839cbfd9467d4162b8ddb7599",
+    "codigo_worker": 0,
+    "codigo_nominal": 0,
+    "duracao_s": 1.5512006940007268,
+    "testes": [
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          1.0000000000000002,
+          1.0,
+          0.2
+        ],
+        "resultado": 6305039478318696.0,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          100.00000000000001,
+          100.0,
+          0.2
+        ],
+        "resultado": 9851624184872960.0,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          500.00000000000006,
+          500.0,
+          0.2
+        ],
+        "resultado": 1.23145302310912e+16,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "nominal_tempo",
+        "entradas": [
+          200.0,
+          100.0,
+          0.2
+        ],
+        "resultado": 2.005805404009368,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "igualdade_fluxo",
+        "entradas": [
+          2.0000000002328306
+        ],
+        "resultado": null,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis",
+        "entradas": [
+          1.0
+        ],
+        "resultado": false,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "esbmc",
+        "entradas": [
+          2.0000000002328306
+        ],
+        "resultado": false,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "nominal",
+        "entradas": [
+          100.0
+        ],
+        "resultado": false,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis_regressao",
+        "status": "PASS",
+        "chamadas": 1000,
+        "contraexemplo": null
+      },
+      {
+        "teste": "hypothesis_numerico",
+        "status": "PASS",
+        "chamadas": 1000,
+        "contraexemplo": null
+      }
+    ],
+    "por_status": {
+      "PASS": 10
+    }
+  },
+  {
+    "id": "P35",
+    "variante": "mutante",
+    "sha256": "91147a1735421d91a30882f284bf5cb4a68d428cf500e93674e704354ed3df33",
+    "codigo_worker": 0,
+    "codigo_nominal": 1,
+    "duracao_s": 0.8992893430004187,
+    "testes": [
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          1.0000000000000002,
+          1.0,
+          0.2
+        ],
+        "resultado": null,
+        "status": "FAIL",
+        "erro": "ZeroDivisionError('float division by zero')"
+      },
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          100.00000000000001,
+          100.0,
+          0.2
+        ],
+        "resultado": null,
+        "status": "FAIL",
+        "erro": "ZeroDivisionError('float division by zero')"
+      },
+      {
+        "teste": "adjacente_pickup",
+        "entradas": [
+          500.00000000000006,
+          500.0,
+          0.2
+        ],
+        "resultado": null,
+        "status": "FAIL",
+        "erro": "ZeroDivisionError('float division by zero')"
+      },
+      {
+        "teste": "nominal_tempo",
+        "entradas": [
+          200.0,
+          100.0,
+          0.2
+        ],
+        "resultado": 2.0058054040093745,
+        "status": "PASS",
+        "erro": null
+      },
+      {
+        "teste": "igualdade_fluxo",
+        "entradas": [
+          2.0000000002328306
+        ],
+        "resultado": null,
+        "status": "FAIL",
+        "erro": "ZeroDivisionError('float division by zero')"
+      },
+      {
+        "teste": "hypothesis",
+        "entradas": [
+          1.0
+        ],
+        "resultado": true,
+        "status": "FAIL",
+        "erro": null
+      },
+      {
+        "teste": "esbmc",
+        "entradas": [
+          2.0000000002328306
+        ],
+        "resultado": true,
+        "status": "FAIL",
+        "erro": null
+      },
+      {
+        "teste": "nominal",
+        "entradas": [
+          100.0
+        ],
+        "resultado": true,
+        "status": "FAIL",
+        "erro": null
+      },
+      {
+        "teste": "hypothesis_regressao",
+        "status": "FAIL",
+        "chamadas": 98,
+        "contraexemplo": {
+          "entradas": [
+            1.0
+          ],
+          "erro": "AssertionError()"
+        }
+      },
+      {
+        "teste": "hypothesis_numerico",
+        "status": "FAIL",
+        "chamadas": 288,
+        "contraexemplo": {
+          "entradas": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "erro": "ZeroDivisionError('float division by zero')"
+        }
+      }
+    ],
+    "por_status": {
+      "FAIL": 9,
+      "PASS": 1
+    }
+  }
+]

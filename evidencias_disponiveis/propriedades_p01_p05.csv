@@ -1,0 +1,41 @@
+id,modelo,linha,expressao
+01,instrumentados/esbmc/01_lei_de_ohm_controle.py,15,denominador != 0.0
+01,instrumentados/esbmc/01_lei_de_ohm_instrumentado.py,18,denominador != 0.0
+01,instrumentados/esbmc/01_lei_de_ohm_mutante_p01.py,12,denominador != 0.0
+01,instrumentados/esbmc/01_lei_de_ohm_original_p01.py,12,denominador != 0.0
+02,instrumentados/esbmc/02_divisor_mutante_p02.py,18,saida < vin / 2.0
+02,instrumentados/esbmc/02_divisor_mutante_p02_duas_variaveis.py,27,saida < 5.0
+02,instrumentados/esbmc/02_divisor_original_p02.py,18,saida < vin / 2.0
+02,instrumentados/esbmc/02_divisor_original_p02_dominio.py,29,saida < vin / 2.0
+02,instrumentados/esbmc/02_divisor_original_p02_duas_variaveis.py,27,saida < 5.0
+02,instrumentados/esbmc/02_divisor_original_p02_simbolico.py,24,saida < vin / 2.0
+03,instrumentados/esbmc/03_resistores_mutante_p03_indices.py,36,equivalente > 0.0
+03,instrumentados/esbmc/03_resistores_original_p03.py,32,equivalente > 0.0
+03,instrumentados/esbmc/03_resistores_original_p03_aritmetico.py,29,equivalente > 0.0
+03,instrumentados/esbmc/03_resistores_original_p03_for.py,37,equivalente > 0.0
+03,instrumentados/esbmc/03_resistores_original_p03_indices.py,36,equivalente > 0.0
+03,instrumentados/esbmc/03_resistores_original_p03_lista.py,31,equivalente > 0.0
+03,instrumentados/esbmc/03_resistores_original_p03_tipado.py,32,equivalente > 0.0
+04,instrumentados/esbmc/04_wheatstone_mutante_p04.py,45,vout == 0.0
+04,instrumentados/esbmc/04_wheatstone_original_p04.py,45,vout == 0.0
+05,instrumentados/esbmc/05_rc_mutante_p05_dominio.py,20,"not (1.0 <= vfonte <= 24.0)
+        or tensao_carga(vfonte) == 0.0"
+05,instrumentados/esbmc/05_rc_mutante_p05_inicial.py,29,vc == 0.0
+05,instrumentados/esbmc/05_rc_mutante_p05_nondet.py,20,tensao_carga(vfonte) == 0.0
+05,instrumentados/esbmc/05_rc_mutante_p05_simbolico.py,22,tensao_carga(vfonte) == 0.0
+05,instrumentados/esbmc/05_rc_original_p05.py,41,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_com_tau.py,32,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_direto.py,23,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_dois_parametros.py,26,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_dominio.py,20,"not (1.0 <= vfonte <= 24.0)
+        or tensao_carga(vfonte) == 0.0"
+05,instrumentados/esbmc/05_rc_original_p05_inicial.py,29,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_nondet.py,20,tensao_carga(vfonte) == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_quatro_parametros.py,31,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_sem_chamada.py,38,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_sem_exp.py,41,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_sem_import.py,40,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_sem_tau_local.py,31,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_simbolico.py,22,tensao_carga(vfonte) == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_tau_constante.py,32,vc == 0.0
+05,instrumentados/esbmc/05_rc_original_p05_tau_utilizada.py,32,vc == 0.0

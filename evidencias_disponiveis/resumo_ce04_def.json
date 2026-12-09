@@ -1,0 +1,9 @@
+{
+  "status": "OK",
+  "somente_exportar": false,
+  "tabelas": 9,
+  "figuras_tex": 6,
+  "novas_execucoes": false,
+  "fonte_bc": "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/consolidado/CE04-BC_20261208T225110626704Z",
+  "pacote": "CE04-DEF_20261208T225818809246Z_repositorio.zip"
+}

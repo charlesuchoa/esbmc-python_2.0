@@ -1,0 +1,118 @@
+id,arquivo,linha,expressao,mensagem
+01,instrumentados/esbmc/01_lei_de_ohm_controle.py,15,denominador != 0.0,'P01: divisao por zero'
+01,instrumentados/esbmc/01_lei_de_ohm_instrumentado.py,18,denominador != 0.0,'P01: divisao por zero'
+01,instrumentados/esbmc/01_lei_de_ohm_mutante_p01.py,12,denominador != 0.0,'P01: divisao por zero'
+01,instrumentados/esbmc/01_lei_de_ohm_original_p01.py,12,denominador != 0.0,'P01: divisao por zero'
+02,instrumentados/esbmc/02_divisor_mutante_p02.py,18,saida < vin / 2.0,'P02: tensao de saida invalida'
+02,instrumentados/esbmc/02_divisor_mutante_p02_duas_variaveis.py,27,saida < 5.0,'P02: tensao de saida invalida'
+02,instrumentados/esbmc/02_divisor_original_p02.py,18,saida < vin / 2.0,'P02: tensao de saida invalida'
+02,instrumentados/esbmc/02_divisor_original_p02_dominio.py,29,saida < vin / 2.0,'P02: tensao de saida invalida'
+02,instrumentados/esbmc/02_divisor_original_p02_duas_variaveis.py,27,saida < 5.0,'P02: tensao de saida invalida'
+02,instrumentados/esbmc/02_divisor_original_p02_simbolico.py,24,saida < vin / 2.0,'P02: tensao de saida invalida'
+03,instrumentados/esbmc/03_resistores_mutante_p03_indices.py,36,equivalente > 0.0,'P03: resistencia equivalente invalida'
+03,instrumentados/esbmc/03_resistores_original_p03.py,32,equivalente > 0.0,'P03: resistencia equivalente invalida'
+03,instrumentados/esbmc/03_resistores_original_p03_aritmetico.py,29,equivalente > 0.0,'P03: resistencia equivalente invalida'
+03,instrumentados/esbmc/03_resistores_original_p03_for.py,37,equivalente > 0.0,'P03: resistencia equivalente invalida'
+03,instrumentados/esbmc/03_resistores_original_p03_indices.py,36,equivalente > 0.0,'P03: resistencia equivalente invalida'
+03,instrumentados/esbmc/03_resistores_original_p03_lista.py,31,equivalente > 0.0,'P03: resistencia equivalente invalida'
+03,instrumentados/esbmc/03_resistores_original_p03_tipado.py,32,equivalente > 0.0,'P03: resistencia equivalente invalida'
+04,instrumentados/esbmc/04_wheatstone_mutante_p04.py,45,vout == 0.0,'P04: ponte balanceada com tensao nao nula'
+04,instrumentados/esbmc/04_wheatstone_original_p04.py,45,vout == 0.0,'P04: ponte balanceada com tensao nao nula'
+05,instrumentados/esbmc/05_rc_mutante_p05_dominio.py,20,not 1.0 <= vfonte <= 24.0 or tensao_carga(vfonte) == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_mutante_p05_inicial.py,29,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_mutante_p05_nondet.py,20,tensao_carga(vfonte) == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_mutante_p05_simbolico.py,22,tensao_carga(vfonte) == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05.py,41,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_com_tau.py,32,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_direto.py,23,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_dois_parametros.py,26,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_dominio.py,20,not 1.0 <= vfonte <= 24.0 or tensao_carga(vfonte) == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_inicial.py,29,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_nondet.py,20,tensao_carga(vfonte) == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_quatro_parametros.py,31,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_sem_chamada.py,38,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_sem_exp.py,41,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_sem_import.py,40,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_sem_tau_local.py,31,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_simbolico.py,22,tensao_carga(vfonte) == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_tau_constante.py,32,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+05,instrumentados/esbmc/05_rc_original_p05_tau_utilizada.py,32,vc == 0.0,'P05: tensao inicial de carga diferente de zero'
+09,instrumentados/esbmc/09_rl_mutante_p09_dominio.py,25,"not 1.0 <= v <= 48.0 or corrente_crescimento(v, 12.0) == 0.0",'P09: corrente inicial diferente de zero'
+09,instrumentados/esbmc/09_rl_original_p09_dominio.py,25,"not 1.0 <= v <= 48.0 or corrente_crescimento(v, 12.0) == 0.0",'P09: corrente inicial diferente de zero'
+12,instrumentados/esbmc/12_potencia_mutante_p12_dominio.py,30,"not 0.5 <= fp <= 1.0 or 0.0 <= potencia_ativa(220.0, 10.0, fp) <= potencia_aparente(220.0, 10.0)",'P12: potencia ativa fora do limite fisico'
+12,instrumentados/esbmc/12_potencia_original_p12_dominio.py,30,"not 0.5 <= fp <= 1.0 or 0.0 <= potencia_ativa(220.0, 10.0, fp) <= potencia_aparente(220.0, 10.0)",'P12: potencia ativa fora do limite fisico'
+15,instrumentados/esbmc/15_transformador_mutante_p15_dominio.py,24,"not 110.0 <= vp <= 440.0 or 0.0 < tensao_secundaria(vp, 1000, 200) < vp",'P15: tensao secundaria fora do limite fisico'
+15,instrumentados/esbmc/15_transformador_original_p15_dominio.py,24,"not 110.0 <= vp <= 440.0 or 0.0 < tensao_secundaria(vp, 1000, 200) < vp",'P15: tensao secundaria fora do limite fisico'
+18,instrumentados/esbmc/18_motor_mutante_p18_dominio.py,26,"not 1500 <= nr <= 1799 or 0.0 < escorregamento(1800.0, nr) < 1.0",'P18: escorregamento fora do limite fisico'
+18,instrumentados/esbmc/18_motor_original_p18_dominio.py,26,"not 1500 <= nr <= 1799 or 0.0 < escorregamento(1800.0, nr) < 1.0",'P18: escorregamento fora do limite fisico'
+22,instrumentados/esbmc/22_zener_mutante_p22_dominio.py,49,0.0 < iz < ir,'P22: corrente Zener fora do limite fisico'
+22,instrumentados/esbmc/22_zener_original_p22_dominio.py,49,0.0 < iz < ir,'P22: corrente Zener fora do limite fisico'
+25,instrumentados/esbmc/25_ampop_mutante_p25_dominio.py,29,ganho < 0.0,'P25: ganho inversor nao negativo'
+25,instrumentados/esbmc/25_ampop_original_p25_dominio.py,29,ganho < 0.0,'P25: ganho inversor nao negativo'
+28,instrumentados/esbmc/28_adc_mutante_p28_c5.py,55,0 <= codigo <= 4095,'P28: codigo ADC fora do limite permitido'
+28,instrumentados/esbmc/28_adc_mutante_p28_dominio.py,47,0 <= codigo <= 4095,'P28: codigo ADC fora do limite permitido'
+28,instrumentados/esbmc/28_adc_original_p28_c5.py,55,0 <= codigo <= 4095,'P28: codigo ADC fora do limite permitido'
+28,instrumentados/esbmc/28_adc_original_p28_dominio.py,47,0 <= codigo <= 4095,'P28: codigo ADC fora do limite permitido'
+28,instrumentados/esbmc/diagnosticos/28/p28_c1a.py,10,niveis == 4095,'P28-C1A: exponenciacao incorreta'
+28,instrumentados/esbmc/diagnosticos/28/p28_c1b.py,15,niveis == 4095,'P28-C1B: exponenciacao incorreta'
+28,instrumentados/esbmc/diagnosticos/28/p28_c1c.py,17,0.000805 < q < 0.000806,'P28-C1C: passo de quantizacao incorreto'
+28,instrumentados/esbmc/diagnosticos/28/p28_c2a.py,15,0.000805 < q < 0.000806,'P28-C2A: passo de quantizacao incorreto'
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,8,round(1.4) == 1,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,9,round(1.6) == 2,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,11,round(0.5) == 0,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,12,round(1.5) == 2,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,13,round(2.5) == 2,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,14,round(3.5) == 4,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,16,round(-0.5) == 0,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,17,round(-1.5) == -2,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,18,round(-2.5) == -2,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2b.py,20,round(4095.0) == 4095,
+28,instrumentados/esbmc/diagnosticos/28/p28_c2c.py,12,0 <= codigo <= 4095,'P28-C2C: arredondamento fora do limite'
+28,instrumentados/esbmc/diagnosticos/28/p28_c2d.py,12,0 <= codigo <= 4095,'P28-C2D: conversao fora do limite'
+28,instrumentados/esbmc/diagnosticos/28/p28_c3a.py,12,0 <= inteiro <= 4095,'P28-C3A: conversao inteira fora do limite'
+28,instrumentados/esbmc/diagnosticos/28/p28_c3c.py,30,0 <= codigo <= 4095,'P28-C3C: arredondamento fora do limite'
+28,instrumentados/esbmc/diagnosticos/28/p28_c4a.py,13,0.0 <= fracao < 1.0,'P28-C4A: parte fracionaria invalida'
+28,instrumentados/esbmc/diagnosticos/28/p28_c4b.py,12,resto == 0 or resto == 1,'P28-C4B: resto invalido'
+28,instrumentados/esbmc/diagnosticos/28/p28_c4c.py,17,0 <= inteiro <= 4095,'P28-C4C: conversao invalida'
+28,instrumentados/esbmc/diagnosticos/28/p28_c4d.py,26,0 <= codigo <= 4095,'P28-C4D: codigo fora do limite'
+28,instrumentados/esbmc/diagnosticos/28/p28_c4e.py,32,0 <= codigo <= 4095,'P28-C4E: codigo fora do limite'
+31,instrumentados/esbmc/31_rms_mutante_p31_dominio.py,45,radicando >= 0.0,'P31: argumento negativo na raiz quadrada RMS'
+31,instrumentados/esbmc/31_rms_original_p31_dominio.py,45,radicando >= 0.0,'P31: argumento negativo na raiz quadrada RMS'
+31,instrumentados/esbmc/diagnosticos/31/p31_c2a.py,12,0.0 <= quadrado <= 400.0,'P31-C2A: quadrado fora dos limites'
+31,instrumentados/esbmc/diagnosticos/31/p31_c2b.py,18,0.0 <= soma <= 1600.0,'P31-C2B: soma fora dos limites'
+31,instrumentados/esbmc/diagnosticos/31/p31_c2c.py,12,0.0 <= radicando <= 400.0,'P31-C2C: radicando fora dos limites'
+31,instrumentados/esbmc/diagnosticos/31/p31_c2d.py,25,radicando >= 0.0,'P31-C2D: radicando negativo'
+31,instrumentados/esbmc/diagnosticos/31/p31_c2e.py,28,radicando >= 0.0,'P31-C2E: radicando negativo'
+31,instrumentados/esbmc/diagnosticos/31/p31_c3a.py,21,0.0 <= soma <= 400.0,'P31-C3A: primeira acumulacao invalida'
+31,instrumentados/esbmc/diagnosticos/31/p31_c3b.py,27,0.0 <= soma <= 800.0,'P31-C3B: segunda acumulacao invalida'
+31,instrumentados/esbmc/diagnosticos/31/p31_c3c.py,27,0.0 <= soma <= 1200.0,'P31-C3C: terceira acumulacao invalida'
+35,instrumentados/esbmc/35_sobrecorrente_mutante_p35_dominio.py,33,corrente > pickup,'P35: atuacao na fronteira singular'
+35,instrumentados/esbmc/35_sobrecorrente_original_p35_dominio.py,33,corrente > pickup,'P35: atuacao na fronteira singular'
+38,instrumentados/esbmc/38_bateria_mutante_p38_c2.py,27,soc_final <= soc_inicial,'P38: aumento indevido do SOC durante descarga'
+38,instrumentados/esbmc/38_bateria_mutante_p38_dominio.py,46,soc_final <= soc_inicial,'P38: aumento indevido do SOC durante descarga'
+38,instrumentados/esbmc/38_bateria_original_p38_c2.py,27,soc_final <= soc_inicial,'P38: aumento indevido do SOC durante descarga'
+38,instrumentados/esbmc/38_bateria_original_p38_dominio.py,46,soc_final <= soc_inicial,'P38: aumento indevido do SOC durante descarga'
+38,instrumentados/esbmc/diagnosticos/38/p38_c1/p38_c1a.py,3,soc >= 0.0 and corrente > 0.0,
+38,instrumentados/esbmc/diagnosticos/38/p38_c1/p38_c1b.py,4,delta > 0.0,
+38,instrumentados/esbmc/diagnosticos/38/p38_c1/p38_c1c.py,4,delta > 0.0,
+38,instrumentados/esbmc/diagnosticos/38/p38_c1/p38_c1d.py,4,soc_final <= soc,
+38,instrumentados/esbmc/diagnosticos/38/p38_c1/p38_c1e.py,12,soc_final <= soc_inicial,'P38: aumento indevido do SOC durante descarga'
+38,instrumentados/esbmc/diagnosticos/38/p38_c1/p38_c1f.py,22,soc_final <= soc_inicial,'P38: aumento indevido do SOC durante descarga'
+38,instrumentados/esbmc/diagnosticos/38/p38_c1/p38_c1g.py,46,soc_final <= soc_inicial,'P38: aumento indevido do SOC durante descarga'
+38,instrumentados/esbmc/diagnosticos/38/p38_c1/p38_c1h.py,27,soc_final <= soc_inicial,'P38: aumento indevido do SOC durante descarga'
+39,instrumentados/esbmc/39_mppt_mutante_p39_c2.py,44,perturbacao < 0.0,'P39: direcao incorreta da perturbacao MPPT'
+39,instrumentados/esbmc/39_mppt_mutante_p39_dominio.py,46,perturbacao < 0.0,'P39: direcao incorreta da perturbacao MPPT'
+39,instrumentados/esbmc/39_mppt_original_p39_c2.py,44,perturbacao < 0.0,'P39: direcao incorreta da perturbacao MPPT'
+39,instrumentados/esbmc/39_mppt_original_p39_dominio.py,46,perturbacao < 0.0,'P39: direcao incorreta da perturbacao MPPT'
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1a.py,14,p_ant < p_atual,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1a.py,15,v_ant > v_atual,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1b.py,11,delta_p > 0.0,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1c.py,11,delta_v < 0.0,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1d.py,16,delta_p > 0.0,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1d.py,17,delta_v < 0.0,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1e.py,28,perturbacao < 0.0,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1f.py,31,perturbacao < 0.0,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1g.py,37,perturbacao < 0.0,
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1h.py,46,perturbacao < 0.0,'P39: direcao incorreta da perturbacao MPPT'
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1i.py,44,perturbacao < 0.0,'P39: direcao incorreta da perturbacao MPPT'
+39,instrumentados/esbmc/diagnosticos/39/p39_c1/p39_c1j.py,44,perturbacao < 0.0,'P39: direcao incorreta da perturbacao MPPT'

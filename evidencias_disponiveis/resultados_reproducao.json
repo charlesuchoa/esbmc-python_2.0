@@ -1,0 +1,393 @@
+[
+  {
+    "id": "01",
+    "programa": "01_lei_de_ohm_circuito_cc.py",
+    "versao": "original",
+    "arquivo": "originais/01_lei_de_ohm_circuito_cc.py",
+    "sha256": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "funcao": "corrente",
+    "argumentos": [
+      12.0,
+      9.556109311675635e-299
+    ],
+    "parametros_complementares": {
+      "tensao_v": 12.0
+    },
+    "entradas_simbolicas": {
+      "resistencia_ohm": {
+        "decimal": "9.5561093116756347e-299",
+        "float_hex": "0x1.fff900d4cbec0p-991",
+        "ieee754_hex": "0x020fff900d4cbec0",
+        "ieee754_bin": "0000001000001111111111111001000000001101010011001011111011000000"
+      }
+    },
+    "resultado": 1.2557411817525387e+299,
+    "resultado_repr": "1.2557411817525387e+299",
+    "resultado_ieee754": {
+      "decimal": "1.2557411817525387e+299",
+      "float_hex": "0x1.80053f72c2f25p+993",
+      "ieee754_hex": "0x7e080053f72c2f25",
+      "ieee754_bin": "0111111000001000000000000101001111110111001011000010111100100101"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": true
+  },
+  {
+    "id": "01",
+    "programa": "01_lei_de_ohm_circuito_cc.py",
+    "versao": "mutante",
+    "arquivo": "lote_inicial/01_lei_de_ohm_circuito_cc.py",
+    "sha256": "03ca7a5327d63f0c3261f1df495b7849752c33e7b8eb4e1dea6ac7a34ea9320d",
+    "funcao": "corrente",
+    "argumentos": [
+      12.0,
+      9.556109311675635e-299
+    ],
+    "parametros_complementares": {
+      "tensao_v": 12.0
+    },
+    "entradas_simbolicas": {
+      "resistencia_ohm": {
+        "decimal": "9.5561093116756347e-299",
+        "float_hex": "0x1.fff900d4cbec0p-991",
+        "ieee754_hex": "0x020fff900d4cbec0",
+        "ieee754_bin": "0000001000001111111111111001000000001101010011001011111011000000"
+      }
+    },
+    "resultado": null,
+    "resultado_repr": "None",
+    "resultado_ieee754": null,
+    "excecao": "ZeroDivisionError",
+    "mensagem_excecao": "float division by zero",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/consolidacao_global/CG01-C4B_20261207T164344727494710Z/reproduzir_cg01_c4b.py\", line 467, in <module>\n    valor = funcao(*argumentos)\n            ^^^^^^^^^^^^^^^^^^^\n  File \"/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py\", line 7, in corrente\n    return tensao_v / (resistencia_ohm - resistencia_ohm)\n           ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nZeroDivisionError: float division by zero\n",
+    "propriedade_satisfeita": false
+  },
+  {
+    "id": "02",
+    "programa": "02_divisor_de_tensao.py",
+    "versao": "original",
+    "arquivo": "originais/02_divisor_de_tensao.py",
+    "sha256": "0d3d1f9f40eb64c955c5cdf3e084537f95f8141d819f1c3d4b65fbb9713b9d60",
+    "funcao": "divisor_sem_carga",
+    "argumentos": [
+      10.0,
+      9992.000000000004,
+      1000.0
+    ],
+    "parametros_complementares": {
+      "vin": 10.0
+    },
+    "entradas_simbolicas": {
+      "r1": {
+        "decimal": "9992.0000000000036",
+        "float_hex": "0x1.3840000000002p+13",
+        "ieee754_hex": "0x40c3840000000002",
+        "ieee754_bin": "0100000011000011100001000000000000000000000000000000000000000010"
+      },
+      "r2": {
+        "decimal": "1000",
+        "float_hex": "0x1.f400000000000p+9",
+        "ieee754_hex": "0x408f400000000000",
+        "ieee754_bin": "0100000010001111010000000000000000000000000000000000000000000000"
+      }
+    },
+    "resultado": 0.9097525473071322,
+    "resultado_repr": "0.9097525473071322",
+    "resultado_ieee754": {
+      "decimal": "0.90975254730713218",
+      "float_hex": "0x1.d1cb15fc460e0p-1",
+      "ieee754_hex": "0x3fed1cb15fc460e0",
+      "ieee754_bin": "0011111111101101000111001011000101011111110001000110000011100000"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": true
+  },
+  {
+    "id": "02",
+    "programa": "02_divisor_de_tensao.py",
+    "versao": "mutante",
+    "arquivo": "lote_inicial/02_divisor_de_tensao.py",
+    "sha256": "81ba192583c042bd88168871849d78ae45418dbe0f44fb74acb5bbe1f2386363",
+    "funcao": "divisor_sem_carga",
+    "argumentos": [
+      10.0,
+      9992.000000000004,
+      1000.0
+    ],
+    "parametros_complementares": {
+      "vin": 10.0
+    },
+    "entradas_simbolicas": {
+      "r1": {
+        "decimal": "9992.0000000000036",
+        "float_hex": "0x1.3840000000002p+13",
+        "ieee754_hex": "0x40c3840000000002",
+        "ieee754_bin": "0100000011000011100001000000000000000000000000000000000000000010"
+      },
+      "r2": {
+        "decimal": "1000",
+        "float_hex": "0x1.f400000000000p+9",
+        "ieee754_hex": "0x408f400000000000",
+        "ieee754_bin": "0100000010001111010000000000000000000000000000000000000000000000"
+      }
+    },
+    "resultado": 9.090247452692868,
+    "resultado_repr": "9.090247452692868",
+    "resultado_ieee754": {
+      "decimal": "9.0902474526928678",
+      "float_hex": "0x1.22e34ea03b9f2p+3",
+      "ieee754_hex": "0x40222e34ea03b9f2",
+      "ieee754_bin": "0100000000100010001011100011010011101010000000111011100111110010"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": false
+  },
+  {
+    "id": "03",
+    "programa": "03_associacao_resistores.py",
+    "versao": "original",
+    "arquivo": "originais/03_associacao_resistores.py",
+    "sha256": "a1b3b7690027cdadf489c5e5854c4d227e61afffa66bb08ac1f4c6b06a953b39",
+    "funcao": "serie",
+    "argumentos": [
+      [
+        256.0000000000018,
+        128.0
+      ]
+    ],
+    "parametros_complementares": {
+      "quantidade_resistores": 2
+    },
+    "entradas_simbolicas": {
+      "r1": {
+        "decimal": "256.00000000000182",
+        "float_hex": "0x1.0000000000020p+8",
+        "ieee754_hex": "0x4070000000000020",
+        "ieee754_bin": "0100000001110000000000000000000000000000000000000000000000100000"
+      },
+      "r2": {
+        "decimal": "128",
+        "float_hex": "0x1.0000000000000p+7",
+        "ieee754_hex": "0x4060000000000000",
+        "ieee754_bin": "0100000001100000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "resultado": 384.0000000000018,
+    "resultado_repr": "384.0000000000018",
+    "resultado_ieee754": {
+      "decimal": "384.00000000000182",
+      "float_hex": "0x1.8000000000020p+8",
+      "ieee754_hex": "0x4078000000000020",
+      "ieee754_bin": "0100000001111000000000000000000000000000000000000000000000100000"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": true
+  },
+  {
+    "id": "03",
+    "programa": "03_associacao_resistores.py",
+    "versao": "mutante",
+    "arquivo": "lote_inicial/03_associacao_resistores.py",
+    "sha256": "e86d39689645ad1d2ed825b770e3dc44a9267bddc5a36ccefd66d978573e531c",
+    "funcao": "serie",
+    "argumentos": [
+      [
+        256.0000000000018,
+        128.0
+      ]
+    ],
+    "parametros_complementares": {
+      "quantidade_resistores": 2
+    },
+    "entradas_simbolicas": {
+      "r1": {
+        "decimal": "256.00000000000182",
+        "float_hex": "0x1.0000000000020p+8",
+        "ieee754_hex": "0x4070000000000020",
+        "ieee754_bin": "0100000001110000000000000000000000000000000000000000000000100000"
+      },
+      "r2": {
+        "decimal": "128",
+        "float_hex": "0x1.0000000000000p+7",
+        "ieee754_hex": "0x4060000000000000",
+        "ieee754_bin": "0100000001100000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "resultado": -384.0000000000018,
+    "resultado_repr": "-384.0000000000018",
+    "resultado_ieee754": {
+      "decimal": "-384.00000000000182",
+      "float_hex": "-0x1.8000000000020p+8",
+      "ieee754_hex": "0xc078000000000020",
+      "ieee754_bin": "1100000001111000000000000000000000000000000000000000000000100000"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": false
+  },
+  {
+    "id": "04",
+    "programa": "04_ponte_wheatstone.py",
+    "versao": "original",
+    "arquivo": "originais/04_ponte_wheatstone.py",
+    "sha256": "355f3b248412a430ba4a15ff305dece860c7d6fc7742e5cb7c126581b3fb14f0",
+    "funcao": "saida_ponte",
+    "argumentos": [
+      5.0,
+      128.00000000001455,
+      128.00000000001455,
+      128.00000000001455,
+      128.00000000001455
+    ],
+    "parametros_complementares": {
+      "vin": 5.0,
+      "configuracao": "R1=R2=R3=R4"
+    },
+    "entradas_simbolicas": {
+      "r": {
+        "decimal": "128.00000000001455",
+        "float_hex": "0x1.0000000000200p+7",
+        "ieee754_hex": "0x4060000000000200",
+        "ieee754_bin": "0100000001100000000000000000000000000000000000000000001000000000"
+      }
+    },
+    "resultado": 0.0,
+    "resultado_repr": "0.0",
+    "resultado_ieee754": {
+      "decimal": "0",
+      "float_hex": "0x0.0p+0",
+      "ieee754_hex": "0x0000000000000000",
+      "ieee754_bin": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": true
+  },
+  {
+    "id": "04",
+    "programa": "04_ponte_wheatstone.py",
+    "versao": "mutante",
+    "arquivo": "lote_inicial/04_ponte_wheatstone.py",
+    "sha256": "8b8dd0c718c1a624920b3f94d188e8d8c83c4de829f92578e60b0014d513ebc1",
+    "funcao": "saida_ponte",
+    "argumentos": [
+      5.0,
+      128.00000000001455,
+      128.00000000001455,
+      128.00000000001455,
+      128.00000000001455
+    ],
+    "parametros_complementares": {
+      "vin": 5.0,
+      "configuracao": "R1=R2=R3=R4"
+    },
+    "entradas_simbolicas": {
+      "r": {
+        "decimal": "128.00000000001455",
+        "float_hex": "0x1.0000000000200p+7",
+        "ieee754_hex": "0x4060000000000200",
+        "ieee754_bin": "0100000001100000000000000000000000000000000000000000001000000000"
+      }
+    },
+    "resultado": 5.0,
+    "resultado_repr": "5.0",
+    "resultado_ieee754": {
+      "decimal": "5",
+      "float_hex": "0x1.4000000000000p+2",
+      "ieee754_hex": "0x4014000000000000",
+      "ieee754_bin": "0100000000010100000000000000000000000000000000000000000000000000"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": false
+  },
+  {
+    "id": "05",
+    "programa": "05_rc_carga_descarga.py",
+    "versao": "original",
+    "arquivo": "originais/05_rc_carga_descarga.py",
+    "sha256": "be5c798b0c0a416221d3c9afb228cdcfa266a351b769cc8026836a6ef394e943",
+    "funcao": "tensao_carga",
+    "argumentos": [
+      1.0,
+      1000.0,
+      0.001,
+      0.0
+    ],
+    "parametros_complementares": {
+      "r": 1000.0,
+      "c": 0.001,
+      "tempo": 0.0
+    },
+    "entradas_simbolicas": {
+      "vfonte": {
+        "decimal": "1",
+        "float_hex": "0x1.0000000000000p+0",
+        "ieee754_hex": "0x3ff0000000000000",
+        "ieee754_bin": "0011111111110000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "resultado": 0.0,
+    "resultado_repr": "0.0",
+    "resultado_ieee754": {
+      "decimal": "0",
+      "float_hex": "0x0.0p+0",
+      "ieee754_hex": "0x0000000000000000",
+      "ieee754_bin": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": true
+  },
+  {
+    "id": "05",
+    "programa": "05_rc_carga_descarga.py",
+    "versao": "mutante",
+    "arquivo": "lote_inicial/05_rc_carga_descarga.py",
+    "sha256": "64576b9b2e1e163fcc266ad6ce6c6697c093c0116f749a97a4b6174dcc8dad31",
+    "funcao": "tensao_carga",
+    "argumentos": [
+      1.0,
+      1000.0,
+      0.001,
+      0.0
+    ],
+    "parametros_complementares": {
+      "r": 1000.0,
+      "c": 0.001,
+      "tempo": 0.0
+    },
+    "entradas_simbolicas": {
+      "vfonte": {
+        "decimal": "1",
+        "float_hex": "0x1.0000000000000p+0",
+        "ieee754_hex": "0x3ff0000000000000",
+        "ieee754_bin": "0011111111110000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "resultado": 2.0,
+    "resultado_repr": "2.0",
+    "resultado_ieee754": {
+      "decimal": "2",
+      "float_hex": "0x1.0000000000000p+1",
+      "ieee754_hex": "0x4000000000000000",
+      "ieee754_bin": "0100000000000000000000000000000000000000000000000000000000000000"
+    },
+    "excecao": null,
+    "mensagem_excecao": null,
+    "traceback": null,
+    "propriedade_satisfeita": false
+  }
+]

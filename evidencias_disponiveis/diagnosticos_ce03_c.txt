@@ -1,0 +1,859 @@
+================================================================================
+{
+  "id": "P01",
+  "programa": "01_lei_de_ohm_circuito_cc.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "ZeroDivisionError",
+  "ferramenta": "python",
+  "status": "ERRO_EXECUCAO",
+  "quantidade_achados": "",
+  "sha256_programa": "03ca7a5327d63f0c3261f1df495b7849752c33e7b8eb4e1dea6ac7a34ea9320d",
+  "inicio_utc": "2026-12-08T18:31:31.695067+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.022861,
+  "cpu_usuario_s": "0.01",
+  "cpu_sistema_s": "0.00",
+  "rss_kib": "9600",
+  "stdout_bytes": 0,
+  "stderr_bytes": 943,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/python/P01/mutante"
+}
+
+--- stdout.txt ---
+
+
+--- stderr.txt ---
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 52, in <module>
+    main()
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 47, in main
+    resultado = analisar_carga(tensao, resistencia, tempo)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 23, in analisar_carga
+    i = corrente(tensao_v, resistencia_ohm)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 7, in corrente
+    return tensao_v / (resistencia_ohm - resistencia_ohm)
+           ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero
+
+
+================================================================================
+{
+  "id": "P03",
+  "programa": "03_associacao_resistores.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Incorrecao funcional",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "e86d39689645ad1d2ed825b770e3dc44a9267bddc5a36ccefd66d978573e531c",
+  "inicio_utc": "2026-12-08T18:31:33.325114+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.134321,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20844",
+  "stdout_bytes": 148,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P03/mutante"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/03_associacao_resistores.py:44:80: E501 line too long (90 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P03",
+  "programa": "03_associacao_resistores.py",
+  "variante": "original_referencia",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Incorrecao funcional",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "a1b3b7690027cdadf489c5e5854c4d227e61afffa66bb08ac1f4c6b06a953b39",
+  "inicio_utc": "2026-12-08T18:31:33.681954+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.14202,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20968",
+  "stdout_bytes": 145,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P03/original_referencia"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/03_associacao_resistores.py:44:80: E501 line too long (90 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P06",
+  "programa": "06_filtro_rc_passa_baixa.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "ee5204165e029ae2e07d742a445d2591465cd95465692dbd24678fc8828df956",
+  "inicio_utc": "2026-12-08T18:31:35.464345+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.140956,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20840",
+  "stdout_bytes": 145,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P06/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/06_filtro_rc_passa_baixa.py:35:80: E501 line too long (86 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P07",
+  "programa": "07_filtro_rc_passa_alta.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "e773c64255b5bdae6eb44412a5ce45a57b7f874f510196c22be3c8adf67ccdbd",
+  "inicio_utc": "2026-12-08T18:31:35.830074+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.141945,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20716",
+  "stdout_bytes": 145,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P07/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/07_filtro_rc_passa_alta.py:37:80: E501 line too long (101 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P08",
+  "programa": "08_filtro_rl_passa_baixa.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 2,
+  "sha256_programa": "a192498d5f11f1741e5c034f77c7a91772ef0e7ebb6d062e2347acfbeb131fd3",
+  "inicio_utc": "2026-12-08T18:31:36.190406+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.132503,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20716",
+  "stdout_bytes": 274,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P08/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/08_filtro_rl_passa_baixa.py:9:28: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/08_filtro_rl_passa_baixa.py:25:5: E741 ambiguous variable name 'l'
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P09",
+  "programa": "09_circuito_rl_transitorio.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Violacao de limite",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 4,
+  "sha256_programa": "b638e795f6f9200c987f9e03c7a17875ce32674a66d73fb419bfdc5463d6db09",
+  "inicio_utc": "2026-12-08T18:31:36.551579+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.139056,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20840",
+  "stdout_bytes": 570,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P09/mutante"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:9:32: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:15:32: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:20:21: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:27:5: E741 ambiguous variable name 'l'
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P09",
+  "programa": "09_circuito_rl_transitorio.py",
+  "variante": "original_referencia",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Violacao de limite",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 4,
+  "sha256_programa": "cf1f688d007bc0a6cad17e1ecb04c23c96c2399c1ca15312fd33fabdcf811c62",
+  "inicio_utc": "2026-12-08T18:31:36.903153+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.141076,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20712",
+  "stdout_bytes": 558,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P09/original_referencia"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:9:32: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:15:32: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:20:21: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:27:5: E741 ambiguous variable name 'l'
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P10",
+  "programa": "10_ressonancia_rlc.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 3,
+  "sha256_programa": "22578e91b7d787048fd60e3ccae0ee16b05bb55ae785117353328f3bf2225ac4",
+  "inicio_utc": "2026-12-08T18:31:37.254276+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.140094,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20712",
+  "stdout_bytes": 394,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P10/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:9:28: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:13:30: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:24:5: E741 ambiguous variable name 'l'
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P11",
+  "programa": "11_impedancia_complexa_ac.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 2,
+  "sha256_programa": "d1fcb0eb03d2315af59c62e9bb341b5917a1d4daf069cbc66320aa660850b2b9",
+  "inicio_utc": "2026-12-08T18:31:37.613042+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.142536,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20844",
+  "stdout_bytes": 277,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P11/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/11_impedancia_complexa_ac.py:14:21: E741 ambiguous variable name 'l'
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/11_impedancia_complexa_ac.py:36:5: E741 ambiguous variable name 'l'
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P14",
+  "programa": "14_sistema_trifasico_equilibrado.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "348f3693b0887f442194544b8d63cfba751f9523c1e5880ddf79a2903524ad00",
+  "inicio_utc": "2026-12-08T18:31:39.039448+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.141088,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20972",
+  "stdout_bytes": 153,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P14/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/14_sistema_trifasico_equilibrado.py:36:80: E501 line too long (91 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P16",
+  "programa": "16_transformador_regulacao.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "fdaa51af5b00cd74302a17bd62b14696716c0bd235f5471d14380075a47df6b0",
+  "inicio_utc": "2026-12-08T18:31:40.119805+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.137797,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20712",
+  "stdout_bytes": 147,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P16/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/16_transformador_regulacao.py:30:80: E501 line too long (87 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P22",
+  "programa": "22_regulador_zener.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Incorrecao funcional",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "cb8d49becb87a83e8b33b1459f709f4d62eedece73ca2995ce944b698ebd0e37",
+  "inicio_utc": "2026-12-08T18:31:42.622479+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.138348,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20716",
+  "stdout_bytes": 142,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P22/mutante"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/22_regulador_zener.py:34:80: E501 line too long (97 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P22",
+  "programa": "22_regulador_zener.py",
+  "variante": "original_referencia",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Incorrecao funcional",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "177e0468993a9a56fe8dae563357c0a359a53db9da20ea07c4cafc21775d97fa",
+  "inicio_utc": "2026-12-08T18:31:42.985718+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.140996,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20716",
+  "stdout_bytes": 139,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P22/original_referencia"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/22_regulador_zener.py:34:80: E501 line too long (97 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P23",
+  "programa": "23_transistor_bjt_polarizacao.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "1be0b807ab3e38c51ff59694c98ab258c17d62284cc617fd0ad7481a901cbcf2",
+  "inicio_utc": "2026-12-08T18:31:43.347941+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.133804,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20712",
+  "stdout_bytes": 150,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P23/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/23_transistor_bjt_polarizacao.py:34:80: E501 line too long (98 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P25",
+  "programa": "25_amplificador_operacional_inversor.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Incorrecao funcional",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "eecba172d532086e687180790fba48a19e05a6aedb8bc6ad3426d547bdc8b854",
+  "inicio_utc": "2026-12-08T18:31:44.061586+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.133186,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.00",
+  "rss_kib": "20844",
+  "stdout_bytes": 160,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P25/mutante"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/25_amplificador_operacional_inversor.py:32:80: E501 line too long (86 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P25",
+  "programa": "25_amplificador_operacional_inversor.py",
+  "variante": "original_referencia",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Incorrecao funcional",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "bd02c56a260711e28dc5b34f580410be06735cb101f00a949bb186e2ae16d83a",
+  "inicio_utc": "2026-12-08T18:31:44.414116+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.139903,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20712",
+  "stdout_bytes": 157,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P25/original_referencia"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/25_amplificador_operacional_inversor.py:32:80: E501 line too long (86 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P28",
+  "programa": "28_adc_quantizacao.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Violacao de limite",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "606d25ecbe4fb5b4de8551b981d9caed273605961a73b3f975215e735ba4f73e",
+  "inicio_utc": "2026-12-08T18:31:45.483927+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.132796,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20840",
+  "stdout_bytes": 142,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P28/mutante"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/28_adc_quantizacao.py:33:80: E501 line too long (85 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P28",
+  "programa": "28_adc_quantizacao.py",
+  "variante": "original_referencia",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Violacao de limite",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "07ec15576004b70dd1e1cdecf331518c168f5ba5ac6788acdbeacc043aba3e79",
+  "inicio_utc": "2026-12-08T18:31:45.842006+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.132952,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20840",
+  "stdout_bytes": 139,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P28/original_referencia"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/28_adc_quantizacao.py:33:80: E501 line too long (85 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P29",
+  "programa": "29_dac_pwm_media.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "9f412f1ed67056354d5cd830afe948e5e5689fe42102c51289dc7ab3cf50f143",
+  "inicio_utc": "2026-12-08T18:31:46.201668+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.138734,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20844",
+  "stdout_bytes": 137,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P29/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/29_dac_pwm_media.py:29:80: E501 line too long (86 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P30",
+  "programa": "30_amostragem_aliasing.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "97a4c15c1391f079f5651e20afd88536210d2612339e950ee19b26194aa46063",
+  "inicio_utc": "2026-12-08T18:31:46.562737+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.133467,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.02",
+  "rss_kib": "20844",
+  "stdout_bytes": 143,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P30/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/30_amostragem_aliasing.py:24:80: E501 line too long (81 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P31",
+  "programa": "31_estimador_rms.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Erro de dominio",
+  "ferramenta": "python",
+  "status": "ERRO_EXECUCAO",
+  "quantidade_achados": "",
+  "sha256_programa": "f582950ddf8e3e63447f298af9876f74fbf7f78dc269c2bad667e2455b6c50fc",
+  "inicio_utc": "2026-12-08T18:31:46.699763+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.017304,
+  "cpu_usuario_s": "0.01",
+  "cpu_sistema_s": "0.00",
+  "rss_kib": "9856",
+  "stdout_bytes": 47,
+  "stderr_bytes": 635,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/python/P31/mutante"
+}
+
+--- stdout.txt ---
+=== Estimador RMS ===
+Média=0.0000
+RMS=0.0000
+
+
+--- stderr.txt ---
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 36, in <module>
+    main()
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 30, in main
+    print(f"Fator de crista={fator_crista(amostras):.4f}")
+                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 22, in fator_crista
+    return pico / rms(amostras)
+           ~~~~~^~~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero
+
+
+================================================================================
+{
+  "id": "P33",
+  "programa": "33_queda_tensao_cabo.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "48adc94f01b342424d9e96eda0a93bc52183fadd1c614b9a9e8ef095bf29cde3",
+  "inicio_utc": "2026-12-08T18:31:47.977435+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.140174,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20844",
+  "stdout_bytes": 142,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P33/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/33_queda_tensao_cabo.py:30:80: E501 line too long (100 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P35",
+  "programa": "35_protecao_sobrecorrente.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "ZeroDivisionError",
+  "ferramenta": "python",
+  "status": "ERRO_EXECUCAO",
+  "quantidade_achados": "",
+  "sha256_programa": "91147a1735421d91a30882f284bf5cb4a68d428cf500e93674e704354ed3df33",
+  "inicio_utc": "2026-12-08T18:31:48.476479+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.020922,
+  "cpu_usuario_s": "0.01",
+  "cpu_sistema_s": "0.00",
+  "rss_kib": "9472",
+  "stdout_bytes": 72,
+  "stderr_bytes": 688,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/python/P35/mutante"
+}
+
+--- stdout.txt ---
+=== Relé de Sobrecorrente ===
+I=  80.0 A | atua=False | tempo=infinito
+
+
+--- stderr.txt ---
+Traceback (most recent call last):
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 29, in <module>
+    main()
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 22, in main
+    tempo = tempo_iec_normal_inverso(i, pickup, tms)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 8, in tempo_iec_normal_inverso
+    return tms * 0.14 / (m ** 0.02 - 1.0)
+           ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero
+
+
+================================================================================
+{
+  "id": "P37",
+  "programa": "37_painel_solar_modelo.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "13eeede1be68309c8379f36a07a76148750de63aa4d86f485cc4ee348fbb8e7f",
+  "inicio_utc": "2026-12-08T18:31:49.766581+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.133816,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20716",
+  "stdout_bytes": 143,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P37/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/37_painel_solar_modelo.py:28:80: E501 line too long (84 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P39",
+  "programa": "39_mppt_perturba_observa.py",
+  "variante": "mutante",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Incorrecao funcional",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 2,
+  "sha256_programa": "2a0275234eee58b8f422a370fcef863a5dde1e5188bc58526c5db87ca16a16c3",
+  "inicio_utc": "2026-12-08T18:31:50.840778+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.14072,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20968",
+  "stdout_bytes": 296,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P39/mutante"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/39_mppt_perturba_observa.py:26:80: E501 line too long (81 > 79 characters)
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/39_mppt_perturba_observa.py:34:80: E501 line too long (83 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P39",
+  "programa": "39_mppt_perturba_observa.py",
+  "variante": "original_referencia",
+  "classe_referencia": "defeito_semeado",
+  "categoria_defeito": "Incorrecao funcional",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 2,
+  "sha256_programa": "5fe51c3d0f4983b660b21060e00b4b3a5516cbb54f1a5847ea6e5240440722ae",
+  "inicio_utc": "2026-12-08T18:31:51.208961+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.134001,
+  "cpu_usuario_s": "0.11",
+  "cpu_sistema_s": "0.02",
+  "rss_kib": "20964",
+  "stdout_bytes": 290,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P39/original_referencia"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/39_mppt_perturba_observa.py:26:80: E501 line too long (81 > 79 characters)
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/39_mppt_perturba_observa.py:34:80: E501 line too long (83 > 79 characters)
+
+
+--- stderr.txt ---
+
+
+================================================================================
+{
+  "id": "P40",
+  "programa": "40_inversor_pwm_trifasico.py",
+  "variante": "sem_mutacao",
+  "classe_referencia": "sem_mutacao",
+  "categoria_defeito": "",
+  "ferramenta": "flake8",
+  "status": "FINDINGS",
+  "quantidade_achados": 1,
+  "sha256_programa": "7f141dc17e46e651eb29b5f428c2771692277f12bc7885172612d38a6d23289e",
+  "inicio_utc": "2026-12-08T18:31:51.568907+00:00",
+  "codigo_saida": 1,
+  "duracao_s": 0.140874,
+  "cpu_usuario_s": "0.12",
+  "cpu_sistema_s": "0.01",
+  "rss_kib": "20840",
+  "stdout_bytes": 146,
+  "stderr_bytes": 0,
+  "diretorio_evidencias": "resultados/CE03-C_20261208T183131671959Z/flake8/P40/sem_mutacao"
+}
+
+--- stdout.txt ---
+/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/40_inversor_pwm_trifasico.py:32:80: E501 line too long (82 > 79 characters)
+
+
+--- stderr.txt ---
+
+

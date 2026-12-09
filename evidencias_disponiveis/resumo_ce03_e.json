@@ -1,0 +1,15 @@
+{
+  "total": 26,
+  "por_variante": {
+    "sem_mutacao": {
+      "SIGABRT": 13,
+      "SUCCESS": 8,
+      "SIGSEGV": 2,
+      "FAIL": 1
+    },
+    "corrigido_proposto": {
+      "SIGABRT": 2
+    }
+  },
+  "timeout_s": 60
+}
