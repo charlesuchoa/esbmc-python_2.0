@@ -1,0 +1,118 @@
+CE05-H1 – REPRODUÇÃO E REDUÇÃO DE DIAGNÓSTICOS DO ESBMC-PYTHON
+Dissertação PPGEE/UFAM – Francisco Charles Uchoa de Lima
+Campanha CE05-H: reprodutores mínimos e issues do ESBMC (em andamento)
+
+OBJETIVO
+Atender à observação LC33 do orientador: investigar os erros internos do
+ESBMC, reduzir os exemplos e verificar se a versão atual ainda os apresenta.
+CE05-H1 não é uma nova campanha de detecção de defeitos nos programas,
+nem garante que todos os diagnósticos sejam defeitos confirmados do ESBMC.
+Os diagnósticos históricos constam do capítulo 4 e dos registros CE03-E/E2/E3
+e CE05-D; os novos resultados dependerão da execução neste ambiente oficial.
+
+PLANO (41 entradas)
+- 12 casos completos congelados da CE05-D, com nove IDs distintos:
+  P05, P09, P12, P14, P21, P23, P33, P37 e P40 (9 IDs).
+  Separação de erros de sorts Z3, mismatch de tipo em cmath.phase,
+  passagem float para parâmetro int e perda de tipo aritmético.
+- 23 modelos históricos CE03-E2/E3 identificados pelo SHA-256 em
+  resultados_globais.csv. O controlador procura os arquivos .py nas pastas
+  do repositório e do benchmark, sem substituir por um arquivo parecido.
+  Modelos não localizados são explicitamente NÃO EXECUTADOS. A ausência
+  não representa correção da falha. Se houver cópias em outras pastas,
+  acrescente --model-dir /caminho/dos/modelos (repetível).
+- 6 sondas novas de código curto, derivadas das construções investigadas.
+  São hipóteses diagnósticas, não reproduções historicamente comprovadas.
+- Erros de memória, timeouts, SIGKILL sem causa demonstrada, violações
+  usuais de assertiva/unwinding não são tratados como bugs confirmados
+  do verificador. A lista de casos excluídos por recursos está em
+  triagem_recursos.json.
+
+CONFIGURAÇÃO
+ESBMC 8.8.0 (binário e commit congelados); Python do frontend 3.12.3;
+Z3, --floatbv, --unwind 20 nas entradas completas e nas sondas de modelo.
+Modelos históricos: --z3 --function verificar --assign-param-nondet,
+sem acrescentar --unwind/--floatbv à chamada descrita na metodologia CE03.
+Para controle de recursos, todos obedecem ao mesmo limite de 4 GiB de
+espaço de endereçamento (RLIMIT_AS), diferente de garantir 4 GiB de RSS.
+Limites: 900 s nas entradas completas (CE05-D); 60 s nos modelos
+históricos (CE03); 90 s nas sondas. A diferença de ambiente e a imposição
+explícita do limite de memória nos modelos históricos são registradas.
+Captura de --help e --list-solvers; --esbmc84 opcional para registrar
+versão e --help do binário 8.4, sem executar experimentos adicionais.
+Repo HEAD diferente do auditado é registrado se os 80 hashes conferirem.
+
+EXECUÇÃO NO UBUNTU
+1. Abrir terminal e extrair em pasta separada (ajustar Downloads se preciso):
+
+   cd "$HOME/mestrado/benchmark_verificacao_python_v1"
+   unzip -n "$HOME/Downloads/CE05-H1_executor.zip" -d "$PWD/ce05_h1_executor"
+
+2. Verificação prévia:
+   
+   .venv/bin/python ce05_h1_executor/ce05_h1.py --preflight
+
+   Se NÃO houver PREFLIGHT PASS, parar e enviar o erro.
+   Modelos históricos não localizados não impedem os casos congelados e
+   sondas; para localizar outros, execute o preflight com --model-dir.
+   Não altere arquivos originais nem substitua versões para contornar erro.
+   A execução não instala dependências, não usa internet, nem modifica o
+   repositório Git.
+
+3. Executar:
+   
+   .venv/bin/python ce05_h1_executor/ce05_h1.py --run
+
+   Se usou --model-dir no preflight, repita-o no --run.
+   Exemplo opcional:
+   .venv/bin/python ce05_h1_executor/ce05_h1.py --run --model-dir "$HOME/mestrado/modelos_historicos"
+
+   Se souber o caminho exato do binário histórico 8.4, pode acrescentar
+   --esbmc84 /caminho/do/esbmc-8.4 (apenas inventário, opcional).
+   Os limites padrão não devem ser alterados para a primeira execução.
+   O tempo total depende de quantos modelos históricos forem localizados,
+   dos resultados e dos custos das reduções. As entradas completas têm
+   orçamento de até 900 s individualmente; não há estimativa garantida.
+
+4. Ao terminar, aguarde ARQUIVO_FINAL=...
+   Envie SOMENTE o arquivo CE05-H1_<carimbo>_evidencias.tar.gz gerado em
+   resultados/, para auditoria. Não precisa enviar logs separados.
+   Caso interrompa com Ctrl+C, durante os experimentos o controlador tenta
+   consolidar as evidências parciais, identificadas como incompletas.
+
+REDUÇÃO CONTROLADA
+Somente após reprodução do diagnóstico esperado e do código de saída
+histórico (quando disponível), com teste concreto CPython bem-sucedido.
+Seleciona um representante de cada assinatura reproduzida, priorizando
+caso completo/histórico sobre sonda. Tentativas de remoção de instruções
+inteiras, sem apagar assertivas nem a entrada verificar; até 8 tentativas
+por família e orçamento de 180 s para iniciar novas tentativas. Cada
+tentativa do ESBMC até 60 s. A etapa final executa duas confirmações
+adicionais com o mesmo diagnóstico e código de saída. O teste concreto
+CPython é uma amostra, não prova de equivalência. O candidato ainda pode
+exigir redução manual, revisão semântica e repetição com a versão master.
+Toda tentativa é registrada; resultado com diagnóstico diferente, erro
+de sintaxe, erro no smoke test ou recurso insuficiente não é aceito.
+Não há garantia de minimalidade global, nem de que a falha seja causada
+por uma construção particular antes da auditoria.
+
+EVIDÊNCIAS: metadata.json; plan.json; results.csv/json; summary.json;
+cases/<ID>/source/case.py, input.json, cpython/smoke.json,
+baseline/{command.txt,stdout.log,stderr.log,time.txt,result.json};
+reductions/<assinatura>/...; reductions.json; SHA256SUMS.txt; executor
+congelado; captura das opções e solvers do ESBMC. Códigos de retorno,
+duração, comandos e hashes são preservados. Não publica issues, não
+commita e não realiza push. A decisão e redação de issues ocorrerão
+após auditoria CE05-H2, com busca de duplicatas e aprovação.
+
+REFERÊNCIAS PARA TRIAGEM
+https://github.com/esbmc/esbmc/releases
+https://github.com/esbmc/esbmc/issues
+https://github.com/esbmc/esbmc/blob/master/src/python-frontend/README.md
+
+VALIDAÇÃO AUXILIAR
+O controlador e os arquivos de sondas foram verificados sintaticamente
+e os casos congelados comparados ao manifesto histórico. Testes locais
+de classificação, busca exata, redução e empacotamento usam simulações
+explicitamente identificadas; não há resultados reais ESBMC deste
+ambiente auxiliar. As medições oficiais serão feitas no Ubuntu do autor.

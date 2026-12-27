@@ -1,0 +1,100 @@
+CE05-C — REEXECUÇÃO DAS DEMAIS TÉCNICAS
+PPGEE/UFAM | benchmark de verificação híbrida de programas Python
+Preparado em 16/12/2026.
+
+OBJETIVO
+Reexecutar, no ambiente Ubuntu histórico, CPython, Bandit, Flake8 e Hypothesis
+sobre os mesmos 56 casos distintos de CE03-C e CE03-D: 16 mutantes manuais,
+16 originais pareados e 24 programas sem mutação. São 224 execuções sequenciais.
+Não reexecuta o ESBMC (CE05-D/E/E1), não gera mutantes automáticos (CE05-F),
+não corrige código e não altera nenhum programa ou propriedade.
+
+ENTRADAS E INTEGRIDADE
+- ce05_c.py: controlador Python, novo para CE05-C.
+- ce03_d_congelado.py: cópia byte a byte do executor da CE05-F0.
+  SHA-256: a3a47b8c0730a2bed5fae6eca369df0435cac1651460bd2fed416b3ec227e516
+- manifesto_fontes_congelado.csv: manifesto auditado em CE05-F0 (80 hashes).
+- referencia_ce03_cd.csv: referência histórica de 224 registros extraída dos
+  resultados_globais.csv da CE04-BC (CE03-C: 168 e CE03-D: 56).
+- referencia_dependencias.txt: pip freeze registrado em CE05-F1.
+- verificacao_local.txt: testes auxiliares do controlador; NÃO são os resultados
+  experimentais oficiais da CE05-C.
+
+CONFIGURAÇÃO
+- Python 3.12.3, Bandit 1.9.4, Flake8 7.5.0, Hypothesis 6.170.34.
+- GNU time e GNU timeout, com 30 s para Python/Bandit/Flake8, 60 s para
+  Hypothesis e margem de encerramento de 5 s.
+- Hypothesis utiliza a propriedade CE03-D congelada: semente 20261208,
+  max_examples=1000, deadline=None e database=None.
+- Bandit em JSON e Flake8 isolado com formato padrão. As chamadas são explícitas
+  para a nova campanha; não se afirma equivalência literal aos comandos históricos
+  da CE03-C, que não estavam disponíveis na elaboração deste controlador.
+- Execução no snapshot independente dos 80 arquivos; o repositório é apenas lido.
+  Confere manifesto, fontes, commit (diferenças registradas), versões,
+  dependências, hashes do executor e da referência. Divergência de fonte,
+  manifesto ou versão principal impede a execução.
+- Não instala, atualiza ou baixa dependências. Não executa git add/push.
+- Diferença no HEAD, mantendo os 80 hashes, ou nas dependências indiretas é
+  registrada para auditoria, sem ser ocultada.
+
+COMANDOS (adaptar o caminho do ZIP se necessário)
+1. Abrir o terminal Ubuntu e extrair o pacote em pasta separada:
+
+   cd "$HOME/mestrado/benchmark_verificacao_python_v1"
+   unzip -n "$HOME/Downloads/CE05-C_executor.zip" -d "$PWD/ce05_c_executor"
+
+2. Verificação prévia (não executa programa do benchmark):
+
+   .venv/bin/python ce05_c_executor/ce05_c.py --preflight
+
+   Se o resultado não for PREFLIGHT PASS, parar e compartilhar a mensagem.
+   Não alterar código, manifesto, versões ou dependências para contornar o erro.
+
+3. Executar no mesmo ambiente:
+
+   .venv/bin/python ce05_c_executor/ce05_c.py --run
+
+   Os diretórios padrão são:
+   repositório: $HOME/mestrado/esbmc-python_2.0
+   workspace:   $HOME/mestrado/benchmark_verificacao_python_v1
+
+   Se forem diferentes, fornecer --repo e --workspace explicitamente.
+   Exemplo:
+   .venv/bin/python ce05_c_executor/ce05_c.py --repo /caminho/repositorio --workspace /caminho/benchmark --run
+
+4. Aguardar a linha ARQUIVO_FINAL=..._evidencias.tar.gz.
+   O controlador cria um diretório novo com carimbo temporal UTC.
+   Enviar SOMENTE o arquivo CE05-C_<carimbo>_evidencias.tar.gz para auditoria.
+   O SHA-256 do próprio arquivo é exibido e salvo a parte.
+
+EVIDÊNCIAS
+metadata.json, plano.csv, pip_freeze.txt, dados do ambiente, snapshot com 80
+fontes preservadas, logs stdout/stderr, comandos, retorno, tempo (GNU time
+e controlador), pico RSS, worker.json para Hypothesis e result.json por caso.
+results.csv/results.json: 224 registros (se execução completa).
+comparacao_ce03_ce05_c.csv: status, achados e custos históricos versus CE05-C;
+contracomparação de entradas e chamadas Hypothesis, sem equiparar desempenho.
+divergencias.csv ou divergencias.txt: diferenças de status/contagem.
+summary.json: estado por ferramenta e variante, métricas, divergências e
+integridade. SHA256SUMS.txt: manifesto com verificação interna após criar tar.gz.
+
+REFERÊNCIA HISTÓRICA (NÃO RESULTADO DA CE05-C)
+CPython: 53 sem exceção, 3 com exceção.
+Bandit: 56 NO_FINDINGS, 0 alertas.
+Flake8: 31 NO_FINDINGS, 25 FINDINGS (37 ocorrências).
+Hypothesis: 38 PASS e 18 FAIL (16 mutantes e P21/P23 sem mutação).
+Estes valores servem para confronto e não são impostos ao executor.
+Um resultado diferente é preservado como divergência para análise.
+TIMEOUT e SIGKILL são inconclusivos/diagnósticos de recursos; erros da
+infraestrutura não são contabilizados como detecção de defeitos.
+Não se calcula precisão global nem se identifica todo alerta como defeito.
+
+VALIDAÇÃO LOCAL
+O controlador foi compilado sintaticamente e testado com 224 chaves da
+referência, validação dos 80 hashes (originais congelados e mutantes de teste
+reconstruídos com os trechos exatos do manifesto), exceções, logs sintéticos,
+comparação e empacotamento. Uma execução auxiliar dos 56 casos CPython
+reproduziu os 56 vereditos históricos, mas em Python 3.12.16, não no ambiente
+oficial. Bandit/Flake8/Hypothesis e GNU time não estavam disponíveis no
+ambiente auxiliar; não há novas medições oficiais dessas ferramentas.
+A CE05-C só será concluída após a execução e auditoria do pacote do Ubuntu.

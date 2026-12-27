@@ -1,0 +1,44 @@
+{
+  "campaign": "CE05-F1",
+  "scope": "pilot",
+  "start_utc": "2026-12-16T02:58:30.307611+00:00",
+  "complete": true,
+  "commit": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "f0_sha256": "0c10177233ee30dbfb19cb868cb036a912b872a01900122c3596fb3c7d6f06ee",
+  "frozen_worker_sha256": "a3a47b8c0730a2bed5fae6eca369df0435cac1651460bd2fed416b3ec227e516",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "hypothesis": "6.170.34",
+  "cosmic_ray": "cosmic-ray, version 8.9.0",
+  "programs": [
+    "P01",
+    "P35"
+  ],
+  "seed": 20261208,
+  "max_examples": 1000,
+  "timeout_s": 60,
+  "planned_jobs": 179,
+  "source_integrity_after": true,
+  "excluded_baselines": [
+    "P21",
+    "P23"
+  ],
+  "end_utc": "2026-12-16T03:03:10.912363+00:00",
+  "completed_jobs": 179,
+  "counts": {
+    "SURVIVED": 164,
+    "KILLED": 10,
+    "INCONCLUSIVE": 5
+  },
+  "per_program": {
+    "P01": {
+      "SURVIVED": 74,
+      "KILLED": 6,
+      "INCONCLUSIVE": 5
+    },
+    "P35": {
+      "SURVIVED": 90,
+      "KILLED": 4
+    }
+  },
+  "pending_jobs": 0
+}

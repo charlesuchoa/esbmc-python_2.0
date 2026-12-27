@@ -1,0 +1,383 @@
+{
+  "campaign": "CE05-H2",
+  "planned": 36,
+  "recorded": 36,
+  "complete": true,
+  "status_counts": {
+    "ASSINATURA_EXATA": 10,
+    "ASSINATURA_NAO_REPRODUZIDA": 13,
+    "CONTROLE_SUCESSO": 8,
+    "INCONCLUSIVO_RECURSOS": 5
+  },
+  "classification_counts": {
+    "ARITHMETIC_TYPE_LOST": 3,
+    "VERIFICATION_FAILED_REVIEW": 1,
+    "VERIFICATION_SUCCESSFUL": 17,
+    "CMATH_PHASE_POINTER_STRUCT": 2,
+    "SIGABRT_OTHER": 2,
+    "FLOAT_TO_INT_PARAMETER": 2,
+    "Z3_FP_SORTS": 2,
+    "OTHER_INCONCLUSIVE": 2,
+    "TIMEOUT": 4,
+    "RESOURCE_MEMORY": 1
+  },
+  "confirmations": [
+    {
+      "family": "ABS_INT",
+      "case_id": "A00",
+      "lines": 7,
+      "bytes": 266,
+      "sha256": "987114508be9e4ca927d93a279139d1f0620d1bcef4fdd3008514cdf94117398",
+      "status": "CONFIRMADO_2_REPETICOES",
+      "role": "anchor",
+      "profile": "historical_model",
+      "exact_fragment": "Unsupported: abs() of the smallest int",
+      "controls": [
+        {
+          "case_id": "A03",
+          "status": "CONTROLE_SUCESSO",
+          "classification": "VERIFICATION_SUCCESSFUL"
+        }
+      ],
+      "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+    },
+    {
+      "family": "CMATH",
+      "case_id": "C01",
+      "lines": 7,
+      "bytes": 271,
+      "sha256": "6b4166c639ce47ac162e391717b13677e14703d0a3474c364ef3e6b4294c9851",
+      "status": "CONFIRMADO_2_REPETICOES",
+      "role": "candidate",
+      "profile": "full",
+      "exact_fragment": "type mismatch: got pointer, expected struct",
+      "controls": [
+        {
+          "case_id": "C04",
+          "status": "CONTROLE_SUCESSO",
+          "classification": "VERIFICATION_SUCCESSFUL"
+        }
+      ],
+      "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+    },
+    {
+      "family": "FLOAT_INT",
+      "case_id": "F01",
+      "lines": 4,
+      "bytes": 77,
+      "sha256": "5b3736d72c440b977d3f8933971e155a931b0dbed49b52a065b5e186d2f4919b",
+      "status": "CONFIRMADO_2_REPETICOES",
+      "role": "candidate",
+      "profile": "full",
+      "exact_fragment": "passing a float to an int parameter is not supported",
+      "controls": [
+        {
+          "case_id": "F03",
+          "status": "CONTROLE_SUCESSO",
+          "classification": "VERIFICATION_SUCCESSFUL"
+        },
+        {
+          "case_id": "F04",
+          "status": "CONTROLE_SUCESSO",
+          "classification": "VERIFICATION_SUCCESSFUL"
+        }
+      ],
+      "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+    },
+    {
+      "family": "JSON305",
+      "status": "SEM_CANDIDATO_REPRODUZIDO"
+    },
+    {
+      "family": "JSON_CONVERSION",
+      "status": "SEM_CANDIDATO_REPRODUZIDO"
+    },
+    {
+      "family": "SEGV",
+      "status": "SEM_CANDIDATO_REPRODUZIDO"
+    },
+    {
+      "family": "TYPE_LOST",
+      "case_id": "T02",
+      "lines": 5,
+      "bytes": 197,
+      "sha256": "8c8a85ad4c71c7b1c2b93fbac31edb8abe5d122e305186e58bf2363ce0fb8d3b",
+      "status": "CONFIRMADO_2_REPETICOES",
+      "role": "candidate",
+      "profile": "historical_model",
+      "exact_fragment": "Unsupported: arithmetic on a value whose type was lost",
+      "controls": [
+        {
+          "case_id": "T04",
+          "status": "CONTROLE_SUCESSO",
+          "classification": "VERIFICATION_SUCCESSFUL"
+        },
+        {
+          "case_id": "T06",
+          "status": "CONTROLE_SUCESSO",
+          "classification": "VERIFICATION_SUCCESSFUL"
+        }
+      ],
+      "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+    },
+    {
+      "family": "Z3_FP",
+      "case_id": "Z00",
+      "lines": 35,
+      "bytes": 744,
+      "sha256": "e5a503f70a860badda0fbce531901f513491b512a07f00e18a6d20a4754187e2",
+      "status": "CONFIRMADO_2_REPETICOES",
+      "role": "anchor",
+      "profile": "full",
+      "exact_fragment": "Z3 error fp sorts expected encountered",
+      "controls": [
+        {
+          "case_id": "Z04",
+          "status": "CONTROLE_SUCESSO",
+          "classification": "VERIFICATION_SUCCESSFUL"
+        }
+      ],
+      "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+    },
+    {
+      "family": "Z3_RM_FP",
+      "case_id": "R00",
+      "lines": 9,
+      "bytes": 241,
+      "sha256": "fbb67fd0893f0cbfad6acbcb2f01859765a603adb7665955e731ab4290282da3",
+      "status": "CONFIRMADO_2_REPETICOES",
+      "role": "anchor",
+      "profile": "historical_model",
+      "exact_fragment": "Z3 error rm and fp sorts expected encountered",
+      "controls": [
+        {
+          "case_id": "R03",
+          "status": "CONTROLE_SUCESSO",
+          "classification": "VERIFICATION_SUCCESSFUL"
+        }
+      ],
+      "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+    }
+  ],
+  "comparison_89": [
+    {
+      "case_id": "T00",
+      "family": "TYPE_LOST",
+      "sha256": "1d7d57bf0e8fe5d0ed88de36be7b5433729f85ad6107d08d2d71af3a33cb25d2",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "ARITHMETIC_TYPE_LOST",
+      "rc_88": 1,
+      "status_89": "ASSINATURA_EXATA",
+      "classification_89": "ARITHMETIC_TYPE_LOST",
+      "rc_89": 1,
+      "smoke_89": "PASS",
+      "repeat_89": "ASSINATURA_EXATA",
+      "same_signature_confirmed_89": true
+    },
+    {
+      "case_id": "T01",
+      "family": "TYPE_LOST",
+      "sha256": "550532cd5014bfa8b5e2e220051cdb646473370a0a53d0efa0fe006925ae75cf",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "ARITHMETIC_TYPE_LOST",
+      "rc_88": 1,
+      "status_89": "ASSINATURA_EXATA",
+      "classification_89": "ARITHMETIC_TYPE_LOST",
+      "rc_89": 1,
+      "smoke_89": "PASS",
+      "repeat_89": "ASSINATURA_EXATA",
+      "same_signature_confirmed_89": true
+    },
+    {
+      "case_id": "T02",
+      "family": "TYPE_LOST",
+      "sha256": "8c8a85ad4c71c7b1c2b93fbac31edb8abe5d122e305186e58bf2363ce0fb8d3b",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "ARITHMETIC_TYPE_LOST",
+      "rc_88": 1,
+      "status_89": "ASSINATURA_EXATA",
+      "classification_89": "ARITHMETIC_TYPE_LOST",
+      "rc_89": 1,
+      "smoke_89": "PASS",
+      "repeat_89": "ASSINATURA_EXATA",
+      "same_signature_confirmed_89": true
+    },
+    {
+      "case_id": "C00",
+      "family": "CMATH",
+      "sha256": "d92b8bc8a1259b0ef1a5e8095e96be20a8851d99c5467f732f4ffe4f5c5382f1",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "CMATH_PHASE_POINTER_STRUCT",
+      "rc_88": 134,
+      "status_89": "ASSINATURA_EXATA",
+      "classification_89": "CMATH_PHASE_POINTER_STRUCT",
+      "rc_89": 134,
+      "smoke_89": "PASS",
+      "repeat_89": "ASSINATURA_EXATA",
+      "same_signature_confirmed_89": true
+    },
+    {
+      "case_id": "C01",
+      "family": "CMATH",
+      "sha256": "6b4166c639ce47ac162e391717b13677e14703d0a3474c364ef3e6b4294c9851",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "CMATH_PHASE_POINTER_STRUCT",
+      "rc_88": 134,
+      "status_89": "ASSINATURA_EXATA",
+      "classification_89": "CMATH_PHASE_POINTER_STRUCT",
+      "rc_89": 134,
+      "smoke_89": "PASS",
+      "repeat_89": "ASSINATURA_EXATA",
+      "same_signature_confirmed_89": true
+    },
+    {
+      "case_id": "F00",
+      "family": "FLOAT_INT",
+      "sha256": "2319c1cff4573e80d7ff66e5fb06c3d4c9af22b56c4d09826c5d21ef7883681d",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "FLOAT_TO_INT_PARAMETER",
+      "rc_88": 254,
+      "status_89": "ASSINATURA_NAO_REPRODUZIDA",
+      "classification_89": "FLOAT_TO_INT_PARAMETER",
+      "rc_89": 6,
+      "smoke_89": "PASS",
+      "repeat_89": null,
+      "same_signature_confirmed_89": false
+    },
+    {
+      "case_id": "F01",
+      "family": "FLOAT_INT",
+      "sha256": "5b3736d72c440b977d3f8933971e155a931b0dbed49b52a065b5e186d2f4919b",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "FLOAT_TO_INT_PARAMETER",
+      "rc_88": 254,
+      "status_89": "ASSINATURA_NAO_REPRODUZIDA",
+      "classification_89": "FLOAT_TO_INT_PARAMETER",
+      "rc_89": 6,
+      "smoke_89": "PASS",
+      "repeat_89": null,
+      "same_signature_confirmed_89": false
+    },
+    {
+      "case_id": "Z00",
+      "family": "Z3_FP",
+      "sha256": "e5a503f70a860badda0fbce531901f513491b512a07f00e18a6d20a4754187e2",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "Z3_FP_SORTS",
+      "rc_88": 134,
+      "status_89": "ASSINATURA_EXATA",
+      "classification_89": "Z3_FP_SORTS",
+      "rc_89": 134,
+      "smoke_89": "PASS",
+      "repeat_89": "ASSINATURA_EXATA",
+      "same_signature_confirmed_89": true
+    },
+    {
+      "case_id": "R00",
+      "family": "Z3_RM_FP",
+      "sha256": "fbb67fd0893f0cbfad6acbcb2f01859765a603adb7665955e731ab4290282da3",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "Z3_FP_SORTS",
+      "rc_88": 134,
+      "status_89": "ASSINATURA_EXATA",
+      "classification_89": "Z3_FP_SORTS",
+      "rc_89": 134,
+      "smoke_89": "PASS",
+      "repeat_89": "ASSINATURA_EXATA",
+      "same_signature_confirmed_89": true
+    },
+    {
+      "case_id": "A00",
+      "family": "ABS_INT",
+      "sha256": "987114508be9e4ca927d93a279139d1f0620d1bcef4fdd3008514cdf94117398",
+      "status_88": "ASSINATURA_EXATA",
+      "classification_88": "OTHER_INCONCLUSIVE",
+      "rc_88": 254,
+      "status_89": "ASSINATURA_NAO_REPRODUZIDA",
+      "classification_89": "OTHER_INCONCLUSIVE",
+      "rc_89": 6,
+      "smoke_89": "PASS",
+      "repeat_89": null,
+      "same_signature_confirmed_89": false
+    },
+    {
+      "case_id": "H01",
+      "family": "SEGV",
+      "sha256": "370e757426292eba2b466f26fe830a495c39cd69eb9b2ecd5e8c5aa01852c400",
+      "status_88": "ASSINATURA_NAO_REPRODUZIDA",
+      "classification_88": "OTHER_INCONCLUSIVE",
+      "rc_88": 254,
+      "status_89": "ASSINATURA_NAO_REPRODUZIDA",
+      "classification_89": "Z3_FP_SORTS",
+      "rc_89": 134,
+      "smoke_89": "PASS",
+      "repeat_89": null,
+      "same_signature_confirmed_89": false
+    },
+    {
+      "case_id": "H02",
+      "family": "SEGV",
+      "sha256": "efe52e7fad5e7b019e14e5298571e32d953c157ae6dc7e5f13f920f2e40ae822",
+      "status_88": "INCONCLUSIVO_RECURSOS",
+      "classification_88": "TIMEOUT",
+      "rc_88": 124,
+      "status_89": "ASSINATURA_NAO_REPRODUZIDA",
+      "classification_89": "VERIFICATION_SUCCESSFUL",
+      "rc_89": 0,
+      "smoke_89": "PASS",
+      "repeat_89": null,
+      "same_signature_confirmed_89": false
+    },
+    {
+      "case_id": "H03",
+      "family": "JSON305",
+      "sha256": "c6804bb2c57313eb310ef475c233097497de98bb4378d56f1315a2ba03a02ee1",
+      "status_88": "INCONCLUSIVO_RECURSOS",
+      "classification_88": "RESOURCE_MEMORY",
+      "rc_88": 2,
+      "status_89": "INCONCLUSIVO_RECURSOS",
+      "classification_89": "RESOURCE_MEMORY",
+      "rc_89": 2,
+      "smoke_89": "PASS",
+      "repeat_89": null,
+      "same_signature_confirmed_89": false
+    },
+    {
+      "case_id": "H04",
+      "family": "JSON305",
+      "sha256": "cb7fada369e653d266430b59acfc26b0072014479744e55563a2b464a8d4c2a6",
+      "status_88": "INCONCLUSIVO_RECURSOS",
+      "classification_88": "TIMEOUT",
+      "rc_88": 124,
+      "status_89": "ASSINATURA_NAO_REPRODUZIDA",
+      "classification_89": "VERIFICATION_SUCCESSFUL",
+      "rc_89": 0,
+      "smoke_89": "PASS",
+      "repeat_89": null,
+      "same_signature_confirmed_89": false
+    },
+    {
+      "case_id": "H05",
+      "family": "JSON_CONVERSION",
+      "sha256": "97caa8d57bcac510721e96d1b718a5e5043925505079183b8a6f93082eb6cab8",
+      "status_88": "INCONCLUSIVO_RECURSOS",
+      "classification_88": "TIMEOUT",
+      "rc_88": 124,
+      "status_89": "ASSINATURA_NAO_REPRODUZIDA",
+      "classification_89": "ARITHMETIC_TYPE_LOST",
+      "rc_89": 1,
+      "smoke_89": "PASS",
+      "repeat_89": null,
+      "same_signature_confirmed_89": false
+    }
+  ],
+  "release_89_supplied": true,
+  "release_89_integrity_after": true,
+  "repo_integrity_after": {
+    "expected": 80,
+    "errors": []
+  },
+  "snapshot_integrity_after": true,
+  "esbmc_integrity_after": true,
+  "scope": "No GitHub issue published. Historical retests are bounded with explicit unwind 20; absence of signature is not proof of a fix."
+}

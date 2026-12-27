@@ -1,0 +1,5 @@
+ferramenta,n,historical_matches,historical_divergences,achados,chamadas,controller_total_s,controller_media_s,controller_max_s,gnu_time_total_s,rss_max_kib,historical_total_s,historical_rss_max_kib
+python,56,56,0,,,1.120219,0.020004,0.022505,0.62,9728,1.095945,10112
+bandit,56,56,0,0,,11.044637,0.197226,0.244221,10.7,27520,10.78253,27776
+flake8,56,56,0,37,,7.817172,0.139592,0.153529,7.44,20592,7.638738,20972
+hypothesis,56,56,0,,40021,40.795364,0.728489,2.450359,40.41,88672,41.15702,88960

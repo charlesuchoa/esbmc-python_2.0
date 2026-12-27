@@ -1,0 +1,107 @@
+{
+  "campaign": "CE05-H1",
+  "planned": 41,
+  "recorded": 41,
+  "not_run_missing": 0,
+  "executed": 41,
+  "comparison_counts": {
+    "ASSINATURA_REPRODUZIDA": 13,
+    "INCONCLUSIVO_RECURSOS": 12,
+    "OUTRO_DIAGNOSTICO": 8,
+    "ASSINATURA_NAO_OBSERVADA_NESTA_EXECUCAO": 6,
+    "REVISAR_DIAGNOSTICO_HISTORICO": 2
+  },
+  "classification_counts": {
+    "Z3_FP_SORTS": 3,
+    "CMATH_PHASE_POINTER_STRUCT": 1,
+    "FLOAT_TO_INT_PARAMETER": 8,
+    "ARITHMETIC_TYPE_LOST": 11,
+    "RESOURCE_MEMORY": 2,
+    "TIMEOUT": 10,
+    "OTHER_INCONCLUSIVE": 1,
+    "VERIFICATION_FAILED_REVIEW": 1,
+    "VERIFICATION_SUCCESSFUL": 4
+  },
+  "reductions": [
+    {
+      "case_id": "D_P21_lote_inicial",
+      "signature": "ARITHMETIC_TYPE_LOST",
+      "rc": 1,
+      "source_sha256": "e40b8de0cf549789648e704e8ca956c03974f21ace612eab82adcf1105cdab0a",
+      "candidate_sha256": "1d7d57bf0e8fe5d0ed88de36be7b5433729f85ad6107d08d2d71af3a33cb25d2",
+      "original_bytes": 790,
+      "candidate_bytes": 744,
+      "original_lines": 38,
+      "candidate_lines": 35,
+      "attempts": 8,
+      "accepted": [
+        2
+      ],
+      "confirmed_twice": true,
+      "label": "CANDIDATO_REDUZIDO_CONFIRMADO",
+      "scope": "Bounded statement deletion; not proof of minimality or semantic preservation."
+    },
+    {
+      "case_id": "D_P14_lote_inicial",
+      "signature": "CMATH_PHASE_POINTER_STRUCT",
+      "rc": 134,
+      "source_sha256": "348f3693b0887f442194544b8d63cfba751f9523c1e5880ddf79a2903524ad00",
+      "candidate_sha256": "d92b8bc8a1259b0ef1a5e8095e96be20a8851d99c5467f732f4ffe4f5c5382f1",
+      "original_bytes": 919,
+      "candidate_bytes": 880,
+      "original_lines": 40,
+      "candidate_lines": 37,
+      "attempts": 8,
+      "accepted": [
+        3
+      ],
+      "confirmed_twice": true,
+      "label": "CANDIDATO_REDUZIDO_CONFIRMADO",
+      "scope": "Bounded statement deletion; not proof of minimality or semantic preservation."
+    },
+    {
+      "case_id": "D_P05_originais",
+      "signature": "FLOAT_TO_INT_PARAMETER",
+      "rc": 254,
+      "source_sha256": "be5c798b0c0a416221d3c9afb228cdcfa266a351b769cc8026836a6ef394e943",
+      "candidate_sha256": "eb3b0806340a458511d45f4f54ff7d84183e8836efcaaafdbf11141a5c6695fc",
+      "original_bytes": 844,
+      "candidate_bytes": 791,
+      "original_lines": 43,
+      "candidate_lines": 40,
+      "attempts": 8,
+      "accepted": [
+        3
+      ],
+      "confirmed_twice": true,
+      "label": "CANDIDATO_REDUZIDO_CONFIRMADO",
+      "scope": "Bounded statement deletion; not proof of minimality or semantic preservation."
+    },
+    {
+      "case_id": "D_P12_originais",
+      "signature": "Z3_FP_SORTS",
+      "rc": 134,
+      "source_sha256": "99483b2497c98d0c9531941752ee6fc4e7dadb45eae8d534db768df27a93f9fb",
+      "candidate_sha256": "e5a503f70a860badda0fbce531901f513491b512a07f00e18a6d20a4754187e2",
+      "original_bytes": 788,
+      "candidate_bytes": 744,
+      "original_lines": 38,
+      "candidate_lines": 35,
+      "attempts": 8,
+      "accepted": [
+        3
+      ],
+      "confirmed_twice": true,
+      "label": "CANDIDATO_REDUZIDO_CONFIRMADO",
+      "scope": "Bounded statement deletion; not proof of minimality or semantic preservation."
+    }
+  ],
+  "repo_integrity_after": {
+    "expected": 80,
+    "errors": []
+  },
+  "snapshots_intact": true,
+  "esbmc_integrity_after": true,
+  "complete_execution": true,
+  "scope": "Technical triage only. No issue published; no minimality proof; missing models are not negative results."
+}

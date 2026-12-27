@@ -1,0 +1,70 @@
+{
+  "checked_at_utc": "2026-12-18T01:06:54.868736+00:00",
+  "source": "GitHub — leitura das quatro issues; sem mutações",
+  "issues": [
+    {
+      "case_id": "C01",
+      "issue_number": 12386,
+      "url": "https://github.com/esbmc/esbmc/issues/12386",
+      "title": "[python] cmath.phase on complex values retrieved from a dictionary aborts with pointer/struct mismatch",
+      "author": "charlesuchoa",
+      "state": "open",
+      "comments": 0,
+      "created_at": "2026-12-18T00:41:11Z",
+      "updated_at": "2026-12-18T00:41:11Z",
+      "matches_archived_receipt": {
+        "title": true,
+        "body": true,
+        "author": true
+      }
+    },
+    {
+      "case_id": "H01",
+      "issue_number": 12387,
+      "url": "https://github.com/esbmc/esbmc/issues/12387",
+      "title": "[python][z3] Accessing the real part of a complex value constructed from a symbolic float aborts with struct_type_complex sort mismatch",
+      "author": "charlesuchoa",
+      "state": "open",
+      "comments": 0,
+      "created_at": "2026-12-18T00:47:12Z",
+      "updated_at": "2026-12-18T00:47:12Z",
+      "matches_archived_receipt": {
+        "title": true,
+        "body": true,
+        "author": true
+      }
+    },
+    {
+      "case_id": "R00",
+      "issue_number": 12388,
+      "url": "https://github.com/esbmc/esbmc/issues/12388",
+      "title": "[python][z3] Float simbólico em função trigonométrica provoca \"rm and fp sorts expected encountered\"",
+      "author": "charlesuchoa",
+      "state": "open",
+      "comments": 0,
+      "created_at": "2026-12-18T00:51:13Z",
+      "updated_at": "2026-12-18T00:51:13Z",
+      "matches_archived_receipt": {
+        "title": true,
+        "body": true,
+        "author": true
+      }
+    },
+    {
+      "case_id": "Z00",
+      "issue_number": 12389,
+      "url": "https://github.com/esbmc/esbmc/issues/12389",
+      "title": "[python][z3] Programa do triângulo de potências provoca \"fp sorts expected encountered\"",
+      "author": "charlesuchoa",
+      "state": "open",
+      "comments": 0,
+      "created_at": "2026-12-18T00:54:43Z",
+      "updated_at": "2026-12-18T00:54:43Z",
+      "matches_archived_receipt": {
+        "title": true,
+        "body": true,
+        "author": true
+      }
+    }
+  ]
+}

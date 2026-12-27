@@ -1,0 +1,41 @@
+CE05-H.3 — Dossiê final para revisão e submissão de issues
+A etapa experimental H foi concluída e auditada. A publicação ainda está
+pendente da autorização do autor. Nenhum relato foi enviado ao GitHub.
+
+CONTEÚDO
+- AUDITORIA_CE05-H2.md e AUDITORIA_CE05-H2b.md: resultados e rastreabilidade.
+- drafts/: sete textos em inglês, com títulos, exemplos, comandos,
+  diagnóstico, retorno, ambiente, referências e controles pertinentes.
+- reproducers/: sete fontes exatas, oito controles pertinentes identificados.
+- evidence/: dados de trabalho auditados; não enviar todo o diretório
+  publicamente. Os rascunhos contêm o mínimo de exposição de caminhos.
+- matriz_issues.csv: prioridade, relações e coluna de URL a preencher
+  somente após verificação de que a issue/comentário foi publicado.
+
+ORDEM PROPOSTA (revisar antes de publicar)
+1. C01 — nova issue: aborto em cmath.phase com ponteiro/struct.
+2. H01 — nova issue: sort mismatch no construtor complex.
+3. R00 — avaliar nova issue, relacionar #9841, #5129, #5103.
+4. Z00 — avaliar nova issue, mesmas relações, mensagem distinta.
+5. T02 — avaliar relato/seguimento relacionado à issue #10438.
+6. F01 — contribuir a #8314 (já fechada), evitar duplicata.
+7. A00 — contribuir a #10331 (já fechada), evitar duplicata.
+
+ETAPAS DE SUBMISSÃO
+- Revisar cada Markdown de drafts. O título é a primeira linha (sem #),
+  e o corpo é o restante. Os códigos estão embutidos e também separados.
+- Repositório de destino: https://github.com/esbmc/esbmc/issues
+- Novas issues: usar New issue, escolher template de bug quando aplicável,
+  inserir apenas título e corpo; revisar e publicar uma por vez com
+  autorização do autor. Para follow-up, abrir a issue relacionada e
+  comentar o caso específico, sem pedir reabertura automaticamente.
+- Registrar a URL, número, tipo (issue ou comentário), data, e estado.
+  Respostas dos mantenedores e eventual correção/PR virão depois.
+- Não divulgar o dossiê privado inteiro. Não publicar hashes de outros
+  arquivos, caminhos de usuário, logs brutos ou dados pessoais.
+
+O resultado não implica sete bugs novos nem sete causas-raiz. Códigos
+de saída, disponibilidade de controles e número de repetições são
+documentados por versão. Não apelamos a garantia de minimalidade global.
+Não é necessário novo experimento local para iniciar as submissões,
+salvo se os mantenedores solicitarem reproduções adicionais.

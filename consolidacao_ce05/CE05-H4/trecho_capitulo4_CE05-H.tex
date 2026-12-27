@@ -1,0 +1,34 @@
+% Proposta para inserir ao final da seção "Limitações de tradução e representação",
+% antes da seção "Ocorrências adicionais e avaliação das correções".
+% Não substituir as evidências históricas nem remover a anotação LC sem revisão.
+\subsection{Reprodutores reduzidos e comparação entre versões do ESBMC}
+\label{sec:ce05-h-reprodutores}
+A campanha CE05-H investigou se os insucessos observados decorriam de violações das propriedades funcionais ou de diagnósticos da ferramenta. A primeira etapa examinou 41 casos, dos quais 13 reproduziram exatamente a assinatura esperada. Outros 12 foram inconclusivos por limites de recursos, oito apresentaram diagnósticos distintos, seis não reproduziram a assinatura e dois foram classificados como revisão histórica. Os 12 casos selecionados da CE05-D reproduziram a assinatura e o código de saída. Nos 23 modelos históricos da CE03, por sua vez, nenhuma assinatura alvo foi reproduzida, o que não permite afirmar que as ocorrências anteriores tenham sido corrigidas.
+
+Os ensaios seguintes compreenderam 87 invocações do ESBMC nas versões 8.8.0 e 8.9.0 (70 na CE05-H.2 e 17 na CE05-H.2b), além dos testes concretos de execução em CPython. Foram confirmados sete reprodutores na versão 8.9.0 e oito controles obtiveram sucesso em cada versão, sob os respectivos perfis experimentais. Seis casos apresentaram mensagem diagnóstica correspondente à da versão 8.8.0. A Tabela~\ref{tab:ce05-h-reprodutores} apresenta os menores exemplos observados nas tentativas realizadas, sem pretensão de minimalidade global.
+
+\begin{table}[htbp]
+\centering
+\caption{Reprodutores confirmados na campanha CE05-H.}
+\label{tab:ce05-h-reprodutores}
+\small
+\begin{tabular}{@{}llrrrr@{}}
+\hline
+Caso & Diagnóstico & Linhas & RC 8.8 & RC 8.9 & Repetições 8.9 \\
+\hline
+C01 & \texttt{cmath.phase} & 7 & 134 & 134 & 2 \\
+H01 & Sort de complexo & 10 & 254* & 134 & 3 \\
+R00 & Sorts RM/FP & 9 & 134 & 134 & 2 \\
+Z00 & Sorts FP & 35 & 134 & 134 & 2 \\
+T02 & Perda de tipo & 5 & 1 & 1 & 2 \\
+F01 & Incompatibilidade float/int & 4 & 254 & 6 & 3 \\
+A00 & \texttt{abs} do menor inteiro & 7 & 254 & 6 & 3 \\
+\hline
+\end{tabular}
+\par\smallskip
+\raggedright\footnotesize Fonte: evidências CE05-H.2 e H.2b. RC: código de retorno do processo; * diagnóstico distinto na versão 8.8.0. RM: modo de arredondamento; FP: ponto flutuante.
+\end{table}
+
+Quatro casos apresentaram aborto do processo na versão 8.9.0 e foram submetidos ao repositório oficial do ESBMC: C01 (\href{https://github.com/esbmc/esbmc/issues/12386}{issue 12386}), H01 (\href{https://github.com/esbmc/esbmc/issues/12387}{issue 12387}), R00 (\href{https://github.com/esbmc/esbmc/issues/12388}{issue 12388}) e Z00 (\href{https://github.com/esbmc/esbmc/issues/12389}{issue 12389}). Em 17 de dezembro de 2026, os relatos estavam abertos e sem comentários. A publicação documenta a contribuição técnica, porém não estabelece a existência de quatro causas-raiz independentes ou a confirmação pelos mantenedores de quatro novos defeitos. Os três casos restantes foram preservados como evidência experimental, sem nova submissão, em razão da natureza das recusas e da existência de relatos relacionados.
+
+Em H01, a versão 8.8.0 apresentou um diagnóstico de limite de recursão e a versão 8.9.0 apresentou incompatibilidade de sorts na representação de valores complexos; o SIGSEGV histórico não foi reproduzido. Em F01 e A00, o código de retorno mudou de 254 para 6, embora a mensagem diagnóstica correspondente tenha permanecido. T02 apresentou uma assertiva interna relativa à perda de tipo, não um contraexemplo a uma propriedade funcional. Assim, a combinação dos retestes, dos controles e da interpretação dos logs permite identificar limitações observadas da tradução e representação sem atribuí-las indevidamente ao comportamento funcional dos programas. Os limites de execução e a ausência de prova de equivalência entre os controles e os reprodutores restringem essas conclusões aos perfis analisados.

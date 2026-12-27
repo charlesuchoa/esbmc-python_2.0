@@ -1,0 +1,4 @@
+campaign,scope,generated,eligible,excluded_baseline_fail,killed,survived,inconclusive,tool_error,timeout,apply_error,invalid_mutant,no_change,conclusive,unresolved,ms_conclusive_pct,detected_all_eligible_pct,conclusive_pct
+CE05-F0,candidatos excluídos,248,0,248,0,0,0,0,0,0,0,0,0,0,,,
+CE05-F1,mutantes processados,179,179,0,10,164,5,0,0,0,0,0,174,5,5.747126436781609,5.58659217877095,97.20670391061452
+CE05-F2,mutantes processados,3962,3962,0,600,2748,613,1,0,0,0,0,3348,614,17.921146953405017,15.143866733972741,84.50277637556789

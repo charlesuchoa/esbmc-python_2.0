@@ -1,0 +1,273 @@
+{
+  "campaign": "CE05-F2",
+  "f0_sha256": "0c10177233ee30dbfb19cb868cb036a912b872a01900122c3596fb3c7d6f06ee",
+  "f1_sha256": "04b54ad78744c562a47061917becb4ae267e33bf710dc09a18c4d18b0e4f7ae4",
+  "eligible_total": 4141,
+  "pilot_jobs_reused": 179,
+  "planned_jobs": 3962,
+  "programs": [
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P22",
+    "P24",
+    "P25",
+    "P26",
+    "P27",
+    "P28",
+    "P29",
+    "P30",
+    "P31",
+    "P32",
+    "P33",
+    "P34",
+    "P36",
+    "P37",
+    "P38",
+    "P39",
+    "P40"
+  ],
+  "excluded_baselines": [
+    "P21",
+    "P23"
+  ],
+  "pilot_programs": [
+    "P01",
+    "P35"
+  ],
+  "start_utc": "2026-12-16T03:15:19.910674+00:00",
+  "complete": true,
+  "commit": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "frozen_worker_sha256": "a3a47b8c0730a2bed5fae6eca369df0435cac1651460bd2fed416b3ec227e516",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "hypothesis": "6.170.34",
+  "cosmic_ray": "cosmic-ray, version 8.9.0",
+  "seed": 20261208,
+  "max_examples": 1000,
+  "timeout_s": 60,
+  "source_integrity_after": true,
+  "runs": [
+    {
+      "id": "20261216T031519830424Z",
+      "start_utc": "2026-12-16T03:15:19.910882+00:00",
+      "resume": false,
+      "reused_f2_checkpoints": 0,
+      "new_jobs": 3962,
+      "outcome": "COMPLETE",
+      "end_utc": "2026-12-16T04:55:20.026250+00:00"
+    }
+  ],
+  "end_utc": "2026-12-16T04:55:20.026267+00:00",
+  "completed_jobs": 3962,
+  "counts": {
+    "SURVIVED": 2748,
+    "INCONCLUSIVE": 613,
+    "KILLED": 600,
+    "TOOL_ERROR": 1
+  },
+  "per_program": {
+    "P02": {
+      "SURVIVED": 129,
+      "INCONCLUSIVE": 15,
+      "KILLED": 15
+    },
+    "P03": {
+      "SURVIVED": 74,
+      "KILLED": 1
+    },
+    "P04": {
+      "SURVIVED": 83,
+      "INCONCLUSIVE": 20,
+      "KILLED": 10
+    },
+    "P05": {
+      "SURVIVED": 130,
+      "KILLED": 17,
+      "INCONCLUSIVE": 20
+    },
+    "P06": {
+      "SURVIVED": 117,
+      "KILLED": 18,
+      "INCONCLUSIVE": 20
+    },
+    "P07": {
+      "SURVIVED": 132,
+      "KILLED": 22,
+      "INCONCLUSIVE": 20
+    },
+    "P08": {
+      "SURVIVED": 62,
+      "KILLED": 54,
+      "INCONCLUSIVE": 40
+    },
+    "P09": {
+      "SURVIVED": 133,
+      "KILLED": 18,
+      "INCONCLUSIVE": 25
+    },
+    "P10": {
+      "SURVIVED": 36,
+      "KILLED": 60,
+      "INCONCLUSIVE": 45
+    },
+    "P11": {
+      "SURVIVED": 16,
+      "KILLED": 62,
+      "INCONCLUSIVE": 36
+    },
+    "P12": {
+      "SURVIVED": 68,
+      "KILLED": 4,
+      "INCONCLUSIVE": 10
+    },
+    "P13": {
+      "SURVIVED": 108,
+      "INCONCLUSIVE": 10,
+      "KILLED": 7
+    },
+    "P14": {
+      "SURVIVED": 13,
+      "KILLED": 22,
+      "INCONCLUSIVE": 22
+    },
+    "P15": {
+      "SURVIVED": 64,
+      "KILLED": 8,
+      "INCONCLUSIVE": 10
+    },
+    "P16": {
+      "SURVIVED": 59,
+      "KILLED": 10,
+      "INCONCLUSIVE": 15
+    },
+    "P17": {
+      "SURVIVED": 50,
+      "INCONCLUSIVE": 15,
+      "KILLED": 9
+    },
+    "P18": {
+      "SURVIVED": 61,
+      "KILLED": 17
+    },
+    "P19": {
+      "SURVIVED": 90,
+      "INCONCLUSIVE": 5,
+      "KILLED": 4
+    },
+    "P20": {
+      "SURVIVED": 54,
+      "KILLED": 9,
+      "INCONCLUSIVE": 10
+    },
+    "P22": {
+      "SURVIVED": 50,
+      "KILLED": 16,
+      "INCONCLUSIVE": 20
+    },
+    "P24": {
+      "SURVIVED": 79,
+      "KILLED": 9,
+      "INCONCLUSIVE": 35
+    },
+    "P25": {
+      "SURVIVED": 73,
+      "KILLED": 6,
+      "INCONCLUSIVE": 6
+    },
+    "P26": {
+      "SURVIVED": 49,
+      "KILLED": 9,
+      "INCONCLUSIVE": 10
+    },
+    "P27": {
+      "SURVIVED": 74,
+      "KILLED": 9,
+      "INCONCLUSIVE": 20
+    },
+    "P28": {
+      "KILLED": 31,
+      "SURVIVED": 87,
+      "INCONCLUSIVE": 10
+    },
+    "P29": {
+      "SURVIVED": 121,
+      "KILLED": 4,
+      "INCONCLUSIVE": 5
+    },
+    "P30": {
+      "SURVIVED": 42,
+      "KILLED": 18,
+      "INCONCLUSIVE": 15
+    },
+    "P31": {
+      "SURVIVED": 59,
+      "KILLED": 15,
+      "INCONCLUSIVE": 10
+    },
+    "P32": {
+      "SURVIVED": 71,
+      "KILLED": 10,
+      "INCONCLUSIVE": 8
+    },
+    "P33": {
+      "SURVIVED": 84,
+      "KILLED": 11,
+      "INCONCLUSIVE": 15
+    },
+    "P34": {
+      "SURVIVED": 71,
+      "KILLED": 6,
+      "INCONCLUSIVE": 5
+    },
+    "P36": {
+      "SURVIVED": 98,
+      "KILLED": 10,
+      "INCONCLUSIVE": 15
+    },
+    "P37": {
+      "SURVIVED": 71,
+      "KILLED": 19,
+      "INCONCLUSIVE": 40,
+      "TOOL_ERROR": 1
+    },
+    "P38": {
+      "SURVIVED": 73,
+      "INCONCLUSIVE": 20,
+      "KILLED": 6
+    },
+    "P39": {
+      "SURVIVED": 114,
+      "KILLED": 28,
+      "INCONCLUSIVE": 11
+    },
+    "P40": {
+      "SURVIVED": 53,
+      "KILLED": 26,
+      "INCONCLUSIVE": 30
+    }
+  },
+  "pending_jobs": 0,
+  "combined_F1_F2_counts": {
+    "SURVIVED": 2912,
+    "KILLED": 610,
+    "INCONCLUSIVE": 618,
+    "TOOL_ERROR": 1
+  },
+  "combined_completed_jobs": 4141
+}

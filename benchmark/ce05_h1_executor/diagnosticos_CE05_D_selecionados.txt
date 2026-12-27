@@ -1,0 +1,331 @@
+
+
+CASO: 880_P12_originais
+STATUS: SIGABRT
+EXIT_CODE: 134
+TEMPO: 6.60
+RSS_KIB: 115464
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+
+--- stderr.log ---
+161: Generated 1334 VCC(s), 533 remaining after simplification (755 assignments)
+163: ERROR: Z3 error fp sorts expected encountered
+
+--- ULTIMAS 20 LINHAS ---
+Unwinding loop 5 iteration 8   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 9   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 10   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 11   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 12   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 13   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 14   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 15   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 16   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 17   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 18   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 19   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Not unwinding loop 5 iteration 20   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Symex completed in: 0.131s (2291 assignments)
+Caching time: 0.002s (removed 202 assertions)
+Slicing time: 0.010s (removed 1334 assignments)
+Generated 1334 VCC(s), 533 remaining after simplification (755 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+ERROR: Z3 error fp sorts expected encountered
+/usr/bin/timeout: the monitored command dumped core
+
+==============================================================================
+CASO: 880_P14_lote_inicial
+STATUS: SIGABRT
+EXIT_CODE: 134
+TEMPO: 10.55
+RSS_KIB: 104388
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+
+--- stderr.log ---
+317: ERROR: function call: argument "py:/tmp/esbmc-python-astgen-f7d4-7807-3a7a/models/cmath.py@F@phase@z" type mismatch: got pointer, expected struct
+
+--- ULTIMAS 20 LINHAS ---
+Unwinding loop 8 iteration 4   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 5   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 6   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 7   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 8   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 9   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 10   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 11   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 12   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 13   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 14   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 8 iteration 15   file /esbmc-vfs/libc/library/libm/cos.c line 15 column 3 function cos
+Unwinding loop 1 iteration 1   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/list.c line 1824 column 3 function __ESBMC_list_try_find_index
+Unwinding loop 1 iteration 1   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/list.c line 1824 column 3 function __ESBMC_list_try_find_index
+Unwinding loop 1 iteration 1   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/list.c line 1824 column 3 function __ESBMC_list_try_find_index
+Unwinding loop 1 iteration 2   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/list.c line 1824 column 3 function __ESBMC_list_try_find_index
+Unwinding loop 1 iteration 1   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/list.c line 1824 column 3 function __ESBMC_list_try_find_index
+Unwinding loop 1 iteration 2   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/list.c line 1824 column 3 function __ESBMC_list_try_find_index
+ERROR: function call: argument "py:/tmp/esbmc-python-astgen-f7d4-7807-3a7a/models/cmath.py@F@phase@z" type mismatch: got pointer, expected struct
+/usr/bin/timeout: the monitored command dumped core
+
+==============================================================================
+CASO: 880_P05_originais
+STATUS: INCONCLUSIVO_REVISAR_LOG
+EXIT_CODE: 254
+TEMPO: 5.23
+RSS_KIB: 103652
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+ESBMC version 8.8.0 64-bit x86_64 linux
+
+--- stderr.log ---
+7: ERROR: passing a float to an int parameter is not supported
+
+--- ULTIMAS 20 LINHAS ---
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing __HOME_02__/mestrado/esbmc-python_2.0/originais/05_rc_carga_descarga.py
+Converting
+WARNING: f-string format spec '8.4f' is not modelled: using a nondet string
+WARNING: f-string format spec '8.4f' is not modelled: using a nondet string
+WARNING: f-string format spec '10.4f' is not modelled: using a nondet string
+ERROR: passing a float to an int parameter is not supported
+
+==============================================================================
+CASO: 880_P09_originais
+STATUS: INCONCLUSIVO_REVISAR_LOG
+EXIT_CODE: 254
+TEMPO: 4.96
+RSS_KIB: 103524
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+ESBMC version 8.8.0 64-bit x86_64 linux
+
+--- stderr.log ---
+4: ERROR: passing a float to an int parameter is not supported
+
+--- ULTIMAS 20 LINHAS ---
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing __HOME_02__/mestrado/esbmc-python_2.0/originais/09_circuito_rl_transitorio.py
+Converting
+ERROR: passing a float to an int parameter is not supported
+
+==============================================================================
+CASO: 880_P23_lote_inicial
+STATUS: INCONCLUSIVO_REVISAR_LOG
+EXIT_CODE: 254
+TEMPO: 1.48
+RSS_KIB: 100344
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+ESBMC version 8.8.0 64-bit x86_64 linux
+
+--- stderr.log ---
+4: ERROR: passing a float to an int parameter is not supported
+
+--- ULTIMAS 20 LINHAS ---
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/23_transistor_bjt_polarizacao.py
+Converting
+ERROR: passing a float to an int parameter is not supported
+
+==============================================================================
+CASO: 880_P33_lote_inicial
+STATUS: INCONCLUSIVO_REVISAR_LOG
+EXIT_CODE: 254
+TEMPO: 1.69
+RSS_KIB: 100612
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+ESBMC version 8.8.0 64-bit x86_64 linux
+
+--- stderr.log ---
+4: ERROR: passing a float to an int parameter is not supported
+
+--- ULTIMAS 20 LINHAS ---
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/33_queda_tensao_cabo.py
+Converting
+ERROR: passing a float to an int parameter is not supported
+
+==============================================================================
+CASO: 880_P40_lote_inicial
+STATUS: INCONCLUSIVO_REVISAR_LOG
+EXIT_CODE: 254
+TEMPO: 5.05
+RSS_KIB: 103596
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+ESBMC version 8.8.0 64-bit x86_64 linux
+
+--- stderr.log ---
+6: ERROR: passing a float to an int parameter is not supported
+
+--- ULTIMAS 20 LINHAS ---
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/40_inversor_pwm_trifasico.py
+WARNING: Empty or malformed list literal detected. Using 'list[int]' as default (__HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/40_inversor_pwm_trifasico.py:22)
+WARNING: Empty or malformed list literal detected. Using 'list[int]' as default (__HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/40_inversor_pwm_trifasico.py:33)
+Converting
+ERROR: passing a float to an int parameter is not supported
+
+==============================================================================
+CASO: 880_P21_lote_inicial
+STATUS: FAILED_REVISAR_PROPRIEDADE
+EXIT_CODE: 1
+TEMPO: 5.10
+RSS_KIB: 110316
+
+--- stdout.log ---
+
+--- stderr.log ---
+11: Generated 1 VCC(s), 1 remaining after simplification (2 assignments)
+13: Encoding to solver time: 0.000s
+14: Solving with solver Z3 v4.13.3
+15: Runtime decision procedure: 0.000s
+16: Building error trace
+17: 
+18: [Counterexample]
+19: 
+20: 
+21: State 1 file __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/21_retificador_onda_completa.py line 19 column 11 function ripple_capacitivo thread 0
+22: ----------------------------------------------------
+23: Violated property:
+24:   file __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/21_retificador_onda_completa.py line 19 column 11 function ripple_capacitivo
+25:   Unsupported: arithmetic on a value whose type was lost
+26:   0
+27: 
+28: 
+29: ** Results:
+30: __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/21_retificador_onda_completa.py, function ripple_capacitivo
+31:   FAILED       [ripple_capacitivo.assertion.1]  line 19  Unsupported: arithmetic on a value whose type was lost
+33: ** 1 of 1 properties failed
+35: VERIFICATION FAILED
+
+==============================================================================
+CASO: 880_P37_lote_inicial
+STATUS: FAILED_REVISAR_PROPRIEDADE
+EXIT_CODE: 1
+TEMPO: 1.94
+RSS_KIB: 111684
+
+--- stdout.log ---
+
+--- stderr.log ---
+11: Generated 169 VCC(s), 27 remaining after simplification (40 assignments)
+13: Encoding to solver time: 0.001s
+14: Solving with solver Z3 v4.13.3
+15: Runtime decision procedure: 0.020s
+16: Building error trace
+17: 
+18: [Counterexample]
+19: 
+20: 
+21: State 27 file __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/37_painel_solar_modelo.py line 7 column 11 function potencia_painel thread 0
+22: ----------------------------------------------------
+23: Violated property:
+24:   file __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/37_painel_solar_modelo.py line 7 column 11 function potencia_painel
+25:   Unsupported: arithmetic on a value whose type was lost
+26:   0
+27: 
+28: 
+29: ** Results:
+30: __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/37_painel_solar_modelo.py, function potencia_painel
+31:   FAILED       [potencia_painel.assertion.1]                       line   7  Unsupported: arithmetic on a value whose type was lost
+77: ** 1 of 42 properties failed, 25 passed, 16 not checked
+80: VERIFICATION FAILED
+
+==============================================================================
+CASO: 880_P12_lote_inicial
+STATUS: SIGABRT
+EXIT_CODE: 134
+TEMPO: 6.61
+RSS_KIB: 115572
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+
+--- stderr.log ---
+161: Generated 1335 VCC(s), 534 remaining after simplification (771 assignments)
+163: ERROR: Z3 error fp sorts expected encountered
+
+--- ULTIMAS 20 LINHAS ---
+Unwinding loop 5 iteration 8   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 9   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 10   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 11   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 12   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 13   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 14   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 15   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 16   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 17   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 18   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Unwinding loop 5 iteration 19   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Not unwinding loop 5 iteration 20   file __HOME_03__/work/esbmc/esbmc/src/c2goto/library/python/string.c line 1651 column 3 function __python_str_concat
+Symex completed in: 0.131s (2309 assignments)
+Caching time: 0.002s (removed 202 assertions)
+Slicing time: 0.010s (removed 1336 assignments)
+Generated 1335 VCC(s), 534 remaining after simplification (771 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+ERROR: Z3 error fp sorts expected encountered
+/usr/bin/timeout: the monitored command dumped core
+
+==============================================================================
+CASO: 880_P05_lote_inicial
+STATUS: INCONCLUSIVO_REVISAR_LOG
+EXIT_CODE: 254
+TEMPO: 5.20
+RSS_KIB: 103648
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+ESBMC version 8.8.0 64-bit x86_64 linux
+
+--- stderr.log ---
+7: ERROR: passing a float to an int parameter is not supported
+
+--- ULTIMAS 20 LINHAS ---
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/05_rc_carga_descarga.py
+Converting
+WARNING: f-string format spec '8.4f' is not modelled: using a nondet string
+WARNING: f-string format spec '8.4f' is not modelled: using a nondet string
+WARNING: f-string format spec '10.4f' is not modelled: using a nondet string
+ERROR: passing a float to an int parameter is not supported
+
+==============================================================================
+CASO: 880_P09_lote_inicial
+STATUS: INCONCLUSIVO_REVISAR_LOG
+EXIT_CODE: 254
+TEMPO: 4.96
+RSS_KIB: 103524
+
+--- stdout.log ---
+
+--- ULTIMAS 20 LINHAS ---
+ESBMC version 8.8.0 64-bit x86_64 linux
+
+--- stderr.log ---
+4: ERROR: passing a float to an int parameter is not supported
+
+--- ULTIMAS 20 LINHAS ---
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing __HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/09_circuito_rl_transitorio.py
+Converting
+ERROR: passing a float to an int parameter is not supported

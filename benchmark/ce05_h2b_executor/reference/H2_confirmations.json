@@ -1,0 +1,138 @@
+[
+  {
+    "family": "ABS_INT",
+    "case_id": "A00",
+    "lines": 7,
+    "bytes": 266,
+    "sha256": "987114508be9e4ca927d93a279139d1f0620d1bcef4fdd3008514cdf94117398",
+    "status": "CONFIRMADO_2_REPETICOES",
+    "role": "anchor",
+    "profile": "historical_model",
+    "exact_fragment": "Unsupported: abs() of the smallest int",
+    "controls": [
+      {
+        "case_id": "A03",
+        "status": "CONTROLE_SUCESSO",
+        "classification": "VERIFICATION_SUCCESSFUL"
+      }
+    ],
+    "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+  },
+  {
+    "family": "CMATH",
+    "case_id": "C01",
+    "lines": 7,
+    "bytes": 271,
+    "sha256": "6b4166c639ce47ac162e391717b13677e14703d0a3474c364ef3e6b4294c9851",
+    "status": "CONFIRMADO_2_REPETICOES",
+    "role": "candidate",
+    "profile": "full",
+    "exact_fragment": "type mismatch: got pointer, expected struct",
+    "controls": [
+      {
+        "case_id": "C04",
+        "status": "CONTROLE_SUCESSO",
+        "classification": "VERIFICATION_SUCCESSFUL"
+      }
+    ],
+    "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+  },
+  {
+    "family": "FLOAT_INT",
+    "case_id": "F01",
+    "lines": 4,
+    "bytes": 77,
+    "sha256": "5b3736d72c440b977d3f8933971e155a931b0dbed49b52a065b5e186d2f4919b",
+    "status": "CONFIRMADO_2_REPETICOES",
+    "role": "candidate",
+    "profile": "full",
+    "exact_fragment": "passing a float to an int parameter is not supported",
+    "controls": [
+      {
+        "case_id": "F03",
+        "status": "CONTROLE_SUCESSO",
+        "classification": "VERIFICATION_SUCCESSFUL"
+      },
+      {
+        "case_id": "F04",
+        "status": "CONTROLE_SUCESSO",
+        "classification": "VERIFICATION_SUCCESSFUL"
+      }
+    ],
+    "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+  },
+  {
+    "family": "JSON305",
+    "status": "SEM_CANDIDATO_REPRODUZIDO"
+  },
+  {
+    "family": "JSON_CONVERSION",
+    "status": "SEM_CANDIDATO_REPRODUZIDO"
+  },
+  {
+    "family": "SEGV",
+    "status": "SEM_CANDIDATO_REPRODUZIDO"
+  },
+  {
+    "family": "TYPE_LOST",
+    "case_id": "T02",
+    "lines": 5,
+    "bytes": 197,
+    "sha256": "8c8a85ad4c71c7b1c2b93fbac31edb8abe5d122e305186e58bf2363ce0fb8d3b",
+    "status": "CONFIRMADO_2_REPETICOES",
+    "role": "candidate",
+    "profile": "historical_model",
+    "exact_fragment": "Unsupported: arithmetic on a value whose type was lost",
+    "controls": [
+      {
+        "case_id": "T04",
+        "status": "CONTROLE_SUCESSO",
+        "classification": "VERIFICATION_SUCCESSFUL"
+      },
+      {
+        "case_id": "T06",
+        "status": "CONTROLE_SUCESSO",
+        "classification": "VERIFICATION_SUCCESSFUL"
+      }
+    ],
+    "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+  },
+  {
+    "family": "Z3_FP",
+    "case_id": "Z00",
+    "lines": 35,
+    "bytes": 744,
+    "sha256": "e5a503f70a860badda0fbce531901f513491b512a07f00e18a6d20a4754187e2",
+    "status": "CONFIRMADO_2_REPETICOES",
+    "role": "anchor",
+    "profile": "full",
+    "exact_fragment": "Z3 error fp sorts expected encountered",
+    "controls": [
+      {
+        "case_id": "Z04",
+        "status": "CONTROLE_SUCESSO",
+        "classification": "VERIFICATION_SUCCESSFUL"
+      }
+    ],
+    "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+  },
+  {
+    "family": "Z3_RM_FP",
+    "case_id": "R00",
+    "lines": 9,
+    "bytes": 241,
+    "sha256": "fbb67fd0893f0cbfad6acbcb2f01859765a603adb7665955e731ab4290282da3",
+    "status": "CONFIRMADO_2_REPETICOES",
+    "role": "anchor",
+    "profile": "historical_model",
+    "exact_fragment": "Z3 error rm and fp sorts expected encountered",
+    "controls": [
+      {
+        "case_id": "R03",
+        "status": "CONTROLE_SUCESSO",
+        "classification": "VERIFICATION_SUCCESSFUL"
+      }
+    ],
+    "scope": "Shortest confirmed tested candidate; manual review required; not global minimality."
+  }
+]

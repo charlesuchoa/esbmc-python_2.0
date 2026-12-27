@@ -1,0 +1,5259 @@
+[
+  {
+    "program": "P01",
+    "job_id": "386171e2ea6449efbe63fa601c6cbd3c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/AddNot",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      3
+    ],
+    "end_pos": [
+      51,
+      25
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "3ede14af389faf7dc8928a8f42b40e2ae679355126dd94954481469618068a7d",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:32.724595+00:00",
+    "end_utc": "2026-12-16T02:58:34.409734+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "80195fc5dd6b4e40ac1f01cc41654337",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      25
+    ],
+    "end_pos": [
+      15,
+      26
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "67ff16f30fb4cbfd80fd1bf8ca713d4eb71037d6535e41c74a7c24e6a8c56f13",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:34.412222+00:00",
+    "end_utc": "2026-12-16T02:58:36.146801+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "1a0fe05e9f034e979bc504ecba1e5202",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      25
+    ],
+    "end_pos": [
+      15,
+      26
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "84894161a47731aa1a2c27a111e00e5d5e1ce06780c8fc894c0542a2552d4b2c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:36.148903+00:00",
+    "end_utc": "2026-12-16T02:58:37.987412+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "a91bd2a422e14c588df6fda89eb2d980",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      38
+    ],
+    "end_pos": [
+      19,
+      44
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "274fc2fed710606395116d3de3b0232423a44589b7f7eec74a3e3f113694f0f0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:37.988922+00:00",
+    "end_utc": "2026-12-16T02:58:39.673417+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "86099557a8ac466eb480e77049ceaf45",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 3,
+    "start_pos": [
+      19,
+      38
+    ],
+    "end_pos": [
+      19,
+      44
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "adfc1d7db66222dbe5dd064e52f92062440745b5225f28b420a5d2d1ade80762",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:39.676442+00:00",
+    "end_utc": "2026-12-16T02:58:41.361412+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "9de890efe65f450ca815c67e41f1e007",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 4,
+    "start_pos": [
+      44,
+      13
+    ],
+    "end_pos": [
+      44,
+      17
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "222acd6a64180b215ae65af1312eb90f738f59dfcf19e4048419d87f60a7a490",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:41.364546+00:00",
+    "end_utc": "2026-12-16T02:58:43.049736+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "72a5382110764648af93b4ec939defbd",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 5,
+    "start_pos": [
+      44,
+      13
+    ],
+    "end_pos": [
+      44,
+      17
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "eea29ca181a1d480ca0867e8527bed5a6b2ff690f27a7065af6b47b38e926ba0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:43.053006+00:00",
+    "end_utc": "2026-12-16T02:58:44.738063+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "3e09f5552a364c0b9b56fbc13dd62127",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 6,
+    "start_pos": [
+      45,
+      18
+    ],
+    "end_pos": [
+      45,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "568d076739559f828fd069146354ee2fdc8638ebce13c8721610200c8d64832e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:44.741521+00:00",
+    "end_utc": "2026-12-16T02:58:46.375723+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "9b3c8c65a67044019295478dfd1ac47b",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 7,
+    "start_pos": [
+      45,
+      18
+    ],
+    "end_pos": [
+      45,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "9dd520b675ec197296d5e9cd50d882a3a3d327187e20925475c120e154308c28",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:46.379337+00:00",
+    "end_utc": "2026-12-16T02:58:48.064572+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "fe2d4ebd1b6841159a108dffdbf15cb7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 8,
+    "start_pos": [
+      46,
+      12
+    ],
+    "end_pos": [
+      46,
+      15
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "03b3c80f1b479b3e25f665e665f79559cd2b7db53a0890c652c8e8c5bbdd4aaf",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:48.068495+00:00",
+    "end_utc": "2026-12-16T02:58:49.753763+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "90a26b410af64544b2eb0d3f952302ea",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 9,
+    "start_pos": [
+      46,
+      12
+    ],
+    "end_pos": [
+      46,
+      15
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "8a0c3d34c95ca198e5897235f4603bc079dfd4f5dfddf81801127f45b6aff09e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:49.757618+00:00",
+    "end_utc": "2026-12-16T02:58:51.442730+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "878b5cbe38f24c25ab707e0c85efae05",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Add",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "608ba15bed7a84ab3e4f3d9a32543ab154735085bb35217588b554b1e06fdec5",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 111,
+      "contraexemplo": {
+        "entradas": [
+          1.0,
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T02:58:51.446751+00:00",
+    "end_utc": "2026-12-16T02:58:52.681072+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "e79a7417d66743718efba9b7731323e4",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Add",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "a403300876e3bec12db4b9e8e554319be3352c971c50d3ae78585d3802a7d467",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:52.685320+00:00",
+    "end_utc": "2026-12-16T02:58:54.370407+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "1dfe2f072d234651a01b845324a8c011",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "fa0b6e416cd19eb7637178b9a8dd01e0c36b7bf6bb0cf7e91d29c45c7c3f78c0",
+    "apply_exit": 0,
+    "test_exit": 2,
+    "status": "INCONCLUSIVE",
+    "worker": {
+      "status": "INCONCLUSIVO",
+      "chamadas": 111,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:54.374709+00:00",
+    "end_utc": "2026-12-16T02:58:55.608483+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "8624a795cb1943ce886fb535cff544a3",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitAnd",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "99b0e61759f5035aed921bc80ed11fb11ea07e816304615b79efa3d5eac5941f",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:55.612991+00:00",
+    "end_utc": "2026-12-16T02:58:57.298573+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "e320c8f3a8d443cabc296d28cab98261",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "090fb83d4c0525a397b645e39f5a4572a9d3f937c982a586051c099067b3e431",
+    "apply_exit": 0,
+    "test_exit": 2,
+    "status": "INCONCLUSIVE",
+    "worker": {
+      "status": "INCONCLUSIVO",
+      "chamadas": 111,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:57.303152+00:00",
+    "end_utc": "2026-12-16T02:58:58.537613+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "d1f7057e082745a7af3b49ee7f1c3b47",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitOr",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "ec0410ebb9f443b6b884dad2d990a58845ed2247ca0dfa1e54fe07a199b30183",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:58:58.542382+00:00",
+    "end_utc": "2026-12-16T02:59:00.227553+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "7b8f3db31a6d485388fa2ebbac41e9f0",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "4d3f9c63a5e9a5a7ce1bb5e0d42fc2e4de78cd9c87c79c5f3da2511549c5cc5d",
+    "apply_exit": 0,
+    "test_exit": 2,
+    "status": "INCONCLUSIVE",
+    "worker": {
+      "status": "INCONCLUSIVO",
+      "chamadas": 111,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:00.232661+00:00",
+    "end_utc": "2026-12-16T02:59:01.416977+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "fbde7695e36347628f8a2c37d62b7beb",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitXor",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "a0e106988e4bd1bf94103babc040bde38ee51509af29adc8d98798e216fd27cd",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:01.422530+00:00",
+    "end_utc": "2026-12-16T02:59:03.107712+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "93a62a640caa44df9acc3703ae725d10",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "c7a0051d7b888ef9d564e058afac411f7106ccf9cda529b3625b362ee638f2a4",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 17,
+      "contraexemplo": {
+        "entradas": [
+          1.0,
+          2.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T02:59:03.112901+00:00",
+    "end_utc": "2026-12-16T02:59:04.198836+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "fa43efcc5d924bbf82ee36926eb5ce09",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_FloorDiv",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "eaa4d3a676637575003f87471de1a8ac1fc77c152f67b80a05e42baf2461f7cb",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:04.204247+00:00",
+    "end_utc": "2026-12-16T02:59:05.889424+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "ce623f3f7b24432dab57a858c3870ef0",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "dc327dc622d319dda9551939cc3e67f7e5bce5c635e4999ae8bba714ca96e472",
+    "apply_exit": 0,
+    "test_exit": 2,
+    "status": "INCONCLUSIVE",
+    "worker": {
+      "status": "INCONCLUSIVO",
+      "chamadas": 111,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:05.894870+00:00",
+    "end_utc": "2026-12-16T02:59:07.129205+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "93b8b9520f6d4ea2b2a0aa7ac53dc8a2",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_LShift",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "65492f9ec595dde5e2a95b386ed6336608094908e33e2ee5e2b84239fdd4dbdf",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:07.134884+00:00",
+    "end_utc": "2026-12-16T02:59:08.820007+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "0806ed95540e43309fc709c1863aa0f7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "54362e13cf0e01cbac4ba4dd8c008fc744c6619921147f73476a8bcaf8383430",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 111,
+      "contraexemplo": {
+        "entradas": [
+          1.0,
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T02:59:08.825796+00:00",
+    "end_utc": "2026-12-16T02:59:10.060020+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "b81a7ec4abc84328a79d996ad9a5500c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mod",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "026a35294655f18b30c9c2fa40f0b91d9b247a92ad5a28245fa7e86f4f8aaf83",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:10.065948+00:00",
+    "end_utc": "2026-12-16T02:59:11.751097+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "9c745383a67f45e994944ce903f9a9e8",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "c7872a0fefe9b451938555f64e446bbd5ef1449cfb847e82ac3e795905e6b950",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 100,
+      "contraexemplo": {
+        "entradas": [
+          1.0,
+          2.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T02:59:11.757445+00:00",
+    "end_utc": "2026-12-16T02:59:12.941786+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "bab30e85cc9c425c88ec7b3e6946f430",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mul",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "4213493b2b06f84ace367eae844459fa381360ca9b9f835916e265c75184a59b",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:12.947845+00:00",
+    "end_utc": "2026-12-16T02:59:14.581690+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "b6c8cebfe9d94f63abb05a83791aa73d",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "92245145e1d66f9428d05d344d8d424266a300f7b37dc3805a505093512036f9",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 304,
+      "contraexemplo": {
+        "entradas": [
+          1.0,
+          2.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T02:59:14.588075+00:00",
+    "end_utc": "2026-12-16T02:59:16.122916+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "60d213367b874c56a5e2fe1b7f520199",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Pow",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "53ada08479cdda1d354ced85f0cabc0e1d5e2f9c787979bcb5528b22c12be9c9",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:16.129533+00:00",
+    "end_utc": "2026-12-16T02:59:17.814703+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "5db2d686ac534764a52eec630e5f7469",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "956c39532ab7a3092accf3c4cbb262c06053d4f05ee6b467cb22b7a7c519f129",
+    "apply_exit": 0,
+    "test_exit": 2,
+    "status": "INCONCLUSIVE",
+    "worker": {
+      "status": "INCONCLUSIVO",
+      "chamadas": 111,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:17.821462+00:00",
+    "end_utc": "2026-12-16T02:59:19.055866+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "90a76edbafc94f7e9bffadf9fd1df518",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_RShift",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "f253d1bbece561413e05c1b294a4b264e9247efdf49b519116d62892b2707411",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:19.062708+00:00",
+    "end_utc": "2026-12-16T02:59:20.747686+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "c00b50a7fee64b9fb134bedf4bc381ca",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "f1bf5b47ae16db1c893e80da8a525e0cb2b067d3b55c85c86634469d68ecc389",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 111,
+      "contraexemplo": {
+        "entradas": [
+          1.0,
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T02:59:20.754682+00:00",
+    "end_utc": "2026-12-16T02:59:21.988984+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "73d8990ca9e841d59404c1bcf7f83a4c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Sub",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "2767e3b658767027f2ecdb913b2f3b3b1fc623324bcf5d50f18cea50fa84f9ae",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:21.996110+00:00",
+    "end_utc": "2026-12-16T02:59:23.681097+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "213c945398984a108024291fd859226b",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Add",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "3ce0ba9d626ee954494181ccf600a4354608f25c51b5a1255ceca604d9ef7bf7",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:23.688643+00:00",
+    "end_utc": "2026-12-16T02:59:25.423837+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "cdd076eece444b2c9d086becac178875",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Add",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "cac9d068bb8a6913aa9b54c854226d062d248fa8fc576732b2427f6ff21d6aba",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:25.431197+00:00",
+    "end_utc": "2026-12-16T02:59:27.116633+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "1107f8893dc7494c942deb7619db4efe",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Add",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "3c3a4f871e816b2abeedcfd32a0474c889f2e735cc5ce35701e5ea3e50f6d092",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:27.123800+00:00",
+    "end_utc": "2026-12-16T02:59:28.808356+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "1810c129fbab4509b757b66955e58e3e",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "acdb48469a0487ea0f4b1da224375bacbcfdb63aba4db2550dbfc3a68c9c3570",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:28.815948+00:00",
+    "end_utc": "2026-12-16T02:59:30.450158+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "b6a738880a404aa79a66406590d6ac5e",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitAnd",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "c39a64e5010693e2b11c65be1ed012fc57f6c1f23df62a87409c35cf3340ec26",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:30.458040+00:00",
+    "end_utc": "2026-12-16T02:59:32.143731+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "aabc629b59c4436f8f2491e4deb20567",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitAnd",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "4e88c293b331fedf8610b4a36f2d1f4ca4761b0a76ba28caa4ce824cae43969e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:32.151672+00:00",
+    "end_utc": "2026-12-16T02:59:33.836747+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "9eb647a1efcb4243ab00186e28ea56f0",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "4af0e4cbe82bf5c029a9f905436c987c7658a37d211da132ce7d586e4d60cade",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:33.844877+00:00",
+    "end_utc": "2026-12-16T02:59:35.530013+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "30a3fe25c4ee4fb59e1a7595704a3977",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitOr",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "9d6b74fed4a00e5d3802a6ce416ab5d5d61cd061595e7702af8fa136873d340f",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:35.538243+00:00",
+    "end_utc": "2026-12-16T02:59:37.223553+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "6d1cd5456d1146c38748f4cb4b7b9fd4",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitOr",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "1d25c0b888c4f518fe36bd351ce84e3bc1c2440b59c46f97e14a84c0d7276b17",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:37.232115+00:00",
+    "end_utc": "2026-12-16T02:59:38.917408+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "47869a24329f49799850ce8d579d90a4",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "54460f07821762ae26a4569390def0e9c477f86d41c43f12d092267836ca5e56",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:38.925980+00:00",
+    "end_utc": "2026-12-16T02:59:40.611027+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "dc364365c9d04a358a481f155f7f8ab3",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitXor",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "511eef721b3a7af3fe737d48b1875b3d1989243d4f11e54aa8c7f64119d64580",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:40.619682+00:00",
+    "end_utc": "2026-12-16T02:59:42.304664+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "d62a2239cdf54809a30fd19e8fd7d3e7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitXor",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "520c9f5b41a706fd042a614011eafd1ce49a8b6ae1ac5004cc0214a9fbba37a1",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:42.313446+00:00",
+    "end_utc": "2026-12-16T02:59:43.998626+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "c59fb8f9d5b742e18b6cc30205759c6d",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Div",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "b760a791cab8c413960b8d7cd293d1f78ea6c5072d3969a01698d20eea79c521",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:44.007576+00:00",
+    "end_utc": "2026-12-16T02:59:45.746644+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "b45370292b894ca195593b737dee53fa",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Div",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "a32c14dbada10c922d0424d27846ad8c6f3ca1e2d47df2a4eb8eb336ead47000",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:45.755754+00:00",
+    "end_utc": "2026-12-16T02:59:47.440797+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "373bc9ddcf6547f1841cde271f4ec0e4",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Div",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "2a5e77fd888f466074fe325ba597cda99244e17f340090ad699f3c24ab32f8cb",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:47.449994+00:00",
+    "end_utc": "2026-12-16T02:59:49.138964+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "ec3bd88ffbe34301831e704afc8da579",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "0fb54733b9ac7eabc1a45a3de5ce0e78f3507028f8deb0a387930c5213a37c61",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:49.148273+00:00",
+    "end_utc": "2026-12-16T02:59:50.834629+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "653ecb2ec56d4ec18f72f94a69a5f839",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "98ae4fc17f2f274ff3fd3c6451fddc32883d21b287c0d22184055a166a7ffacf",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:50.844133+00:00",
+    "end_utc": "2026-12-16T02:59:52.529181+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "494fd3149f584b1683e43dc8fc83cc48",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "422a586366298fa375616d23194fc11d1a50bf3ad46b12571ccd1bc986e4eaef",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:52.538756+00:00",
+    "end_utc": "2026-12-16T02:59:54.223837+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "39979cdb05894f70ac795d3f8c94e256",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "b9049a1ffd5a8994f3593f7a4ab5ce9027d7e8be0746f14345a1bedf604bf4a2",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:54.233627+00:00",
+    "end_utc": "2026-12-16T02:59:55.919844+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "bdae1badcf1f4173adf3f6c53972ca5e",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_LShift",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "e0567c75767f7a4e6c5574f79b6b61215bfa50dcbd436e18a3b5d6b975e71bbe",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:55.929697+00:00",
+    "end_utc": "2026-12-16T02:59:57.614765+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "291cc1095dd948889a9a49b0007d1c62",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_LShift",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "d8678ae9e631f0eb9820550632794d1163581e4d8a2542272a5be1b6151d8990",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:57.624984+00:00",
+    "end_utc": "2026-12-16T02:59:59.259763+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "d716e108ba2543daa44df8e2a774e2c8",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "81304f61d05714a003deb7f3dc2feae71f0abb6ab8861f75de6cd4940beb0d07",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T02:59:59.269956+00:00",
+    "end_utc": "2026-12-16T03:00:00.904876+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "3b747329abc4453b81ad895e5e14c2af",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Mod",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "db142ffdb0b4386239b9deefef4064d9d59d7d9c6694661dfbcc3809e56ad95c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:00.915152+00:00",
+    "end_utc": "2026-12-16T03:00:02.549836+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "c115f333db4442989098b240e7ff736c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Mod",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "dd61e7eec3420d676f2428bd7bb08687e859ce084b45ed649866702820cae570",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:02.574011+00:00",
+    "end_utc": "2026-12-16T03:00:04.259067+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "cc821c2e846e48eab0e6b308bd283050",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "00e1ff2acddd1cd347941dcfe3ef184909e0789b45d8f09494101d6658df7146",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:04.269618+00:00",
+    "end_utc": "2026-12-16T03:00:05.904397+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "2493fd8085864599840d118321225574",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Pow",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "29e563437256009478763c0fe929f37a9d59bbc75437c601fea02d86d339cde0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:05.915125+00:00",
+    "end_utc": "2026-12-16T03:00:07.600332+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "45ffe5f4fe854392a0a21edc7f2354f6",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Pow",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "288859ef579120b052716accac96d6dbae2da47c57f3966be0975a6bad3d42a9",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:07.611198+00:00",
+    "end_utc": "2026-12-16T03:00:09.296390+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "e8ce6177a1f249459ed6f2fc2b1f4050",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "e13c99789ff34351ed35a926df6b21f4fbae15e3c5baaa53c2e049674145c912",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:09.307304+00:00",
+    "end_utc": "2026-12-16T03:00:10.992521+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "c5dd1f84e10347b9b279c962d23fde49",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_RShift",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "8524e42645336ad1d8184f258122ff5430023d91ac863bd2baf30aa85a9c4658",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:11.003653+00:00",
+    "end_utc": "2026-12-16T03:00:12.688724+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "4521f057a99245cea2ad522988d59aa8",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_RShift",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "c3d34d8acdf739a176070c38c8e81456bbe4bef9869b7a84d267511a357d828d",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:12.700138+00:00",
+    "end_utc": "2026-12-16T03:00:14.385198+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "cbd1433c506f4c6d9eefc704e40a8404",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "6a70f1df0074f95368a510ea660c07014173f3af69a18c51a651c1f57b0d51a9",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:14.396620+00:00",
+    "end_utc": "2026-12-16T03:00:16.081512+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "9f2ccc53bc4e4e60a0422f15fabea760",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Sub",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "db25096d4c6e414b01864df0afcf3634edcfd65efefeb9c9d78ac8856320497c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:16.093234+00:00",
+    "end_utc": "2026-12-16T03:00:17.778278+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "b2c8eec3bc214c74b91d0efd77414e5c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Sub",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "b384f87d9ea6305c18c0da14c7ff74e7a8d4259f92af67f309869ae1f353078e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:17.789966+00:00",
+    "end_utc": "2026-12-16T03:00:19.475021+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "598844cff4fa48b0bfba30817fe1d926",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Add",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "927f5928430dcc9e01d4c69230b19b0217fa58a308428e5d08854497dec86978",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:19.486858+00:00",
+    "end_utc": "2026-12-16T03:00:21.171944+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "d4af9103e6eb448180e48917a7ae9f48",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "9edcfb4cf39e0122b6c5c5f03cbae0c3d6479351f3bbaa35e5f08477bcc23f81",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:21.183933+00:00",
+    "end_utc": "2026-12-16T03:00:22.869080+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "7e6fbd3795534bb48e10c9979806cb3f",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "444ddc440afca19f583edac05d7a82c7a26398a8e70ec3142129cbf6d466d6a8",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:22.881140+00:00",
+    "end_utc": "2026-12-16T03:00:24.566358+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "6cd4d8cfc7e344e5b195cfad6ff0fcbe",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "7b34c8196b3db8c49ba9ab7f2b3f58e2931b44e681ea1e4487b1df26b311a8ce",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:24.578604+00:00",
+    "end_utc": "2026-12-16T03:00:26.213395+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "26866f7ac7ca424a9383eebfe486bec7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Div",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "b3847d1a1ce603f0e3fdd11c495eba134090c40fe24027dfec090d5851203acd",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:26.225837+00:00",
+    "end_utc": "2026-12-16T03:00:27.861916+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "fdf8b0dfe393495ca892002a2fa0d46b",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "d7b92a531af37ad8ebe05aab0c8b2b1bb42ddac8fee7ee7144f02f830fb63284",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:27.874410+00:00",
+    "end_utc": "2026-12-16T03:00:29.509380+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "d7d44b056451408daa3e5c1ab1967712",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "de6b0c4e89e201248f7f32a6ff186ebeb88eabeaee33347a5dc0bab15f40db10",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:29.522256+00:00",
+    "end_utc": "2026-12-16T03:00:31.207370+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "1ff5c28660ca461caa2fad2f24cbba98",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "35999e96dc676717501aa72545a34d74f61e89dff917aa1c813ce1d31b333ddd",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:31.220139+00:00",
+    "end_utc": "2026-12-16T03:00:32.905126+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "b4901088e27b4a0fa3343b72da702154",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "987eb5f664f87922c8c800d2cfabf205a60321647f1f9fcab7da67d9cc2a301d",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:32.918027+00:00",
+    "end_utc": "2026-12-16T03:00:34.603002+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "9f9fc91a1908459093921eb8037565f8",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "b6c0b1b81cd4795b69976bf8a034ff9737f6c01817c33a81b61e930deb6fc45c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:34.616166+00:00",
+    "end_utc": "2026-12-16T03:00:36.250414+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "3b16e1d8b64a4735bcf7324e9117d939",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "855d0cd49c4a951dfab5e75d8c803ae85e719dd8dc204afc4bbd955e84457c4c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:36.263725+00:00",
+    "end_utc": "2026-12-16T03:00:37.898818+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "85ce94989d0d450c85d9a23beb0fb6f1",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Gt",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "d4170cc1a325f1c0f07f935d08cc16974fce82ae39ceb64502a2131bb2b83826",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:37.912157+00:00",
+    "end_utc": "2026-12-16T03:00:39.597257+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "9c4c00c510a44a11a3ebb80231f514c2",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_GtE",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "09aaf387383e18ef6007e3f9cd2bbbf5a33a6b6ea8375e8e8bc38c5866436724",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:39.610754+00:00",
+    "end_utc": "2026-12-16T03:00:41.295753+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "0d3ff8209c434596a6686cfdecd338b3",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Is",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "f36a1d5d9afbd036f2d3fe1897da4d5865a5e49de4519ac0fc98c1f7f7e57c6c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:41.309378+00:00",
+    "end_utc": "2026-12-16T03:00:42.994781+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "ad3e75d948c24730ab38527e649e8899",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_IsNot",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "edb8c8230b264540a1220f791dfbdca3e3a91164f99fde48f2fbda2b681eeeb8",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:43.008790+00:00",
+    "end_utc": "2026-12-16T03:00:44.694070+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "a339cb5ff6194b7e9b05935f3892eaf7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Lt",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "b704faddd43d71e35ce0e9dfe244d2b8b5dc66657bbd84af88c715a050e281f0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:44.707949+00:00",
+    "end_utc": "2026-12-16T03:00:46.393024+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "e923dd8f939946d7a4245f35ec497970",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_LtE",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "ef1b43027b328cc57ffd2629e80074ef6a58ab41ad37a79b3c7e486baed6f9d4",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:46.407043+00:00",
+    "end_utc": "2026-12-16T03:00:48.092069+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "72dd552af2d541e2ac89dc11699ee94e",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_NotEq",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "e2d7ef64c743f3b915411144b958ee10ff9e74da4427b9064072affd4d5d0181",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:48.106243+00:00",
+    "end_utc": "2026-12-16T03:00:49.741191+00:00"
+  },
+  {
+    "program": "P01",
+    "job_id": "961752da25b44a25b39becab1a309e3d",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ZeroIterationForLoop",
+    "occurrence": 0,
+    "start_pos": [
+      39,
+      24
+    ],
+    "end_pos": [
+      39,
+      41
+    ],
+    "operator_args": {},
+    "definition_name": "imprimir_relatorio",
+    "sha256_original": "04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90",
+    "sha256_mutant": "6e1b4f9d567c500f331efa9fa22ec73744211272eeb8a221339f049d1ed26a8c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:49.755334+00:00",
+    "end_utc": "2026-12-16T03:00:51.440168+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "0c21d72503c74e71b7d06727c8d375fa",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/AddNot",
+    "occurrence": 0,
+    "start_pos": [
+      21,
+      11
+    ],
+    "end_pos": [
+      21,
+      26
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "de673172403f9e2ddf5f8277726571fc50d55d0d0eeb7c6b038ccdf33cc658d2",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:51.454687+00:00",
+    "end_utc": "2026-12-16T03:00:52.939214+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "509f7397cb5145c88e31963eb491642e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/AddNot",
+    "occurrence": 1,
+    "start_pos": [
+      28,
+      3
+    ],
+    "end_pos": [
+      28,
+      25
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "82183abb6a480493e3c472266cdfb60faefb769fc3c784e1752e7b76e3b24648",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:52.953786+00:00",
+    "end_utc": "2026-12-16T03:00:54.438217+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "61cb22cb34c9416caceafb78b4a25d32",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      17
+    ],
+    "end_pos": [
+      8,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "a99edf805e4f3161d17db7ed3444b230c8071afbe3ddb9958afb0c7d10b039f0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:54.452859+00:00",
+    "end_utc": "2026-12-16T03:00:55.937190+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "504779edbb0d40e88d65db502ffc2939",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      17
+    ],
+    "end_pos": [
+      8,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "bac4df43ab36c10649e1c8f2730c7ea1256809197591488ee1c18d3db794b52a",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:55.952234+00:00",
+    "end_utc": "2026-12-16T03:00:57.436733+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a9c5fb8bc79746ea9b3cf2e27b7ff539",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 2,
+    "start_pos": [
+      8,
+      30
+    ],
+    "end_pos": [
+      8,
+      34
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "26bd9c3686013ca0429cba76cf68ea173202ad139ca7bd50112376b0d9f57a2f",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:57.451662+00:00",
+    "end_utc": "2026-12-16T03:00:58.935892+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "d1bb975318e54a15819fb9ad506abb16",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 3,
+    "start_pos": [
+      8,
+      30
+    ],
+    "end_pos": [
+      8,
+      34
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "8698a2dd3f893dfcb4a3255917288e181f68a7b8f5788fd34428d6cbba854d4f",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:00:58.950985+00:00",
+    "end_utc": "2026-12-16T03:01:00.435443+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "b0a2885bc24440918706d142824c4c91",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 4,
+    "start_pos": [
+      8,
+      37
+    ],
+    "end_pos": [
+      8,
+      40
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "474f527d9112b4c8df7dfecadbd9fd6856bfd94722cf5a4a2290a96e44a535d1",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:00.450664+00:00",
+    "end_utc": "2026-12-16T03:01:01.935125+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "db44dd3517fc42c8bf3c236a351ba08e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 5,
+    "start_pos": [
+      8,
+      37
+    ],
+    "end_pos": [
+      8,
+      40
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "a66930343a36270debe48aa59d9c3c919a954f21bfa57d4f9d2c8f01f90014a9",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:01.950570+00:00",
+    "end_utc": "2026-12-16T03:01:03.435121+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "8df16f7e8f7d4793ae859c92a562b3fa",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 6,
+    "start_pos": [
+      16,
+      13
+    ],
+    "end_pos": [
+      16,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "d147a18856feba6326250676493e10d9bacdfa5315987a7fc52caa562e2b927b",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:03.450679+00:00",
+    "end_utc": "2026-12-16T03:01:04.935133+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "d0a216df47114413b0b72e5b5fa273c6",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 7,
+    "start_pos": [
+      16,
+      13
+    ],
+    "end_pos": [
+      16,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "e24b2828fb2600d184fe191bfd27d3cbab76201bb53763e9ccfd9fcd12e0440c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:04.950948+00:00",
+    "end_utc": "2026-12-16T03:01:06.435518+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "e6bd5649d1764675bd1af95b014a234d",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 8,
+    "start_pos": [
+      17,
+      10
+    ],
+    "end_pos": [
+      17,
+      13
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "87501d28147dd43989df080a201848022e2ad4b0a1974c50b997af3eb35343b8",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:06.451451+00:00",
+    "end_utc": "2026-12-16T03:01:07.936057+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a39a976442f14053bed348d1da81909f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 9,
+    "start_pos": [
+      17,
+      10
+    ],
+    "end_pos": [
+      17,
+      13
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "dbc2bb7c0a8cbcf5f998e9302da4683f9d257c1e534e2f9f40fc28a0d391e1f6",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:07.952272+00:00",
+    "end_utc": "2026-12-16T03:01:09.436736+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "aab71054eb514b86b433c77e51ac5d09",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 10,
+    "start_pos": [
+      18,
+      17
+    ],
+    "end_pos": [
+      18,
+      19
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "5b71c8a882f69d2db8a08fd8f0abade7466a3b20bf18319709009412ae8bd219",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:09.452826+00:00",
+    "end_utc": "2026-12-16T03:01:10.937329+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "5ca062f27d964f8e9d683479030da171",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 11,
+    "start_pos": [
+      18,
+      17
+    ],
+    "end_pos": [
+      18,
+      19
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "4052aaf35135e1b2d6b4a24b460720777a4175eadfaba1b881956c4fa38282e6",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:10.953500+00:00",
+    "end_utc": "2026-12-16T03:01:12.437908+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "246b3e724ca3460c9513154849960370",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 12,
+    "start_pos": [
+      18,
+      21
+    ],
+    "end_pos": [
+      18,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "c4b00b7257295010ec3f88fa876a9d008025419182f0c41000dad4fa92ca36b9",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:12.454221+00:00",
+    "end_utc": "2026-12-16T03:01:13.938693+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "eff2d837baa144db96ff88bea4e2bc40",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 13,
+    "start_pos": [
+      18,
+      21
+    ],
+    "end_pos": [
+      18,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "08ada35ede4e2f673ab3d78c8bf97e7739dfc2c529a9b3ad066a4078903d2785",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:13.955119+00:00",
+    "end_utc": "2026-12-16T03:01:15.439670+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "778f5d8fae3a47f987c57396758c1088",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 14,
+    "start_pos": [
+      18,
+      26
+    ],
+    "end_pos": [
+      18,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "e7b3a615a3537db317a4cab0b922b862256e523bf5fe9d4a13d6cf75f52c0d24",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:15.456272+00:00",
+    "end_utc": "2026-12-16T03:01:16.940732+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "d0251a6b13704ecdad68f625bb014c14",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 15,
+    "start_pos": [
+      18,
+      26
+    ],
+    "end_pos": [
+      18,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "90e20b4cd40af00e8179269560819c831fccd9644fa627b94f26498eba29f9f0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:16.957560+00:00",
+    "end_utc": "2026-12-16T03:01:18.442017+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "48e2b9326a8a470b91ffdb7f60b1815c",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 16,
+    "start_pos": [
+      18,
+      31
+    ],
+    "end_pos": [
+      18,
+      34
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "d1d3e828a8d14c60e9362158bb1786b2fba908515664ec66b2f4861f329204f7",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:18.458893+00:00",
+    "end_utc": "2026-12-16T03:01:19.943365+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "9f62a670cb4b4681b1a5533ebfa6221c",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 17,
+    "start_pos": [
+      18,
+      31
+    ],
+    "end_pos": [
+      18,
+      34
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "70bd9a468aa5794ed04b877160c95c23fed665ae47d8c7dba045417abcd03921",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:19.960639+00:00",
+    "end_utc": "2026-12-16T03:01:21.444849+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "05f2fe14bbc24d389833956fb23742e4",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 18,
+    "start_pos": [
+      18,
+      36
+    ],
+    "end_pos": [
+      18,
+      39
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "501bd1b50068fe45bd33dcb9879017e383d4bb7668dbf2fe2e5c61fb0357bb60",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:21.461973+00:00",
+    "end_utc": "2026-12-16T03:01:22.946499+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "dbeeebf3f4604db5982e6c181e8a5439",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 19,
+    "start_pos": [
+      18,
+      36
+    ],
+    "end_pos": [
+      18,
+      39
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "016313f8adb4d2e45e01e9b2eb5c34acf7d049cd27c84a5150defda3e0c90804",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:22.963785+00:00",
+    "end_utc": "2026-12-16T03:01:24.448271+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "c4c6409b6fe34feea87ad155ba87f268",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 20,
+    "start_pos": [
+      18,
+      41
+    ],
+    "end_pos": [
+      18,
+      45
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "027650b919352e5318f17fdaf45b45ec8b8b9b1b3d8f35b458603761236f92ef",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:24.465730+00:00",
+    "end_utc": "2026-12-16T03:01:25.950180+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "e323c5a48bc64963b94b6186663d4ef3",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 21,
+    "start_pos": [
+      18,
+      41
+    ],
+    "end_pos": [
+      18,
+      45
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "394d5a297055bb235c79ce77cbd547dee95021ac57be5f9d029e5e5fcaa6b8c0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:25.967855+00:00",
+    "end_utc": "2026-12-16T03:01:27.403378+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "b18ca26058654b268ce217d6b2612035",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Add",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "f4a6ca1942dea1b1f1b1a813d02307a01fcb6e42ce7d639c8e45e92f38e72a26",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:27.421025+00:00",
+    "end_utc": "2026-12-16T03:01:28.905319+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "06770936ca804203bfa309aca6653f12",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Add",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "3154ebaaa02b077b906db640bd3aaade5ef15237a464024e0bdc15f2212b11d8",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:28.923117+00:00",
+    "end_utc": "2026-12-16T03:01:30.407674+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "75513de820c343aaa127b1c84b94377e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "adb7bf82794871ec66e09f4bcad6bca07b1a224148e08976ec3a1fc42b1da675",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:30.425641+00:00",
+    "end_utc": "2026-12-16T03:01:31.910131+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "19143c35f45d48a9a3637bc8b5cb68eb",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitAnd",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "0991445936d5a7e8323c4e30b6d9c942c7c813534aa313f1bdbfa50f2c353799",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:31.928517+00:00",
+    "end_utc": "2026-12-16T03:01:33.412974+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "5640a368aa43494380fc7677b25850cc",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "aec0161ab1cd6be3de04ec4305b455f1393f1e1cf026e1df6b22ed82a774fe09",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:33.431320+00:00",
+    "end_utc": "2026-12-16T03:01:34.865371+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "f3b4bd7a5aa545749ad5086d55ad6240",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitOr",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "fd8d9825b57fcb0f16ae7c15c048c95f1c0a8ea2b3b0fa83753f272e68a55bae",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:34.883733+00:00",
+    "end_utc": "2026-12-16T03:01:36.368138+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "4fa39c12ebd3451ab9400ce31b808a1f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "3d7b0011722304cb0a28da16047b067afa75c9dd1b15a4855d31cc7ed5de54ec",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:36.386708+00:00",
+    "end_utc": "2026-12-16T03:01:37.871172+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a4c3e2900d0942d59ed62684105976eb",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitXor",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "4682c343c36c5f933eff01a658820890d1f37b0ba25c72782e1e999bffaaa4e7",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:37.889865+00:00",
+    "end_utc": "2026-12-16T03:01:39.374321+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "0edb8f834d08414092ec6a34901c56a2",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "44fecc6b1be8f193ebcaaa081a677b83d4de2f9095183ce17d92006dccf693c0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:39.393127+00:00",
+    "end_utc": "2026-12-16T03:01:40.877551+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "1333dce271724705bad615bde7b1505e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_FloorDiv",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "4a3011be93f7613149f25482ba2517ce5b9302d816ab255b20d7e74603ace905",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:40.896451+00:00",
+    "end_utc": "2026-12-16T03:01:42.380780+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a82883f03d704d638605da7d02a5d540",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "2ec7762c8a61e572018251713b77ed07ed7c9a895b0525a7fdea313d38d20a0b",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:42.399887+00:00",
+    "end_utc": "2026-12-16T03:01:43.833337+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "e882880fdf8e4cf582d77e6a026639d4",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_LShift",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "54c9f91625eaaf1cb98e796fc66cad81fbac625783a09f6fd456f37e01fb46da",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:43.852870+00:00",
+    "end_utc": "2026-12-16T03:01:45.337450+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "050a7aec667f4beaa7292d7c57711c33",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "a98da84368fc883a95adf378593488fd5239a717a5ff3530470ec0e15628406e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:45.356779+00:00",
+    "end_utc": "2026-12-16T03:01:46.841092+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "d9fcb972a76742efa47fa365257d9722",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mod",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "01e69880cd086298f8150a92039d139f0086eb8e50f75658c4b5885432a7e4d7",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:46.860576+00:00",
+    "end_utc": "2026-12-16T03:01:48.345115+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "fad930dac40d4c2ca844ca3338648f9c",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "3861caa700e64858f04301e42029bf1a7c3a572a9b96d023badf2429a619e292",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:48.364844+00:00",
+    "end_utc": "2026-12-16T03:01:49.849367+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "50f26fd1de3846b3af0088dc3801b39b",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mul",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "b5a74cc5fca4ae17f73748cdabc5e556b6455eac0d1dfff2dbb6b171288b9e0a",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:49.869159+00:00",
+    "end_utc": "2026-12-16T03:01:51.353615+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "b5ac5cad0fc44dd681c803856dfa4917",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "a43ca4accef31b8fd59191e816d6b53032a7b6a6766cb057ad30c003b0fbed7a",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:51.373542+00:00",
+    "end_utc": "2026-12-16T03:01:52.807188+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a0268015b9394084a6c1216bdc720ba5",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Pow",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "942d1136d8073eb048137f6663229b0a1ec90c418d6a66c63661092c347ce717",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:52.827536+00:00",
+    "end_utc": "2026-12-16T03:01:54.312087+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "c6454764d1214e509f620812ff039ff3",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "be9b73f5371affe0d4955609d8465db1938b472d12ee3d0999b36adef7ac5f4e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:54.332352+00:00",
+    "end_utc": "2026-12-16T03:01:55.817163+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "113e0b13870d4d47980dc80f0e2bef8e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_RShift",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "1d6b72da23c63e01139eb13506efb9c1e2aa92908a76ad2620a096362a0c58cd",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:55.837541+00:00",
+    "end_utc": "2026-12-16T03:01:57.271134+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "dd48f1594a724a6c9eb3a18ad8ebbbec",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "40c1226a05ac1a96ef5b55995f1ed3883c4cf6f41df0949f42ba83c0db3aa88f",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:57.291649+00:00",
+    "end_utc": "2026-12-16T03:01:58.776108+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "dc256f79bd3047a4870610ab1ec0ff0a",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Sub",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "cf906a2a7be8786437315f1bef5ad32941cb22bac67b338346a108611ae0ea2e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:01:58.796918+00:00",
+    "end_utc": "2026-12-16T03:02:00.281177+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "73f080afc24942eb984137d8590ccd33",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Add",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "90b5ccd1b7807688b6f637e07554830a1139ce64f00d7cba36c006f6668c991f",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:00.301946+00:00",
+    "end_utc": "2026-12-16T03:02:01.736336+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "2b5f40145f12410495f1353ae747bcfa",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "35c030b3b48fb424bf529ffd3ddb1ab62c4fbbaa9518053bd8c5cef6b2d09f64",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:01.757645+00:00",
+    "end_utc": "2026-12-16T03:02:03.242101+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "0f103742d92f44608941bcdd22a84710",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "0121e07c1dff1011e79e3ef874ddf7863f590316af7df3f0400663da86e07fc9",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:03.263104+00:00",
+    "end_utc": "2026-12-16T03:02:04.747657+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "e2cf873dc9ea434095248b41722effa5",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "912e15dd9c19b683785244c336141af946a6e098c4284961d3fe40dbdac10700",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:04.768826+00:00",
+    "end_utc": "2026-12-16T03:02:06.253430+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "2c9add0ffcc64f14a3507bd61c3e6f91",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Div",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "9b6cfa969518c759d7ee057a3f1bc1faf672dbe00eae8b1b8c01c80b8726d8fa",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:06.274941+00:00",
+    "end_utc": "2026-12-16T03:02:07.759326+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "94070df39c2340069095e2bd8ac8cdc0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "af2f32ec85ae8914affa45e87da4d6df9640564edbf90a428dcf8e4b275a58d0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:07.780891+00:00",
+    "end_utc": "2026-12-16T03:02:09.215067+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "b9fa8e088aeb45df8109d0543f5c4fb7",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "7ff37ca826dca7308c77b2e078f69d937082c46f16b813d30718984126b9f915",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:09.236670+00:00",
+    "end_utc": "2026-12-16T03:02:10.721121+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "082bbf57ad864f7f99d0d4aba4a5c5d3",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "9cc254e879b84c3c1e63da00a65bf4dccabb3e4fc4cfdd86142e1601dbb7206b",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:10.742904+00:00",
+    "end_utc": "2026-12-16T03:02:12.227430+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "fd9db2aaeb7847378468cd594b17a93d",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "3a49f19c1c77b7a8d89c21ccf84ef7c5027211c89aedc5ff560247807262891c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:12.249281+00:00",
+    "end_utc": "2026-12-16T03:02:13.682874+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "171c5909b0c74b83a0ce30305c7d59b9",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "151869323ae568b9c684c0b360aa97827a844d6780543994eb74e5f4710bc3e0",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:13.705076+00:00",
+    "end_utc": "2026-12-16T03:02:15.139196+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a1c8fa87ea9748dba47e7eb95e673d34",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "169e645282f2d270b1c0285c8da686ca9385edb8554d972a03f70d9ba78ba5a9",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:15.161284+00:00",
+    "end_utc": "2026-12-16T03:02:16.645817+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "9e6a094487044c12b6d7259023abd94e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Add",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "7da7a0a4cbfe6d7a710874bb6cbd7cde82c84fdc33eb75b731b035b966d49f5a",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:16.667978+00:00",
+    "end_utc": "2026-12-16T03:02:18.101640+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "04cd737c476c408e9f5598e68abbda05",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "39eba6de023bb9c209947467cbc68254fff53444e869c2c7843cfae0a630b1f6",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:18.124440+00:00",
+    "end_utc": "2026-12-16T03:02:19.608851+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "dc746d701b8c415bb03e6005c751687b",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "3de4edebe1cd16807b59eb1d25dd52bdc5e46ad2a5087957312a45b55d7e9ec6",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:19.631578+00:00",
+    "end_utc": "2026-12-16T03:02:21.116156+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "cf43002d300d46b892d0b6ec2cdcfb83",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "e0218870817bb51d66e1c881e00e09312dcea2d45a3142d936e8d1d8bea18fb4",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:21.138836+00:00",
+    "end_utc": "2026-12-16T03:02:22.623270+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "5e33828084434c7e8a4c12110abaac02",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Div",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "1a32a5d0849cfa58d4295f2315a740f98440a5fd2727907f9927bf55654f8734",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:22.646146+00:00",
+    "end_utc": "2026-12-16T03:02:24.080494+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "815bb16b833d41abac538214e7326bd0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "1d92905d80f33160a4928724a80a6972522a984028d7bf10af13a0a7656f1f5a",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:24.103316+00:00",
+    "end_utc": "2026-12-16T03:02:25.587831+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "e7af6d7ffb664de781e7da0539341412",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "edc71b59e1f1aa6e8d30565047c8fc530fa3953f505fcc73169aa2b0a3a27ef3",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:25.614388+00:00",
+    "end_utc": "2026-12-16T03:02:27.098811+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "21cd8006af84418dbc19ef280dbce448",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "c6e23899889611433c8466040a6ca33b4b23e1dc9c7bddd7cd97a87070f16631",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:27.122028+00:00",
+    "end_utc": "2026-12-16T03:02:28.606561+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "c4dd2290a9d2470b8f5e3b542df3ccb9",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "de09d78a8d517fe63046d96027f49f49c5911ce425787c3487617cd14834ccec",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:28.629927+00:00",
+    "end_utc": "2026-12-16T03:02:30.114202+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "5dc53d046e704a1da31ea747c8b46ac6",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "2f0c8bc240a08f3634c0e758480c3682664249a0ea5613b919df6bb7e8ed959c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:30.137937+00:00",
+    "end_utc": "2026-12-16T03:02:31.622376+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "bbad6552cca746969617dd33b852c1eb",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "ea3c0d2f6658429050e538aa156f856f25f7266ce14e0196899b9abea5624d5c",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:31.646102+00:00",
+    "end_utc": "2026-12-16T03:02:33.080610+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "121d75cad16c4d2888eb74e2da3dc0d0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Add",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "62bb2c678838b9124e2f2fcd0e6feff1e98e8e07133f1f714fd32a11d9fcd380",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:33.104410+00:00",
+    "end_utc": "2026-12-16T03:02:34.588965+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "ba800c9a9d2d475cacd18a56073596e0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "d2437f7bb59379e8490d3628c588ffc5ac251c5d16593ba818e96ad1457c6f1f",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:34.612907+00:00",
+    "end_utc": "2026-12-16T03:02:36.097391+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "8f217d386ae448158c553660b557b8e8",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "65e5c0d05a8e0806b3e2ce0faf027a60aa3f65deff239a6eca34738e1f642c5e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:36.121478+00:00",
+    "end_utc": "2026-12-16T03:02:37.605831+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "c3f21a3687504cb9b2cf5cc7d3e34eb0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "eb57acbc3bcdc77a0c1d41e629308c95356d0b310a1d0fe8d752c3a7c476b5e1",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:37.630001+00:00",
+    "end_utc": "2026-12-16T03:02:39.064186+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "053fbfd211cb4b989e1d83209137b00f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Div",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "50cf8b388a1f4857163607bac662981dd1ee2b9ad37f9e01873aa52ba3381d6d",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:39.088547+00:00",
+    "end_utc": "2026-12-16T03:02:40.572944+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "af08b8a3afdc46b5b588fff25b5e6986",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "b398b48fd6ba68d880f7a1301c420d269cdecacfad27df057ab1bdc16c784f40",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:40.597327+00:00",
+    "end_utc": "2026-12-16T03:02:42.081683+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a6353c54cfb649bdb6ac45b0ac3dda05",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "0b1ab0c1571c9154a7d58ac68196337f0394b83a890dfbd70fe5969b67f0ca79",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:42.106480+00:00",
+    "end_utc": "2026-12-16T03:02:43.540724+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "2a53d62566404534853bda35efbc1d68",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "73178054fe35d7a189d8c3fb79ec918c50b82f444ca623f579d0fb1d97c3cc8b",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:43.565476+00:00",
+    "end_utc": "2026-12-16T03:02:44.999254+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "2964801046234404ad2237a472829d4f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "164bcb3d873d7d7d4119b2978739f3cae6e7406c1b613a19eeaa28887243c315",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:45.024211+00:00",
+    "end_utc": "2026-12-16T03:02:46.508734+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "27ae06ca22a1408aa19d6881146f150e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "e736fe21cbd69deab0fe4c0c995daeb5c98bec0b5e2a5ab3e1b29f839433dc80",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:46.533762+00:00",
+    "end_utc": "2026-12-16T03:02:48.018145+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "4add019243634fc1a2139e6348436c72",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "228011163cde03f9d84bf2a5f131be2e9a3e35b0803882f6aa3cdb79fddc678b",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:48.040544+00:00",
+    "end_utc": "2026-12-16T03:02:49.524920+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "92c2444b843546f88b39de73763bdb40",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Gt",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "670a42d01d52ed483d6ffe8f4208ae9becdc19aa10cdc3a0ad8a9692403824e4",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:49.550214+00:00",
+    "end_utc": "2026-12-16T03:02:50.984372+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "371629bee0b54bf1a68f920ba2e5e5a8",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_GtE",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "1b66128f1a724e8f2cb0af3dc3d84f43c6873bdf17b48e9af06cc0f5f4b2bf97",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:51.016122+00:00",
+    "end_utc": "2026-12-16T03:02:52.500675+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "76023655b9124276ae11c28bf833ae41",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Is",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "8c764c2a2c6f69d233102ae159404c6839c17e517c04b381d7d1bc061f80c606",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:52.526192+00:00",
+    "end_utc": "2026-12-16T03:02:54.011194+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "9c915ab329a1416ea5dd9ee38158a426",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_IsNot",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "1aa7370a2c1c6be0cfcf07d6e1aba94895cfb8ffef1d8c09477c7081b0837f72",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:54.037009+00:00",
+    "end_utc": "2026-12-16T03:02:55.521725+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "07bc7ce4d1874389aab35f48d90fa1e0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Lt",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "ede2eb82aa272bebbc09816d977999a79a97b0eeea9af3baae366afc5da20a16",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:55.547543+00:00",
+    "end_utc": "2026-12-16T03:02:57.031903+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "ac843411386b4e2db9d91d741b21687c",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_LtE",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "8b4c42e64190fcf57ac57073e56fae4aa2944d7d57a9541948d09fd3a2362bfd",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:57.057953+00:00",
+    "end_utc": "2026-12-16T03:02:58.542320+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "6e58e2dc6fea4d78a6c99d1438c1cdaf",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_NotEq",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null,
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "c18374acf45d68ac575430d832d3f0b3f8297dd76a11aa8b0dfd4fd019c3025d",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:02:58.568502+00:00",
+    "end_utc": "2026-12-16T03:03:00.001943+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "6b016938f8054ac3bee8bef54bf7a83b",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_Eq",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "d581f430c3410eafb3fe65244c40196c8e842e0b43dfb6df8657db8e279abe1a",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 95,
+      "contraexemplo": {
+        "entradas": [
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T03:03:00.028269+00:00",
+    "end_utc": "2026-12-16T03:03:01.161968+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "62c66e2a87114c90aded605bb000e552",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_GtE",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "91147a1735421d91a30882f284bf5cb4a68d428cf500e93674e704354ed3df33",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 95,
+      "contraexemplo": {
+        "entradas": [
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T03:03:01.189123+00:00",
+    "end_utc": "2026-12-16T03:03:02.373067+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "6eb759127f4d42208a45181e601781e8",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_Is",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "9fac23e6752cb5c73ee820d930d7082bf3ffe8200b32bd8de91b72e860b0d60a",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 95,
+      "contraexemplo": {
+        "entradas": [
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T03:03:02.399733+00:00",
+    "end_utc": "2026-12-16T03:03:03.583758+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a7bca49e82014bcba1fb87dd8bb48a04",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_IsNot",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "f8ae6bbe117d0be59fb20521b33bd25993f2bfa54ad1e930227cf380ede4f28e",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:03:03.610909+00:00",
+    "end_utc": "2026-12-16T03:03:05.095552+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "0e7e23cda74749faaa6e849dae63169f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_Lt",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "cc0d841ddd011e08d0f95f08f03f427749985ac80761c0d126509cb6749f7c98",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:03:05.122488+00:00",
+    "end_utc": "2026-12-16T03:03:06.607199+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "15e364607e234b1499e1090eb1c95022",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_LtE",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "60a1a4cc5c1170d81b66752ae60af800666427d258f7e845a5ba859ef097ebf6",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "status": "KILLED",
+    "worker": {
+      "status": "FAIL",
+      "chamadas": 95,
+      "contraexemplo": {
+        "entradas": [
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    "start_utc": "2026-12-16T03:03:06.634265+00:00",
+    "end_utc": "2026-12-16T03:03:07.818533+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "a3b8d013b7b6407e9b8229fc119ec4b9",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_NotEq",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "3e71f2cc38bc346d23de28edd7af295c0169e54da64b2b865f730e2cfe8e054b",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:03:07.845717+00:00",
+    "end_utc": "2026-12-16T03:03:09.330183+00:00"
+  },
+  {
+    "program": "P35",
+    "job_id": "aea84e62909543afbdc4eda31e3f95dc",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ZeroIterationForLoop",
+    "occurrence": 0,
+    "start_pos": [
+      20,
+      13
+    ],
+    "end_pos": [
+      20,
+      22
+    ],
+    "operator_args": {},
+    "definition_name": "main",
+    "sha256_original": "cbca413c5b3f95afcdd8d9a11c84d4f93c5f55aa18124bd44f8b3a764b41c7ad",
+    "sha256_mutant": "0f17348849fb6e0b732b5c4d31d74908e2ee1b955b0fed64239e400ea3c40a29",
+    "apply_exit": 0,
+    "test_exit": 0,
+    "status": "SURVIVED",
+    "worker": {
+      "status": "PASS",
+      "chamadas": 1000,
+      "contraexemplo": null
+    },
+    "start_utc": "2026-12-16T03:03:09.357647+00:00",
+    "end_utc": "2026-12-16T03:03:10.842100+00:00"
+  }
+]

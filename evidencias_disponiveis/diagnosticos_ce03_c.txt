@@ -25,15 +25,15 @@
 
 --- stderr.txt ---
 Traceback (most recent call last):
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 52, in <module>
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 52, in <module>
     main()
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 47, in main
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 47, in main
     resultado = analisar_carga(tensao, resistencia, tempo)
                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 23, in analisar_carga
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 23, in analisar_carga
     i = corrente(tensao_v, resistencia_ohm)
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 7, in corrente
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py", line 7, in corrente
     return tensao_v / (resistencia_ohm - resistencia_ohm)
            ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ZeroDivisionError: float division by zero
@@ -62,7 +62,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/03_associacao_resistores.py:44:80: E501 line too long (90 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/03_associacao_resistores.py:44:80: E501 line too long (90 > 79 characters)
 
 
 --- stderr.txt ---
@@ -91,7 +91,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/03_associacao_resistores.py:44:80: E501 line too long (90 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/03_associacao_resistores.py:44:80: E501 line too long (90 > 79 characters)
 
 
 --- stderr.txt ---
@@ -120,7 +120,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/06_filtro_rc_passa_baixa.py:35:80: E501 line too long (86 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/06_filtro_rc_passa_baixa.py:35:80: E501 line too long (86 > 79 characters)
 
 
 --- stderr.txt ---
@@ -149,7 +149,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/07_filtro_rc_passa_alta.py:37:80: E501 line too long (101 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/07_filtro_rc_passa_alta.py:37:80: E501 line too long (101 > 79 characters)
 
 
 --- stderr.txt ---
@@ -178,8 +178,8 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/08_filtro_rl_passa_baixa.py:9:28: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/08_filtro_rl_passa_baixa.py:25:5: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/08_filtro_rl_passa_baixa.py:9:28: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/08_filtro_rl_passa_baixa.py:25:5: E741 ambiguous variable name 'l'
 
 
 --- stderr.txt ---
@@ -208,10 +208,10 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:9:32: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:15:32: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:20:21: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:27:5: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:9:32: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:15:32: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:20:21: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/09_circuito_rl_transitorio.py:27:5: E741 ambiguous variable name 'l'
 
 
 --- stderr.txt ---
@@ -240,10 +240,10 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:9:32: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:15:32: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:20:21: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:27:5: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:9:32: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:15:32: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:20:21: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/09_circuito_rl_transitorio.py:27:5: E741 ambiguous variable name 'l'
 
 
 --- stderr.txt ---
@@ -272,9 +272,9 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:9:28: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:13:30: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:24:5: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:9:28: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:13:30: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/10_ressonancia_rlc.py:24:5: E741 ambiguous variable name 'l'
 
 
 --- stderr.txt ---
@@ -303,8 +303,8 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/11_impedancia_complexa_ac.py:14:21: E741 ambiguous variable name 'l'
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/11_impedancia_complexa_ac.py:36:5: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/11_impedancia_complexa_ac.py:14:21: E741 ambiguous variable name 'l'
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/11_impedancia_complexa_ac.py:36:5: E741 ambiguous variable name 'l'
 
 
 --- stderr.txt ---
@@ -333,7 +333,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/14_sistema_trifasico_equilibrado.py:36:80: E501 line too long (91 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/14_sistema_trifasico_equilibrado.py:36:80: E501 line too long (91 > 79 characters)
 
 
 --- stderr.txt ---
@@ -362,7 +362,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/16_transformador_regulacao.py:30:80: E501 line too long (87 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/16_transformador_regulacao.py:30:80: E501 line too long (87 > 79 characters)
 
 
 --- stderr.txt ---
@@ -391,7 +391,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/22_regulador_zener.py:34:80: E501 line too long (97 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/22_regulador_zener.py:34:80: E501 line too long (97 > 79 characters)
 
 
 --- stderr.txt ---
@@ -420,7 +420,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/22_regulador_zener.py:34:80: E501 line too long (97 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/22_regulador_zener.py:34:80: E501 line too long (97 > 79 characters)
 
 
 --- stderr.txt ---
@@ -449,7 +449,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/23_transistor_bjt_polarizacao.py:34:80: E501 line too long (98 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/23_transistor_bjt_polarizacao.py:34:80: E501 line too long (98 > 79 characters)
 
 
 --- stderr.txt ---
@@ -478,7 +478,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/25_amplificador_operacional_inversor.py:32:80: E501 line too long (86 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/25_amplificador_operacional_inversor.py:32:80: E501 line too long (86 > 79 characters)
 
 
 --- stderr.txt ---
@@ -507,7 +507,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/25_amplificador_operacional_inversor.py:32:80: E501 line too long (86 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/25_amplificador_operacional_inversor.py:32:80: E501 line too long (86 > 79 characters)
 
 
 --- stderr.txt ---
@@ -536,7 +536,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/28_adc_quantizacao.py:33:80: E501 line too long (85 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/28_adc_quantizacao.py:33:80: E501 line too long (85 > 79 characters)
 
 
 --- stderr.txt ---
@@ -565,7 +565,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/28_adc_quantizacao.py:33:80: E501 line too long (85 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/28_adc_quantizacao.py:33:80: E501 line too long (85 > 79 characters)
 
 
 --- stderr.txt ---
@@ -594,7 +594,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/29_dac_pwm_media.py:29:80: E501 line too long (86 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/29_dac_pwm_media.py:29:80: E501 line too long (86 > 79 characters)
 
 
 --- stderr.txt ---
@@ -623,7 +623,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/30_amostragem_aliasing.py:24:80: E501 line too long (81 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/30_amostragem_aliasing.py:24:80: E501 line too long (81 > 79 characters)
 
 
 --- stderr.txt ---
@@ -659,12 +659,12 @@ RMS=0.0000
 
 --- stderr.txt ---
 Traceback (most recent call last):
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 36, in <module>
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 36, in <module>
     main()
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 30, in main
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 30, in main
     print(f"Fator de crista={fator_crista(amostras):.4f}")
                              ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 22, in fator_crista
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/31_estimador_rms.py", line 22, in fator_crista
     return pico / rms(amostras)
            ~~~~~^~~~~~~~~~~~~~~
 ZeroDivisionError: float division by zero
@@ -693,7 +693,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/33_queda_tensao_cabo.py:30:80: E501 line too long (100 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/33_queda_tensao_cabo.py:30:80: E501 line too long (100 > 79 characters)
 
 
 --- stderr.txt ---
@@ -728,12 +728,12 @@ I=  80.0 A | atua=False | tempo=infinito
 
 --- stderr.txt ---
 Traceback (most recent call last):
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 29, in <module>
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 29, in <module>
     main()
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 22, in main
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 22, in main
     tempo = tempo_iec_normal_inverso(i, pickup, tms)
             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 8, in tempo_iec_normal_inverso
+  File "__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/35_protecao_sobrecorrente.py", line 8, in tempo_iec_normal_inverso
     return tms * 0.14 / (m ** 0.02 - 1.0)
            ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
 ZeroDivisionError: float division by zero
@@ -762,7 +762,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/37_painel_solar_modelo.py:28:80: E501 line too long (84 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/37_painel_solar_modelo.py:28:80: E501 line too long (84 > 79 characters)
 
 
 --- stderr.txt ---
@@ -791,8 +791,8 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/39_mppt_perturba_observa.py:26:80: E501 line too long (81 > 79 characters)
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/39_mppt_perturba_observa.py:34:80: E501 line too long (83 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/39_mppt_perturba_observa.py:26:80: E501 line too long (81 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/39_mppt_perturba_observa.py:34:80: E501 line too long (83 > 79 characters)
 
 
 --- stderr.txt ---
@@ -821,8 +821,8 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/39_mppt_perturba_observa.py:26:80: E501 line too long (81 > 79 characters)
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/39_mppt_perturba_observa.py:34:80: E501 line too long (83 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/39_mppt_perturba_observa.py:26:80: E501 line too long (81 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/39_mppt_perturba_observa.py:34:80: E501 line too long (83 > 79 characters)
 
 
 --- stderr.txt ---
@@ -851,7 +851,7 @@ ZeroDivisionError: float division by zero
 }
 
 --- stdout.txt ---
-/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/originais/40_inversor_pwm_trifasico.py:32:80: E501 line too long (82 > 79 characters)
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/originais/40_inversor_pwm_trifasico.py:32:80: E501 line too long (82 > 79 characters)
 
 
 --- stderr.txt ---

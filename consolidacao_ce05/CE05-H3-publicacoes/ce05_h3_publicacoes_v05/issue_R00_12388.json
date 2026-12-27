@@ -1,0 +1,31 @@
+{
+  "repository": "esbmc/esbmc",
+  "issue_number": 12388,
+  "url": "https://github.com/esbmc/esbmc/issues/12388",
+  "title": "[python][z3] Float simbólico em função trigonométrica provoca \"rm and fp sorts expected encountered\"",
+  "body": "## Descrição\nO programa instrumentado chama uma função auxiliar com um valor float simbólico finito, parâmetros literais de ponto flutuante e as funções math.radians e math.sin. Nas versões 8.8.0 e 8.9.0 do ESBMC, a execução é interrompida com um diagnóstico de incompatibilidade entre os sorts referentes ao modo de arredondamento (rounding mode) e ao ponto flutuante (floating-point).\n\n## Reprodutor\nSalvar como `04_z3_rounding_mode_fp_sorts.py` (SHA-256 auditado: `fbb67fd0893f0cbfad6acbcb2f01859765a603adb7665955e731ab4290282da3`).\n\n```python\nimport math\n\ndef potencia_ativa(v1, v2, x, delta_graus):\n    delta = math.radians(delta_graus)\n    return v1 * v2 / x * math.sin(delta)\n\ndef verificar(a: float):\n    if 0.8 <= a <= 1.2:\n        assert potencia_ativa(a, 1.0, 0.1, 0.0) == 0.0\n```\n\n## Comando de execução\n```bash\nesbmc --python /usr/bin/python3.12 --z3 --function verificar --assign-param-nondet 04_z3_rounding_mode_fp_sorts.py\n```\n\nNo experimento, foram utilizados GNU timeout (60 s, com 5 s adicionais antes do encerramento forçado) e prlimit --as=4294967296. O perfil historical_model não inclui as opções --unwind e --floatbv, de forma intencional, para preservar a configuração experimental original.\n\nExecução de referência no CPython:\n```bash\npython3.12 -c \"import runpy; runpy.run_path('04_z3_rounding_mode_fp_sorts.py')['verificar'](1.0)\"\n```\n\nCódigo de saída 0 no CPython 3.12.3. Essa execução concreta representa apenas uma amostra do domínio de entrada.\n\n## Comportamento esperado\nPara valores finitos de a no intervalo [0.8, 1.2], math.radians(0.0) e math.sin(0.0) retornam zero. Com os demais parâmetros fornecidos, o resultado esperado é zero. A ferramenta deve verificar a assertiva sem erro interno de sorts. Caso a construção não seja suportada, espera-se um diagnóstico explícito de funcionalidade não suportada, em vez de uma interrupção interna.\n\n## Comportamento observado\n- ESBMC 8.8.0: código de saída 134 em três execuções (triagem inicial e duas confirmações).\n- ESBMC 8.9.0: código de saída 134 em duas execuções com o mesmo diagnóstico.\n\n```text\n8.8:\nERROR: Z3 error rm and fp sorts expected encountered\n8.9:\nERROR: Z3 error rm and fp sorts expected encountered\n```\n\n## Programa de controle\nO caso R03 apresentou VERIFICATION SUCCESSFUL em ambas as versões na campanha CE05-H2b:\n```python\ndef verificar(a: float):\n    if 0.8 <= a <= 1.2:\n        assert a * 0.0 == 0.0\n```\n\nO controle avalia uma estrutura de código próxima, sem que se afirme equivalência entre os programas para todas as entradas.\n\n## Ambiente experimental\n- ESBMC 8.8.0 (commit `63cdd6b913795b65e345b9f20748b5d86f6302b7`).\n- ESBMC 8.9.0 (commit `90b1b58d16839b5de7a3698b1e9a14a6840c7a8c`).\n- Ubuntu x86_64, Linux 6.8.0-155-generic, CPython 3.12.3.\n- Backend Z3, limite de 60 s por execução e 4 GiB de RLIMIT_AS. Z3 v4.13.3 quando a versão do solver é exibida; erros de conversão podem ocorrer antes da chamada ao solver.\n\n## Relatos relacionados e escopo\nO mesmo diagnóstico foi relatado nas issues fechadas #9841, #5129, #5103 e #6895. Os casos envolvem, respectivamente, uma chamada de método via self com parâmetro sem anotação, operações de ponto flutuante sobre listas aninhadas (dois relatos) e a resolução de math.pi em modelos de cmath.\n\nO reprodutor atual utiliza uma função auxiliar com entrada simbólica e funções trigonométricas de math, sem listas aninhadas ou chamadas a métodos via self. As buscas por math.radians associada a sort e math.sin associada a rm and fp sorts não retornaram relatos correspondentes. Isso não exclui uma causa-raiz compartilhada nem a existência de outros relatos relacionados.\n\nEste caso é apresentado como um reprodutor adicional, oriundo de um benchmark acadêmico reprodutível. É o menor caso observado para essa família no conjunto avaliado, sem alegação de minimalidade global. Solicita-se a avaliação dos mantenedores quanto à possível relação com os relatos anteriores. Não se afirma que se trata de um defeito independente nem de uma violação da propriedade funcional.",
+  "author": "charlesuchoa",
+  "state": "open",
+  "created_at": "2026-12-18T00:51:13Z",
+  "updated_at": "2026-12-18T00:51:13Z",
+  "comments": 0,
+  "language": "pt-BR",
+  "verification": {
+    "source": "GitHub create_issue and independent fetch_issue",
+    "title_body_author_match": true,
+    "duplicate_searches": [
+      "repo:esbmc/esbmc is:issue author:charlesuchoa \"rm and fp sorts expected\"",
+      "repo:esbmc/esbmc is:issue \"math.radians\" \"sort\"",
+      "repo:esbmc/esbmc is:issue \"math.sin\" \"rm and fp sorts\""
+    ],
+    "matches_before_publication": 0,
+    "related_closed_issues": [
+      9841,
+      5129,
+      5103,
+      6895
+    ]
+  },
+  "case_id": "R00",
+  "campaign": "CE05-H.3"
+}

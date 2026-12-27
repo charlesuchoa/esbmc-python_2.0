@@ -1,0 +1,19 @@
+EXPERIMENTO=P01_LEI_DE_OHM
+ESBMC=8.4.0
+SOLVER=Z3
+PROPRIEDADE=denominador != 0.0, sob resistencia_ohm > 0.0
+MODALIDADE=VERIFICACAO_INSTRUMENTADA
+RESULTADO_ORIGINAL=VERIFICATION SUCCESSFUL
+RESULTADO_MUTANTE=VERIFICATION FAILED
+
+=== SHA256 DOS ARQUIVOS ===
+04fdd226a352c69b28a824e8b888471a8a211749722d95b5a57283f509e02b90  originais/01_lei_de_ohm_circuito_cc.py
+03ca7a5327d63f0c3261f1df495b7849752c33e7b8eb4e1dea6ac7a34ea9320d  lote_inicial/01_lei_de_ohm_circuito_cc.py
+c25568a19eb82cef8b93367211d32bc78ab1b7309bd59773d078074fab972234  instrumentados/esbmc/01_lei_de_ohm_original_p01.py
+f98b79cefa4a58615e812177adfc55d1013487d108c92138b2141d11465eae9f  instrumentados/esbmc/01_lei_de_ohm_mutante_p01.py
+b7a6e69e00b8d13dbab332a1c079068816cf5f7bfcb8c33ee946488fb8759a81  resultados/esbmc/instrumentados/01/comparacao_p01/original/stdout.log
+739708fbcaf18c939133920ccc9a6f7e81f3ca20bf762009e3401e8a0aaed745  resultados/esbmc/instrumentados/01/comparacao_p01/original/stderr.log
+f8aa244500f9e1725e40c6cc0feed9bd7c517bbc568fd11780a2af7f21c6610a  resultados/esbmc/instrumentados/01/comparacao_p01/original/tempo.txt
+b7a6e69e00b8d13dbab332a1c079068816cf5f7bfcb8c33ee946488fb8759a81  resultados/esbmc/instrumentados/01/comparacao_p01/mutante/stdout.log
+57d834f4781e3d6847f0f21993fcf402f7053dba4a112f9a30b28374f2c76fb8  resultados/esbmc/instrumentados/01/comparacao_p01/mutante/stderr.log
+b0e05134900b0d4b3592d6d911c01a79c8a31222ee3d12667ae0b97e043d01b6  resultados/esbmc/instrumentados/01/comparacao_p01/mutante/tempo.txt

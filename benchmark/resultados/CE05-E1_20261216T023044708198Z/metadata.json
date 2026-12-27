@@ -1,0 +1,25 @@
+{
+  "campaign": "CE05-E1",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "archive_sha256": "422be479877ce03490107f096faaaaea5d514b08afb841ad15ff3b82e1d5d731",
+  "outer_verified": 265,
+  "frozen_verified": 108,
+  "full_sources_verified": 80,
+  "replays": 17,
+  "mutant_witnesses_confirmed": 16,
+  "bmc": [
+    {
+      "variant": "original",
+      "exit_code": 0,
+      "status": "SUCCESSFUL",
+      "model_sha256": "ae16aa8bce4519557c59e5509ac0a4573f8faf5b9df41e87790e4546e6284ff8"
+    },
+    {
+      "variant": "mutante",
+      "exit_code": 1,
+      "status": "FAILED_REVISAR_PROPRIEDADE",
+      "model_sha256": "98295dfe3259b2cc0e117395229718a626e699a5cb98983cba3a3da78970a569"
+    }
+  ],
+  "note": "P01 tensao_v=12.0 escolhida; demais entradas recuperadas dos bits. P05 R=1000 C=.001 t=0; P35 TMS=.2 escolhidos conforme especializacao."
+}

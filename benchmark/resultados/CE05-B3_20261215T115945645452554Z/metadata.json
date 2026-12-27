@@ -1,0 +1,18 @@
+{
+  "campaign": "CE05-B3",
+  "program": "P35",
+  "variant": "lote_inicial",
+  "source": "__HOME_02__/mestrado/esbmc-python_2.0/lote_inicial/35_protecao_sobrecorrente.py",
+  "source_sha256": "91147a1735421d91a30882f284bf5cb4a68d428cf500e93674e704354ed3df33",
+  "binary_sha256": "ff49af6b708bd0e5df3f6dd40f6db34f28dec3acee19812676e70414c934a0f1",
+  "commit": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "cwd": "__HOME_02__/mestrado/esbmc-python_2.0",
+  "unwind": 50,
+  "timeout_s": 900,
+  "address_space_bytes": 4294967296,
+  "multi_property": true,
+  "start": "2026-12-15T11:59:52.233937+00:00",
+  "end": "2026-12-15T12:00:05.906978+00:00",
+  "exit_code": 1,
+  "source_integrity_after": true
+}

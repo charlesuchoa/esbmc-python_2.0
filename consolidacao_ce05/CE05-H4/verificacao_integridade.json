@@ -1,0 +1,37 @@
+[
+  {
+    "arquivo": "CE05-H1_20261217T023259641714Z_evidencias.tar.gz",
+    "sha256": "bfd891c1a3e782621e6066e125e1e3163f4c8fe35bf043905376657a28c98b5d",
+    "arquivos_manifestados": 534,
+    "hashes_conferidos": 534,
+    "cobertura_completa": true
+  },
+  {
+    "arquivo": "CE05-H2_20261217T225608749073Z_evidencias.tar.gz",
+    "sha256": "02e85b5d36b4f93a6fe61a329e2dba1f4f54dd831fb0a6635319e287d513cdfc",
+    "arquivos_manifestados": 627,
+    "hashes_conferidos": 627,
+    "cobertura_completa": true
+  },
+  {
+    "arquivo": "CE05-H2b_20261218T000058797065Z_evidencias.tar.gz",
+    "sha256": "141a145ebc240e3f8e1e020a045cc126395108b580e5eb2919f78439d884906b",
+    "arquivos_manifestados": 176,
+    "hashes_conferidos": 176,
+    "cobertura_completa": true
+  },
+  {
+    "arquivo": "CE05-H3_dossie_final.zip",
+    "sha256": "d362ed976911b94a963258a6ccb61cc129c5159ca48e4c1ad03fee9030f01e15",
+    "arquivos_manifestados": 40,
+    "hashes_conferidos": 40,
+    "cobertura_completa": true
+  },
+  {
+    "arquivo": "CE05-H3_registro_publicacoes_v05.zip",
+    "sha256": "cf2cd154a90658d2575a49dd1add7f9ec193bcad9f0ab9bfa1124bf435b902de",
+    "arquivos_manifestados": 20,
+    "hashes_conferidos": 20,
+    "cobertura_completa": true
+  }
+]

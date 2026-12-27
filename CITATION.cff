@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Ao utilizar estes artefatos, cite o conjunto experimental e a dissertação correspondente."
+title: "Verificação híbrida de programas Python: artefatos experimentais"
+authors:
+  - given-names: "Francisco Charles"
+    family-names: "Uchoa de Lima"
+    affiliation: "Universidade Federal do Amazonas (PPGEE/UFAM)"
+version: "1.0.0"
+repository-code: "https://github.com/charlesuchoa/esbmc-python_2.0"

@@ -1,0 +1,3045 @@
+[
+  {
+    "program": "P01",
+    "job_id": "386171e2ea6449efbe63fa601c6cbd3c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/AddNot",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      3
+    ],
+    "end_pos": [
+      51,
+      25
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P01",
+    "job_id": "80195fc5dd6b4e40ac1f01cc41654337",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      25
+    ],
+    "end_pos": [
+      15,
+      26
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "1a0fe05e9f034e979bc504ecba1e5202",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      25
+    ],
+    "end_pos": [
+      15,
+      26
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "a91bd2a422e14c588df6fda89eb2d980",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      38
+    ],
+    "end_pos": [
+      19,
+      44
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "86099557a8ac466eb480e77049ceaf45",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 3,
+    "start_pos": [
+      19,
+      38
+    ],
+    "end_pos": [
+      19,
+      44
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "9de890efe65f450ca815c67e41f1e007",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 4,
+    "start_pos": [
+      44,
+      13
+    ],
+    "end_pos": [
+      44,
+      17
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P01",
+    "job_id": "72a5382110764648af93b4ec939defbd",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 5,
+    "start_pos": [
+      44,
+      13
+    ],
+    "end_pos": [
+      44,
+      17
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P01",
+    "job_id": "3e09f5552a364c0b9b56fbc13dd62127",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 6,
+    "start_pos": [
+      45,
+      18
+    ],
+    "end_pos": [
+      45,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P01",
+    "job_id": "9b3c8c65a67044019295478dfd1ac47b",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 7,
+    "start_pos": [
+      45,
+      18
+    ],
+    "end_pos": [
+      45,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P01",
+    "job_id": "fe2d4ebd1b6841159a108dffdbf15cb7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 8,
+    "start_pos": [
+      46,
+      12
+    ],
+    "end_pos": [
+      46,
+      15
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P01",
+    "job_id": "90a26b410af64544b2eb0d3f952302ea",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 9,
+    "start_pos": [
+      46,
+      12
+    ],
+    "end_pos": [
+      46,
+      15
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P01",
+    "job_id": "878b5cbe38f24c25ab707e0c85efae05",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Add",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "e79a7417d66743718efba9b7731323e4",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Add",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "1dfe2f072d234651a01b845324a8c011",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "8624a795cb1943ce886fb535cff544a3",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitAnd",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "e320c8f3a8d443cabc296d28cab98261",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "d1f7057e082745a7af3b49ee7f1c3b47",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitOr",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "7b8f3db31a6d485388fa2ebbac41e9f0",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "fbde7695e36347628f8a2c37d62b7beb",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitXor",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "93a62a640caa44df9acc3703ae725d10",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "fa43efcc5d924bbf82ee36926eb5ce09",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_FloorDiv",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "ce623f3f7b24432dab57a858c3870ef0",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "93b8b9520f6d4ea2b2a0aa7ac53dc8a2",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_LShift",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "0806ed95540e43309fc709c1863aa0f7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "b81a7ec4abc84328a79d996ad9a5500c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mod",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "9c745383a67f45e994944ce903f9a9e8",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "bab30e85cc9c425c88ec7b3e6946f430",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mul",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "b6c8cebfe9d94f63abb05a83791aa73d",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "60d213367b874c56a5e2fe1b7f520199",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Pow",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "5db2d686ac534764a52eec630e5f7469",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "90a76edbafc94f7e9bffadf9fd1df518",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_RShift",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "c00b50a7fee64b9fb134bedf4bc381ca",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      20
+    ],
+    "end_pos": [
+      7,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "73d8990ca9e841d59404c1bcf7f83a4c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Sub",
+    "occurrence": 1,
+    "start_pos": [
+      19,
+      36
+    ],
+    "end_pos": [
+      19,
+      37
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "213c945398984a108024291fd859226b",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Add",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "cdd076eece444b2c9d086becac178875",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Add",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "1107f8893dc7494c942deb7619db4efe",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Add",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "1810c129fbab4509b757b66955e58e3e",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "b6a738880a404aa79a66406590d6ac5e",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitAnd",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "aabc629b59c4436f8f2491e4deb20567",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitAnd",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "9eb647a1efcb4243ab00186e28ea56f0",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "30a3fe25c4ee4fb59e1a7595704a3977",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitOr",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "6d1cd5456d1146c38748f4cb4b7b9fd4",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitOr",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "47869a24329f49799850ce8d579d90a4",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "dc364365c9d04a358a481f155f7f8ab3",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitXor",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "d62a2239cdf54809a30fd19e8fd7d3e7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitXor",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "c59fb8f9d5b742e18b6cc30205759c6d",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Div",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "b45370292b894ca195593b737dee53fa",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Div",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "373bc9ddcf6547f1841cde271f4ec0e4",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Div",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "ec3bd88ffbe34301831e704afc8da579",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "653ecb2ec56d4ec18f72f94a69a5f839",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "494fd3149f584b1683e43dc8fc83cc48",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "39979cdb05894f70ac795d3f8c94e256",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "bdae1badcf1f4173adf3f6c53972ca5e",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_LShift",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "291cc1095dd948889a9a49b0007d1c62",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_LShift",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "d716e108ba2543daa44df8e2a774e2c8",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "3b747329abc4453b81ad895e5e14c2af",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Mod",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "c115f333db4442989098b240e7ff736c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Mod",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "cc821c2e846e48eab0e6b308bd283050",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "2493fd8085864599840d118321225574",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Pow",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "45ffe5f4fe854392a0a21edc7f2354f6",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Pow",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "e8ce6177a1f249459ed6f2fc2b1f4050",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "c5dd1f84e10347b9b279c962d23fde49",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_RShift",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "4521f057a99245cea2ad522988d59aa8",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_RShift",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "cbd1433c506f4c6d9eefc704e40a8404",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      11,
+      20
+    ],
+    "end_pos": [
+      11,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_tensao_corrente"
+  },
+  {
+    "program": "P01",
+    "job_id": "9f2ccc53bc4e4e60a0422f15fabea760",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Sub",
+    "occurrence": 1,
+    "start_pos": [
+      15,
+      27
+    ],
+    "end_pos": [
+      15,
+      28
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "b2c8eec3bc214c74b91d0efd77414e5c",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Sub",
+    "occurrence": 2,
+    "start_pos": [
+      19,
+      22
+    ],
+    "end_pos": [
+      19,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "energia_consumida"
+  },
+  {
+    "program": "P01",
+    "job_id": "598844cff4fa48b0bfba30817fe1d926",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Add",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "d4af9103e6eb448180e48917a7ae9f48",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "7e6fbd3795534bb48e10c9979806cb3f",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "6cd4d8cfc7e344e5b195cfad6ff0fcbe",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "26866f7ac7ca424a9383eebfe486bec7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Div",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "fdf8b0dfe393495ca892002a2fa0d46b",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "d7d44b056451408daa3e5c1ab1967712",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "1ff5c28660ca461caa2fad2f24cbba98",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "b4901088e27b4a0fa3343b72da702154",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "9f9fc91a1908459093921eb8037565f8",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "3b16e1d8b64a4735bcf7324e9117d939",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      15,
+      22
+    ],
+    "end_pos": [
+      15,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "potencia_por_resistencia"
+  },
+  {
+    "program": "P01",
+    "job_id": "85ce94989d0d450c85d9a23beb0fb6f1",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Gt",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P01",
+    "job_id": "9c4c00c510a44a11a3ebb80231f514c2",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_GtE",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P01",
+    "job_id": "0d3ff8209c434596a6686cfdecd338b3",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Is",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P01",
+    "job_id": "ad3e75d948c24730ab38527e649e8899",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_IsNot",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P01",
+    "job_id": "a339cb5ff6194b7e9b05935f3892eaf7",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Lt",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P01",
+    "job_id": "e923dd8f939946d7a4245f35ec497970",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_LtE",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P01",
+    "job_id": "72dd552af2d541e2ac89dc11699ee94e",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_NotEq",
+    "occurrence": 0,
+    "start_pos": [
+      51,
+      12
+    ],
+    "end_pos": [
+      51,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P01",
+    "job_id": "961752da25b44a25b39becab1a309e3d",
+    "module_path": "01_lei_de_ohm_circuito_cc.py",
+    "operator_name": "core/ZeroIterationForLoop",
+    "occurrence": 0,
+    "start_pos": [
+      39,
+      24
+    ],
+    "end_pos": [
+      39,
+      41
+    ],
+    "operator_args": {},
+    "definition_name": "imprimir_relatorio"
+  },
+  {
+    "program": "P35",
+    "job_id": "0c21d72503c74e71b7d06727c8d375fa",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/AddNot",
+    "occurrence": 0,
+    "start_pos": [
+      21,
+      11
+    ],
+    "end_pos": [
+      21,
+      26
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "509f7397cb5145c88e31963eb491642e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/AddNot",
+    "occurrence": 1,
+    "start_pos": [
+      28,
+      3
+    ],
+    "end_pos": [
+      28,
+      25
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P35",
+    "job_id": "61cb22cb34c9416caceafb78b4a25d32",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      17
+    ],
+    "end_pos": [
+      8,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "504779edbb0d40e88d65db502ffc2939",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      17
+    ],
+    "end_pos": [
+      8,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "a9c5fb8bc79746ea9b3cf2e27b7ff539",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 2,
+    "start_pos": [
+      8,
+      30
+    ],
+    "end_pos": [
+      8,
+      34
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "d1bb975318e54a15819fb9ad506abb16",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 3,
+    "start_pos": [
+      8,
+      30
+    ],
+    "end_pos": [
+      8,
+      34
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "b0a2885bc24440918706d142824c4c91",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 4,
+    "start_pos": [
+      8,
+      37
+    ],
+    "end_pos": [
+      8,
+      40
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "db44dd3517fc42c8bf3c236a351ba08e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 5,
+    "start_pos": [
+      8,
+      37
+    ],
+    "end_pos": [
+      8,
+      40
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "8df16f7e8f7d4793ae859c92a562b3fa",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 6,
+    "start_pos": [
+      16,
+      13
+    ],
+    "end_pos": [
+      16,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "d0a216df47114413b0b72e5b5fa273c6",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 7,
+    "start_pos": [
+      16,
+      13
+    ],
+    "end_pos": [
+      16,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "e6bd5649d1764675bd1af95b014a234d",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 8,
+    "start_pos": [
+      17,
+      10
+    ],
+    "end_pos": [
+      17,
+      13
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "a39a976442f14053bed348d1da81909f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 9,
+    "start_pos": [
+      17,
+      10
+    ],
+    "end_pos": [
+      17,
+      13
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "aab71054eb514b86b433c77e51ac5d09",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 10,
+    "start_pos": [
+      18,
+      17
+    ],
+    "end_pos": [
+      18,
+      19
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "5ca062f27d964f8e9d683479030da171",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 11,
+    "start_pos": [
+      18,
+      17
+    ],
+    "end_pos": [
+      18,
+      19
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "246b3e724ca3460c9513154849960370",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 12,
+    "start_pos": [
+      18,
+      21
+    ],
+    "end_pos": [
+      18,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "eff2d837baa144db96ff88bea4e2bc40",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 13,
+    "start_pos": [
+      18,
+      21
+    ],
+    "end_pos": [
+      18,
+      24
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "778f5d8fae3a47f987c57396758c1088",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 14,
+    "start_pos": [
+      18,
+      26
+    ],
+    "end_pos": [
+      18,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "d0251a6b13704ecdad68f625bb014c14",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 15,
+    "start_pos": [
+      18,
+      26
+    ],
+    "end_pos": [
+      18,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "48e2b9326a8a470b91ffdb7f60b1815c",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 16,
+    "start_pos": [
+      18,
+      31
+    ],
+    "end_pos": [
+      18,
+      34
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "9f62a670cb4b4681b1a5533ebfa6221c",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 17,
+    "start_pos": [
+      18,
+      31
+    ],
+    "end_pos": [
+      18,
+      34
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "05f2fe14bbc24d389833956fb23742e4",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 18,
+    "start_pos": [
+      18,
+      36
+    ],
+    "end_pos": [
+      18,
+      39
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "dbeeebf3f4604db5982e6c181e8a5439",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 19,
+    "start_pos": [
+      18,
+      36
+    ],
+    "end_pos": [
+      18,
+      39
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "c4c6409b6fe34feea87ad155ba87f268",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 20,
+    "start_pos": [
+      18,
+      41
+    ],
+    "end_pos": [
+      18,
+      45
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "e323c5a48bc64963b94b6186663d4ef3",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/NumberReplacer",
+    "occurrence": 21,
+    "start_pos": [
+      18,
+      41
+    ],
+    "end_pos": [
+      18,
+      45
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  },
+  {
+    "program": "P35",
+    "job_id": "b18ca26058654b268ce217d6b2612035",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Add",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "06770936ca804203bfa309aca6653f12",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Add",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "75513de820c343aaa127b1c84b94377e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "19143c35f45d48a9a3637bc8b5cb68eb",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitAnd",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "5640a368aa43494380fc7677b25850cc",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "f3b4bd7a5aa545749ad5086d55ad6240",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitOr",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "4fa39c12ebd3451ab9400ce31b808a1f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "a4c3e2900d0942d59ed62684105976eb",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_BitXor",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "0edb8f834d08414092ec6a34901c56a2",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "1333dce271724705bad615bde7b1505e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_FloorDiv",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "a82883f03d704d638605da7d02a5d540",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "e882880fdf8e4cf582d77e6a026639d4",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_LShift",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "050a7aec667f4beaa7292d7c57711c33",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "d9fcb972a76742efa47fa365257d9722",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mod",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "fad930dac40d4c2ca844ca3338648f9c",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "50f26fd1de3846b3af0088dc3801b39b",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Mul",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "b5ac5cad0fc44dd681c803856dfa4917",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "a0268015b9394084a6c1216bdc720ba5",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Pow",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "c6454764d1214e509f620812ff039ff3",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "113e0b13870d4d47980dc80f0e2bef8e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_RShift",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "dd48f1594a724a6c9eb3a18ad8ebbbec",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      7,
+      17
+    ],
+    "end_pos": [
+      7,
+      18
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "dc256f79bd3047a4870610ab1ec0ff0a",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Div_Sub",
+    "occurrence": 1,
+    "start_pos": [
+      8,
+      22
+    ],
+    "end_pos": [
+      8,
+      23
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "73f080afc24942eb984137d8590ccd33",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Add",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "2b5f40145f12410495f1353ae747bcfa",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "0f103742d92f44608941bcdd22a84710",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "e2cf873dc9ea434095248b41722effa5",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "2c9add0ffcc64f14a3507bd61c3e6f91",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Div",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "94070df39c2340069095e2bd8ac8cdc0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "b9fa8e088aeb45df8109d0543f5c4fb7",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "082bbf57ad864f7f99d0d4aba4a5c5d3",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "fd9db2aaeb7847378468cd594b17a93d",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "171c5909b0c74b83a0ce30305c7d59b9",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "a1c8fa87ea9748dba47e7eb95e673d34",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Mul_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      15
+    ],
+    "end_pos": [
+      8,
+      16
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "9e6a094487044c12b6d7259023abd94e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Add",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "04cd737c476c408e9f5598e68abbda05",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "dc746d701b8c415bb03e6005c751687b",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "cf43002d300d46b892d0b6ec2cdcfb83",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "5e33828084434c7e8a4c12110abaac02",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Div",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "815bb16b833d41abac538214e7326bd0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "e7af6d7ffb664de781e7da0539341412",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "21cd8006af84418dbc19ef280dbce448",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "c4dd2290a9d2470b8f5e3b542df3ccb9",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "5dc53d046e704a1da31ea747c8b46ac6",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "bbad6552cca746969617dd33b852c1eb",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Pow_Sub",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      27
+    ],
+    "end_pos": [
+      8,
+      29
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "121d75cad16c4d2888eb74e2da3dc0d0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Add",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "ba800c9a9d2d475cacd18a56073596e0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_BitAnd",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "8f217d386ae448158c553660b557b8e8",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_BitOr",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "c3f21a3687504cb9b2cf5cc7d3e34eb0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_BitXor",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "053fbfd211cb4b989e1d83209137b00f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Div",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "af08b8a3afdc46b5b588fff25b5e6986",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_FloorDiv",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "a6353c54cfb649bdb6ac45b0ac3dda05",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_LShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "2a53d62566404534853bda35efbc1d68",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Mod",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "2964801046234404ad2237a472829d4f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Mul",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "27ae06ca22a1408aa19d6881146f150e",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_Pow",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "4add019243634fc1a2139e6348436c72",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceBinaryOperator_Sub_RShift",
+    "occurrence": 0,
+    "start_pos": [
+      8,
+      35
+    ],
+    "end_pos": [
+      8,
+      36
+    ],
+    "operator_args": {},
+    "definition_name": "tempo_iec_normal_inverso"
+  },
+  {
+    "program": "P35",
+    "job_id": "92c2444b843546f88b39de73763bdb40",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Gt",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P35",
+    "job_id": "371629bee0b54bf1a68f920ba2e5e5a8",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_GtE",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P35",
+    "job_id": "76023655b9124276ae11c28bf833ae41",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Is",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P35",
+    "job_id": "9c915ab329a1416ea5dd9ee38158a426",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_IsNot",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P35",
+    "job_id": "07bc7ce4d1874389aab35f48d90fa1e0",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_Lt",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P35",
+    "job_id": "ac843411386b4e2db9d91d741b21687c",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_LtE",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P35",
+    "job_id": "6e58e2dc6fea4d78a6c99d1438c1cdaf",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Eq_NotEq",
+    "occurrence": 0,
+    "start_pos": [
+      28,
+      12
+    ],
+    "end_pos": [
+      28,
+      14
+    ],
+    "operator_args": {},
+    "definition_name": null
+  },
+  {
+    "program": "P35",
+    "job_id": "6b016938f8054ac3bee8bef54bf7a83b",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_Eq",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua"
+  },
+  {
+    "program": "P35",
+    "job_id": "62c66e2a87114c90aded605bb000e552",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_GtE",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua"
+  },
+  {
+    "program": "P35",
+    "job_id": "6eb759127f4d42208a45181e601781e8",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_Is",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua"
+  },
+  {
+    "program": "P35",
+    "job_id": "a7bca49e82014bcba1fb87dd8bb48a04",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_IsNot",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua"
+  },
+  {
+    "program": "P35",
+    "job_id": "0e7e23cda74749faaa6e849dae63169f",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_Lt",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua"
+  },
+  {
+    "program": "P35",
+    "job_id": "15e364607e234b1499e1090eb1c95022",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_LtE",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua"
+  },
+  {
+    "program": "P35",
+    "job_id": "a3b8d013b7b6407e9b8229fc119ec4b9",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ReplaceComparisonOperator_Gt_NotEq",
+    "occurrence": 0,
+    "start_pos": [
+      12,
+      20
+    ],
+    "end_pos": [
+      12,
+      21
+    ],
+    "operator_args": {},
+    "definition_name": "atua"
+  },
+  {
+    "program": "P35",
+    "job_id": "aea84e62909543afbdc4eda31e3f95dc",
+    "module_path": "35_protecao_sobrecorrente.py",
+    "operator_name": "core/ZeroIterationForLoop",
+    "occurrence": 0,
+    "start_pos": [
+      20,
+      13
+    ],
+    "end_pos": [
+      20,
+      22
+    ],
+    "operator_args": {},
+    "definition_name": "main"
+  }
+]

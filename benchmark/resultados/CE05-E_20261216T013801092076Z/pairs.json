@@ -1,0 +1,82 @@
+[
+  {
+    "program": "P01",
+    "original": "FAILED_REVISAR_PROPRIEDADE",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P02",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P03",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P04",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P05",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P09",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P12",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P15",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P18",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P22",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P25",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P28",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P31",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P35",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P38",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  },
+  {
+    "program": "P39",
+    "original": "SUCCESSFUL",
+    "mutante": "FAILED_REVISAR_PROPRIEDADE"
+  }
+]

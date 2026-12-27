@@ -1,0 +1,24 @@
+{
+  "start": "2026-12-15T12:03:48.833601+00:00",
+  "commit": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "binaries": {
+    "880": {
+      "path": "__HOME_02__/mestrado/ferramentas/esbmc-8.8/release/release/bin/esbmc",
+      "version": "ESBMC version 8.8.0 64-bit x86_64 linux\n",
+      "sha256": "ff49af6b708bd0e5df3f6dd40f6db34f28dec3acee19812676e70414c934a0f1"
+    }
+  },
+  "python": "Python 3.12.3",
+  "timeout_s": 900,
+  "kill_after_s": 5,
+  "unwind": 20,
+  "multi_property": false,
+  "planned_cases": 56,
+  "address_space_kib": 4194304,
+  "cwd": "__HOME_02__/mestrado/esbmc-python_2.0",
+  "PATH": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin",
+  "manifest_sha256": "dec5c72f015bac712452a0187b8ae06c0d4eb67a22114d26368d2cf610151a60",
+  "completed_cases": 56,
+  "end": "2026-12-15T16:25:09.978558+00:00",
+  "source_integrity_after": true
+}

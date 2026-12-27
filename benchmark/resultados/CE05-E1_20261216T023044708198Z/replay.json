@@ -1,0 +1,563 @@
+[
+  {
+    "program": "P01",
+    "witness_from": "mutante",
+    "inputs": {
+      "resistencia_ohm": {
+        "bits": "0111110110000110110001111010001100001100000001001001111000011010",
+        "hex": "7d86c7a30c049e1a",
+        "decimal_log": "4.655606e+296",
+        "value": "4.655606399937051e+296"
+      },
+      "tensao_v": {
+        "value": "12.0",
+        "origin": "valor concreto escolhido; ausente do trace"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "2.5775374825849223e-296"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "2.5775374825849223e-296"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P01: divisao por zero"
+    },
+    "full_mutante": {
+      "status": "ZeroDivisionError",
+      "value": "float division by zero"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P01",
+    "witness_from": "original",
+    "inputs": {
+      "resistencia_ohm": {
+        "bits": "1000000000000000000000000000000000000000000000000000000000000000",
+        "hex": "8000000000000000",
+        "decimal_log": "-0.000000",
+        "value": "-0.0"
+      },
+      "tensao_v": {
+        "value": "12.0",
+        "origin": "valor concreto escolhido; ausente do trace"
+      }
+    },
+    "model_original": {
+      "status": "ZeroDivisionError",
+      "value": "float division by zero"
+    },
+    "full_original": {
+      "status": "ZeroDivisionError",
+      "value": "float division by zero"
+    },
+    "model_mutante": {
+      "status": "ZeroDivisionError",
+      "value": "float division by zero"
+    },
+    "full_mutante": {
+      "status": "ZeroDivisionError",
+      "value": "float division by zero"
+    },
+    "differential_confirmed": false
+  },
+  {
+    "program": "P02",
+    "witness_from": "mutante",
+    "inputs": {
+      "r1": {
+        "bits": "0100000011001001100110011001100110100000000000000000100000000011",
+        "hex": "40c99999a0000803",
+        "decimal_log": "1.310720e+4",
+        "value": "13107.20019531623"
+      },
+      "r2": {
+        "bits": "0100000010110000000000000000000000000000000000000000000000000000",
+        "hex": "40b0000000000000",
+        "decimal_log": "4096.000000",
+        "value": "4096.0"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "2.38095235392028"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P02: tensao de saida invalida"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=7.61904764607972"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P03",
+    "witness_from": "mutante",
+    "inputs": {
+      "r1": {
+        "bits": "0100000001110001100000000000000000000000000000000100010110011111",
+        "hex": "407180000000459f",
+        "decimal_log": "2.800000e+2",
+        "value": "280.0000000010131"
+      },
+      "r2": {
+        "bits": "0100000001011010000000000000000000000000000000000000101110001011",
+        "hex": "405a000000000b8b",
+        "decimal_log": "1.040000e+2",
+        "value": "104.000000000042"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "384.0000000010551"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P03: resistencia equivalente invalida"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=-384.0000000010551"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P04",
+    "witness_from": "mutante",
+    "inputs": {
+      "r": {
+        "bits": "0100000010001001101001111001101000000000000000000000000000000001",
+        "hex": "4089a79a00000001",
+        "decimal_log": "8.209502e+2",
+        "value": "820.9501953125001"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "0.0"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P04: ponte balanceada com tensao nao nula"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=5.0"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P05",
+    "witness_from": "mutante",
+    "inputs": {
+      "vfonte": {
+        "bits": "0011111111110000000000000000011000000000000000000000100000000000",
+        "hex": "3ff0000600000800",
+        "decimal_log": "1.000006e+0",
+        "value": "1.0000057220463532"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "0.0"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P05: tensao inicial de carga diferente de zero"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=2.0000114440927064"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P09",
+    "witness_from": "mutante",
+    "inputs": {
+      "v": {
+        "bits": "0100000000101000000000000000000000000000000000000000000000000110",
+        "hex": "4028000000000006",
+        "decimal_log": "1.200000e+1",
+        "value": "12.00000000000001"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "0.0"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P09: corrente inicial diferente de zero"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=2.0000000000000018"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P12",
+    "witness_from": "mutante",
+    "inputs": {
+      "fp": {
+        "bits": "0011111111101100101000011101000000000000000000000000000000000001",
+        "hex": "3feca1d000000001",
+        "decimal_log": "8.947525e-1",
+        "value": "0.8947525024414064"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "1968.455505371094"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P12: potencia ativa fora do limite fisico"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=2458.780494044015"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P15",
+    "witness_from": "mutante",
+    "inputs": {
+      "vp": {
+        "bits": "0100000001100000011000100101011100001010010010111100100001001010",
+        "hex": "406062570a4bc84a",
+        "decimal_log": "1.310731e+2",
+        "value": "131.07312502671476"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "26.214625005342953"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P15: tensao secundaria fora do limite fisico"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=655.3656251335738"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P18",
+    "witness_from": "mutante",
+    "inputs": {
+      "nr": {
+        "bits": "0000000000000000000000000000000000000000000000000000011100000000",
+        "hex": "0000000000000700",
+        "decimal_log": "1792",
+        "value": "1792"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "0.0044444444444444444"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P18: escorregamento fora do limite fisico"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=-0.0044444444444444444"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P22",
+    "witness_from": "mutante",
+    "inputs": {
+      "rl": {
+        "bits": "0100000001110000000000000000000000000000000000000000000000110100",
+        "hex": "4070000000000034",
+        "decimal_log": "2.560000e+2",
+        "value": "256.00000000000296"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "0.010078125000000233"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P22: corrente Zener fora do limite fisico"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=0.04992187499999977"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P25",
+    "witness_from": "mutante",
+    "inputs": {
+      "rf": {
+        "bits": "0100000011100000010100001000010101110100000010011100101101010011",
+        "hex": "40e050857409cb53",
+        "decimal_log": "3.341217e+4",
+        "value": "33412.170414826505"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "-3.3412170414826505"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P25: ganho inversor nao negativo"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=3.3412170414826505"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P28",
+    "witness_from": "mutante",
+    "inputs": {
+      "vin": {
+        "bits": "0100000000010100000000000000000000000000000000000000000000000000",
+        "hex": "4014000000000000",
+        "decimal_log": "5.000000",
+        "value": "5.0"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "4095"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P28: codigo ADC fora do limite permitido"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=4096"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P31",
+    "witness_from": "mutante",
+    "inputs": {
+      "x1": {
+        "bits": "0011111111110011111100110000000000000000000000000010000000000000",
+        "hex": "3ff3f30000002000",
+        "decimal_log": "1.246826e+0",
+        "value": "1.246826171876819"
+      },
+      "x2": {
+        "bits": "1011111111110000000011101111111111111111111111111110000000000000",
+        "hex": "bff00effffffe000",
+        "decimal_log": "-1.003662e+0",
+        "value": "-1.003662109373181"
+      },
+      "x3": {
+        "bits": "1011111000110011010011001000010110010000010000000000000000000000",
+        "hex": "be334c8590400000",
+        "decimal_log": "-4.493378e-9",
+        "value": "-4.493378339548437e-09"
+      },
+      "x4": {
+        "bits": "1011111111010101001101010111001000000101101001101110010100110000",
+        "hex": "bfd5357205a6e530",
+        "decimal_log": "-3.313870e-1",
+        "value": "-0.3313870482630419"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "0.8172714525212719"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P31: argumento negativo na raiz quadrada RMS"
+    },
+    "full_mutante": {
+      "status": "ValueError",
+      "value": "math domain error"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P35",
+    "witness_from": "mutante",
+    "inputs": {
+      "corrente": {
+        "bits": "0100000000000000000000000000000000000000000000000000000000000000",
+        "hex": "4000000000000000",
+        "decimal_log": "2.000000",
+        "value": "2.0"
+      },
+      "pickup": {
+        "bits": "0100000000000000000000000000000000000000000000000000000000000000",
+        "hex": "4000000000000000",
+        "decimal_log": "2.000000",
+        "value": "2.0"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "False"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P35: atuacao na fronteira singular"
+    },
+    "full_mutante": {
+      "status": "ZeroDivisionError",
+      "value": "float division by zero"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P38",
+    "witness_from": "mutante",
+    "inputs": {
+      "soc_inicial": {
+        "bits": "0011111000000000000000000000000000000000000000000000000000000001",
+        "hex": "3e00000000000001",
+        "decimal_log": "4.656613e-10",
+        "value": "4.656612873077394e-10"
+      },
+      "corrente_a": {
+        "bits": "0011111111110011011001010000011110011000001000010011000110000010",
+        "hex": "3ff3650798213182",
+        "decimal_log": "1.212165e+0",
+        "value": "1.2121654455723676"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "-2.0202757421549515"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P38: aumento indevido do SOC durante descarga"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=2.020275743086274"
+    },
+    "differential_confirmed": true
+  },
+  {
+    "program": "P39",
+    "witness_from": "mutante",
+    "inputs": {
+      "v_ant": {
+        "bits": "0100000000111110000000000000000000000000000000000000000000000000",
+        "hex": "403e000000000000",
+        "decimal_log": "30.000000",
+        "value": "30.0"
+      },
+      "p_ant": {
+        "bits": "0000000000100000000000000000000000000000000000000000000000010000",
+        "hex": "0020000000000010",
+        "decimal_log": "4.450148e-308",
+        "value": "4.450147717014419e-308"
+      },
+      "v_atual": {
+        "bits": "0100000000110000100000000000000000000000000000000000000000000000",
+        "hex": "4030800000000000",
+        "decimal_log": "1.650000e+1",
+        "value": "16.5"
+      },
+      "p_atual": {
+        "bits": "0000000000110000000000000000000000000000000000000000000000100000",
+        "hex": "0030000000000020",
+        "decimal_log": "8.900295e-308",
+        "value": "8.900295434028869e-308"
+      }
+    },
+    "model_original": {
+      "status": "PASS",
+      "value": "None"
+    },
+    "full_original": {
+      "status": "PASS",
+      "value": "-0.5"
+    },
+    "model_mutante": {
+      "status": "AssertionError",
+      "value": "P39: direcao incorreta da perturbacao MPPT"
+    },
+    "full_mutante": {
+      "status": "AssertionError",
+      "value": "valor=0.5"
+    },
+    "differential_confirmed": true
+  }
+]

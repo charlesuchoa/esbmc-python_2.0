@@ -61,7 +61,7 @@
     "resultado_ieee754": null,
     "excecao": "ZeroDivisionError",
     "mensagem_excecao": "float division by zero",
-    "traceback": "Traceback (most recent call last):\n  File \"/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/consolidacao_global/CG01-C4B_20261207T164344727494710Z/reproduzir_cg01_c4b.py\", line 467, in <module>\n    valor = funcao(*argumentos)\n            ^^^^^^^^^^^^^^^^^^^\n  File \"/home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py\", line 7, in corrente\n    return tensao_v / (resistencia_ohm - resistencia_ohm)\n           ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nZeroDivisionError: float division by zero\n",
+    "traceback": "Traceback (most recent call last):\n  File \"__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/consolidacao_global/CG01-C4B_20261207T164344727494710Z/reproduzir_cg01_c4b.py\", line 467, in <module>\n    valor = funcao(*argumentos)\n            ^^^^^^^^^^^^^^^^^^^\n  File \"__HOME_02__/mestrado/benchmark_verificacao_python_v1/lote_inicial/01_lei_de_ohm_circuito_cc.py\", line 7, in corrente\n    return tensao_v / (resistencia_ohm - resistencia_ohm)\n           ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\nZeroDivisionError: float division by zero\n",
     "propriedade_satisfeita": false
   },
   {

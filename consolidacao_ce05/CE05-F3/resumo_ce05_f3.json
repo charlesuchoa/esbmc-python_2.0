@@ -1,0 +1,143 @@
+{
+  "campaign": "CE05-F3",
+  "purpose": "read-only consolidation, no additional mutant execution",
+  "input_sha256": {
+    "CE05-F0": "0c10177233ee30dbfb19cb868cb036a912b872a01900122c3596fb3c7d6f06ee",
+    "CE05-F1": "04b54ad78744c562a47061917becb4ae267e33bf710dc09a18c4d18b0e4f7ae4",
+    "CE05-F2": "3dd5b4bd3366a935f6cfdeb742d96d84a2469da0a50b7c82345b442c68586c63"
+  },
+  "commit": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "frozen_worker_sha256": "a3a47b8c0730a2bed5fae6eca369df0435cac1651460bd2fed416b3ec227e516",
+  "hashes_audited": {
+    "CE05-F0": 668,
+    "CE05-F1": 2362,
+    "CE05-F2": 55780
+  },
+  "baseline": {
+    "total": 40,
+    "pass": 38,
+    "fail": 2,
+    "excluded_programs": [
+      "P21",
+      "P23"
+    ],
+    "rechecks_pass": 38
+  },
+  "metrics": {
+    "generated": 4389,
+    "eligible": 4141,
+    "excluded_baseline_fail": 248,
+    "killed": 610,
+    "survived": 2912,
+    "inconclusive": 618,
+    "tool_error": 1,
+    "timeout": 0,
+    "apply_error": 0,
+    "invalid_mutant": 0,
+    "no_change": 0,
+    "conclusive": 3522,
+    "unresolved": 619,
+    "ms_conclusive_pct": 17.31970471,
+    "detected_all_eligible_pct": 14.73074137,
+    "conclusive_pct": 85.05191983
+  },
+  "programs_with_at_least_one_killed": 38,
+  "macro_mean_ms_pct": 18.42298224,
+  "median_program_ms_pct": 12.13310441,
+  "duration_s": {
+    "CE05-F1": 280.604752,
+    "CE05-F2": 6000.115593
+  },
+  "mutant_worker_calls_recorded": 3019206,
+  "exception_groups_killed": 73,
+  "killed_last_witness_types": {
+    "AssertionError": 483,
+    "ZeroDivisionError": 99,
+    "OverflowError": 21,
+    "ValueError": 6,
+    "TypeError": 1
+  },
+  "inconclusive_traceback_type_error_messages": {
+    "TypeError: unsupported operand type(s) for &: 'float' and 'float'": 96,
+    "TypeError: unsupported operand type(s) for |: 'float' and 'float'": 96,
+    "TypeError: unsupported operand type(s) for ^: 'float' and 'float'": 96,
+    "TypeError: unsupported operand type(s) for <<: 'float' and 'float'": 96,
+    "TypeError: unsupported operand type(s) for >>: 'float' and 'float'": 96,
+    "TypeError: unsupported operand type(s) for &: 'int' and 'float'": 10,
+    "TypeError: unsupported operand type(s) for |: 'int' and 'float'": 10,
+    "TypeError: unsupported operand type(s) for ^: 'int' and 'float'": 10,
+    "TypeError: unsupported operand type(s) for <<: 'int' and 'float'": 10,
+    "TypeError: unsupported operand type(s) for >>: 'int' and 'float'": 10,
+    "TypeError: unsupported operand type(s) for &: 'float' and 'int'": 13,
+    "TypeError: unsupported operand type(s) for |: 'float' and 'int'": 12,
+    "TypeError: unsupported operand type(s) for ^: 'float' and 'int'": 12,
+    "TypeError: unsupported operand type(s) for <<: 'float' and 'int'": 13,
+    "TypeError: unsupported operand type(s) for >>: 'float' and 'int'": 13,
+    "TypeError: bad operand type for unary ~: 'float'": 4,
+    "TypeError: unsupported operand type(s) for &: 'float' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for &: 'complex' and 'float'": 1,
+    "TypeError: unsupported operand type(s) for |: 'float' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for |: 'complex' and 'float'": 1,
+    "TypeError: unsupported operand type(s) for ^: 'float' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for ^: 'complex' and 'float'": 1,
+    "TypeError: unsupported operand type(s) for //: 'float' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for //: 'complex' and 'float'": 1,
+    "TypeError: unsupported operand type(s) for <<: 'float' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for <<: 'complex' and 'float'": 1,
+    "TypeError: unsupported operand type(s) for %: 'float' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for %: 'complex' and 'float'": 1,
+    "TypeError: unsupported operand type(s) for >>: 'float' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for >>: 'complex' and 'float'": 1,
+    "TypeError: unsupported operand type(s) for &: 'complex' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for |: 'complex' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for ^: 'complex' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for //: 'complex' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for <<: 'complex' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for %: 'complex' and 'complex'": 1,
+    "TypeError: unsupported operand type(s) for >>: 'complex' and 'complex'": 1
+  },
+  "tool_error_job": {
+    "program": "P37",
+    "file": "37_painel_solar_modelo.py",
+    "baseline_status": "PASS",
+    "baseline_calls": 1000,
+    "reference_class": "sem_mutacao",
+    "eligible": true,
+    "campaign": "CE05-F2",
+    "job_id": "521aa55d29744032be122e9aeb7a0341",
+    "operator": "core/ReplaceUnaryOperator_USub_Invert",
+    "occurrence": 0,
+    "definition_name": "ajustar_temperatura",
+    "start_pos": [
+      10,
+      56
+    ],
+    "end_pos": [
+      10,
+      57
+    ],
+    "status": "TOOL_ERROR",
+    "sha256_original": "13eeede1be68309c8379f36a07a76148750de63aa4d86f485cc4ee348fbb8e7f",
+    "sha256_mutant": "f16098207ffbda89500634aaa8df9ba9f68a26ab33145d58dd69364ad79dff9b",
+    "apply_exit": 0,
+    "test_exit": 1,
+    "worker_calls": null,
+    "worker_witness_type": null,
+    "worker_witness_message": null,
+    "worker_witness_inputs": null,
+    "traceback_exception_types": [
+      "TypeError"
+    ],
+    "exception_group": false,
+    "type_error_message": "TypeError: bad operand type for unary ~: 'float'",
+    "evidence_path": "jobs/P37/521aa55d29744032be122e9aeb7a0341/"
+  },
+  "pending_execution": 0,
+  "limitations": [
+    "metrics conditioned on the frozen worker and generated mutation universe",
+    "survivors not proven equivalent",
+    "inconclusive/tool error not reclassified",
+    "repository integrity declared by local runner, source copies independently verified",
+    "automatic mutant campaign is separate from manually seeded defects, not directly compared with BMC"
+  ]
+}

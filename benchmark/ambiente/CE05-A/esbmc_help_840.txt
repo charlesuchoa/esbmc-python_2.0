@@ -1,0 +1,604 @@
+
+* * * =========================== ESBMC 8.4.0 ============================ * * *
+
+[1;36mMain Usage:[0m
+[1m  --input-file file.c ...[0m               Source file names
+
+[1;36mOptions:[0m
+[1m  -? [ --help ][0m                         Show help
+[1m  --function name[0m                       Set main function name
+[1m  --class cname[0m                         Set the class/namespace name where the 
+                                        function is inside
+[1m  --claim nr[0m                            Only check specific claims
+[1m  --instruction nr[0m                      Limit the number of instructions 
+                                        executed during symbolic execution
+[1m  --git-hash[0m                            Show ESBMC version with git hash and 
+                                        exit
+[1m  --version[0m                             Show current ESBMC version and exit
+[1m  --verbosity arg[0m                       Verbosity of log output, can be given 
+                                        multiple times. Parameter is either a 
+                                        decimal N or 'module:N' to set the 
+                                        log-level of debug messages of the 
+                                        module to N; without module, it sets 
+                                        the global log-level
+
+[1;36mPrinting options:[0m
+[1m  --symbol-table-only[0m                   Only show symbol table
+[1m  --symbol-table-too[0m                    Show symbol table and verify
+[1m  --parse-tree-only[0m                     Only show parse tree
+[1m  --parse-tree-too[0m                      Show parse tree and verify
+[1m  --goto-functions-only[0m                 Only show goto program
+[1m  --goto-functions-too[0m                  Show goto program and verify
+[1m  --dump-goto-cfg[0m                       Create a file for each function with 
+                                        the associated CFG in DOT format
+[1m  --show-call-sites[0m                     Show each function call site with its 
+                                        arguments
+[1m  --program-only[0m                        Only show program expression
+[1m  --program-too[0m                         Show program expression and verify
+[1m  --ssa-symbol-table[0m                    Show symbol table along with SSA
+[1m  --ssa-guards[0m                          Print guard expressions in SSA output
+[1m  --ssa-sliced[0m                          Print the sliced SSAs
+[1m  --ssa-no-location[0m                     Omit location info from SSA output
+[1m  --smt-formula-only[0m                    Only show SMT formula (not supported by
+                                        all solvers)
+[1m  --smt-formula-too[0m                     Show SMT formula (not supported by all 
+                                        solvers), and verify
+[1m  --smt-model[0m                           Show SMT model (not supported by all 
+                                        solvers), if the formula is SAT
+[1m  --color auto|always|never (=auto)[0m     Show colored output
+[1m  --log-message[0m                         Print LOG message including file, line,
+                                        and timestamp
+[1m  --keep-alive-interval interval[0m        Set interval (in seconds) for keep 
+                                        alive messages (default: 60)
+[1m  --enable-keep-alive[0m                   Enable keep alive messages during long 
+                                        solving processes
+
+[1;36mTrace:[0m
+[1m  --quiet[0m                               Do not print unwinding information 
+                                        during symbolic execution
+[1m  --compact-trace[0m                       Enable [1m--no-slice[0m and hide internal 
+                                        symbols from the trace
+[1m  --symex-trace[0m                         Print instructions during symbolic 
+                                        execution
+[1m  --ssa-trace[0m                           Print SSA during SMT encoding
+[1m  --ssa-smt-trace[0m                       Print generated SMT during SMT encoding
+[1m  --ssa-features-dump[0m                   Print features in the SSA (just before 
+                                        conversion)
+[1m  --symex-ssa-trace[0m                     Print generated SSA during symbolic 
+                                        execution
+[1m  --show-goto-value-sets[0m                Show value-set analysis for the goto 
+                                        functions
+[1m  --show-symex-value-sets[0m               Show value-set analysis during symbolic
+                                        execution
+[1m  --show-stacktrace[0m                     Show the stack trace of function call 
+                                        in the counterexample
+[1m  --simplify-trace[0m                      Simplify the trace and exclude the 
+                                        assignments whose variables are not 
+                                        from user-input files
+
+[1;36mPython frontend:[0m
+[1m  --python path[0m                         Python interpreter binary to use 
+                                        (searched in $PATH; default: python)
+[1m  --override-return-annotation[0m          Override return annotation with 
+                                        inferred type
+[1m  --strict-types[0m                        Enforce strict type checking for 
+                                        function arguments during verification
+[1m  --python-no-fold[0m                      Disable NumPy constant folding in the 
+                                        Python frontend
+[1m  --nondet-str-length nr (=16)[0m          Set maximum length for 
+                                        non-deterministic strings (default is 
+                                        16)
+[1m  --python-list-compare-depth nr (=4)[0m   Set maximum nesting depth for Python 
+                                        list comparison (default is 4)
+[1m  --python-irep2-adjust[0m                 Run the IREP2-native Python adjuster 
+                                        alongside the legacy adjust pass (V.4 
+                                        migration; experimental, default off)
+
+[1;36mFrontend:[0m
+[1m  -I [ --include ] path[0m                 Set include path
+[1m  --include-file file[0m                   Include files via frontend's -include 
+                                        option before anything else
+[1m  --nostdinc[0m                            Do not include from standard system 
+                                        paths
+[1m  --idirafter path[0m                      Append system include path to search 
+                                        after system headers
+[1m  -D [ --define ] macro[0m                 Define preprocessor macro
+[1m  -W [ --warning ] arg[0m                  Enable specific frontend warnings, 
+                                        disable with "no-" prefix, or pass 
+                                        options directly to the C/C++ frontends
+                                        with the form -Wc,OPT1,OPT2,...
+[1m  --std version[0m                         Set C/C++ standard version
+[1m  --sysroot <path>[0m                      Set the sysroot for the frontend
+[1m  --no-abstracted-cpp-includes[0m          Do not include abstract C++ operational
+                                        models
+[1m  -f [ --force ] arg[0m                    Pass -f flags to the C/C++ frontend
+[1m  --preprocess[0m                          Stop after preprocessing
+[1m  --no-inlining[0m                         Disable inlining function calls
+[1m  --full-inlining[0m                       Perform full inlining of function calls
+[1m  --all-claims[0m                          Keep all claims
+[1m  --keep-verified-claims[0m                Do not skip verified claims in 
+                                        multi-property verification
+[1m  --show-loops[0m                          Show the loops in the program
+[1m  --show-claims[0m                         Only show claims
+[1m  --show-vcc[0m                            Show the verification conditions
+[1m  --no-library[0m                          Disable built-in abstract C library
+[1m  --no-string-literal[0m                   Ignore string literals (replace with 
+                                        NULL)
+[1m  --binary[0m                              Read goto program instead of source 
+                                        code
+[1m  --cprover[0m                             Deprecated no-op (kept for backward 
+                                        compatibility)
+[1m  --no-cprover-additions[0m                Do not auto-link ESBMC additions when 
+                                        reading a CBMC goto-binary
+[1m  --dont-care-about-missing-extensions[0m  Don't crash on unsupported extensions
+[1m  --old-frontend[0m                        Parse source files using the old 
+                                        frontend (deprecated)
+[1m  --funsigned-char[0m                      Make "char" unsigned by default
+[1m  --fms-extensions[0m                      Enable microsoft C extensions
+[1m  --argv-max-args nr (=2)[0m               Maximum number of argv entries backed 
+                                        with nondet strings (default 2). Higher
+                                        values widen coverage at the cost of a 
+                                        larger SMT formula.
+[1m  --argv-max-strlen nr (=256)[0m           Maximum length (in bytes, including the
+                                        null terminator) of each backed argv 
+                                        string (default 256).
+[1m  --gcc-nested-functions[0m                Enable GCC nested functions extension 
+                                        (source-level lambda lifting)
+[1m  --sv-comp[0m                             Enable SV-COMP mode: suppress 
+                                        GCC-acceptable frontend diagnostics 
+                                        (int/pointer conversions), treat 
+                                        __builtin_unreachable as a no-op, emit 
+                                        physical line numbers for witnesses, 
+                                        and avoid malloc/free in the 
+                                        fopen/fclose models. Set automatically 
+                                        by the SV-COMP wrapper.
+
+[1;36mArchitecture:[0m
+[1m  --no-arch[0m                             Don't set up an architecture
+[1m  --little-endian[0m                       Allow little-endian word-byte 
+                                        conversions
+[1m  --big-endian[0m                          Allow big-endian word-byte conversions
+[1m  --16[0m                                  Set width of machine word (default is 
+                                        64)
+[1m  --32[0m                                  Set width of machine word (default is 
+                                        64)
+[1m  --64[0m                                  Set width of machine word (default is 
+                                        64)
+[1m  --cheri mode[0m                          Enable CHERI-C in 'hybrid' or 'purecap'
+                                        mode (default is off)
+[1m  --cheri-uncompressed[0m                  Use full CHERI capabilities instead of 
+                                        the compressed format
+[1m  --i386-macos[0m                          Set MACOS/I386 architecture
+[1m  --ppc-macos[0m                           Set PPC/I386 architecture
+[1m  --i386-linux[0m                          Set Linux/I386 architecture (default)
+[1m  --i386-win32[0m                          Set Windows/I386 architecture
+
+[1;36mWitness:[0m
+[1m  --witness-output path[0m                 Generate the verification result 
+                                        witness in both Yaml and GraphML format
+[1m  --sarif-output { path | - }[0m           Generate a SARIF 2.1.0 report of the 
+                                        violation; use '-' for stdout. Each 
+                                        result is annotated with the matching 
+                                        CWE ids (CWE 4.20).
+[1m  --witness-output-graphml { path | - } Generate the verification result [0m
+                                        witness in GraphML format; use '-' for 
+                                        output to stdout
+[1m  --witness-output-yaml { path | - }[0m    Generate the verification result 
+                                        witness in Yaml format; use '-' for 
+                                        output to stdout
+[1m  --witness-producer arg[0m                Override the producer name in witness 
+                                        files
+[1m  --witness-programfile arg[0m             Override the program file name in 
+                                        witness files
+[1m  --validate-correctness-witness[0m        Validate the YAML correctness witness 
+                                        (2.0)
+[1m  --validate-violation-witness[0m          Validate the YAML violation witness 
+                                        (2.0)
+[1m  --witness <path>[0m                      Set the witness path
+[1m  --all-witnesses[0m                       After a property fails, enumerate 
+                                        further input vectors that also violate
+                                        it (until UNSAT or [1m--max-witnesses[0m is 
+                                        reached). Implies [1m--multi-property[0m.
+[1m  --max-witnesses n (=16)[0m               Cap the number of witnesses reported 
+                                        per property (default: 16; 0 = 
+                                        unlimited). Only meaningful with 
+                                        [1m--all-witnesses[0m.
+
+[1;36mOutput:[0m
+[1m  --output-goto arg[0m                     Export generated goto program
+[1m  --cex-output arg[0m                      Save the counterexample into a file or,
+                                        in multi-property mode, multiple files 
+                                        with name prefix 'N-' where 'N' is a 
+                                        decimal increasing from zero
+[1m  --file-output arg[0m                     Redirect all output to a file (no 
+                                        stdout/stderr)
+[1m  --goto2c[0m                              Translate the GOTO program to C
+[1m  --generate-testcase[0m                   If a solution is found, generates a 
+                                        testcase in XML
+[1m  --generate-pytest-testcase[0m            If a solution is found, generates a 
+                                        pytest testcase for Python programs
+[1m  --generate-ctest-testcase[0m             If a solution is found, generates CTest
+                                        testcases for C programs
+[1m  --generate-html-report[0m                If a violation is found, generates a 
+                                        HTML report
+[1m  --generate-json-report[0m                If a violation is found, generates a 
+                                        JSON report
+[1m  --result-only[0m                         Do not print the counter-example
+
+[1;36mFunction Contracts:[0m
+[1m  --enforce-contract fun[0m                Wrap function to check its contract 
+                                        (use "*" for all functions)
+[1m  --replace-call-with-contract fun[0m      Replace function calls with contract 
+                                        semantics (use "*" for all functions)
+[1m  --enforce-all-contracts[0m               Enforce contracts for all functions 
+                                        marked with __ESBMC_contract
+[1m  --replace-all-contracts[0m               Replace calls to all functions marked 
+                                        with __ESBMC_contract
+
+[1;36mBMC:[0m
+[1m  --unwind nr[0m                           Unwind nr times
+[1m  --unwindset L:nr,...[0m                  Unwind loop L with nr times (use 
+                                        [1m--show-loops[0m to get the loops info)
+[1m  --unwindsetname name:idx:nr,...[0m       Unwind loop idx (0-indexed) in function
+                                        name with nr times.
+                                        Syntax: func, N@ns@func, 
+                                        S@Class@method, file.c@func,
+                                                N@ns@S@Class@method, 
+                                        file.c@N@ns@S@Class@method
+                                        Also accepts Clang USR format (e.g., 
+                                        c:@F@func# or c:file.c@F@func#)
+                                        Example: [1m--unwindsetname[0m 
+                                        compute:0:10,N@math@sum:1:5
+                                        Use [1m--show-loops[0m to see available 
+                                        functions and loop indices
+[1m  --no-unwinding-assertions[0m             Do not generate unwinding assertions
+[1m  --no-remove-unreachable[0m               Disable the removal of unreachable code
+                                        in GOTO programs
+[1m  --no-remove-no-op[0m                     Disable the removal of NO-OP 
+                                        instructions in GOTO programs
+[1m  --partial-loops[0m                       Permit paths with partial loops
+[1m  --no-slice[0m                            Do not remove unused equations
+[1m  --multi-fail-fast n[0m                   Stop after first n VCC violations in 
+                                        multi-property mode
+[1m  --no-slice-name name[0m                  Disable slicing for all symbols 
+                                        generated with the given name
+[1m  --no-slice-id id[0m                      Disable slicing for the symbol with the
+                                        given id
+[1m  --goto-unwind[0m                         Unroll bounded loops at goto level
+[1m  --unlimited-goto-unwind[0m               Do not unroll bounded loops at goto 
+                                        level (need to enable [1m--goto-unwind[0m)
+[1m  --slice-assumes[0m                       Remove unused assume statements
+[1m  --skip-bmc[0m                            Do not perform bounded model checking
+[1m  --no-cache-asserts[0m                    Do not cache asserts that were already 
+                                        proven correct
+
+[1;36mIncremental BMC:[0m
+[1m  --incremental-bmc[0m                     Incremental loop unwinding verification
+[1m  --falsification[0m                       Incremental loop unwinding for bug 
+                                        searching
+[1m  --termination[0m                         Incremental loop unwinding assertion 
+                                        verification
+
+[1;36mk-induction:[0m
+[1m  --base-case[0m                           Check the base case
+[1m  --forward-condition[0m                   Check the forward condition
+[1m  --inductive-step[0m                      Check the inductive step
+[1m  --k-induction[0m                         Prove by k-induction
+[1m  --goto-contractor[0m                     Enable contractor-based interval 
+                                        refinements on goto level on asserts
+[1m  --goto-contractor-condition[0m           Enable contractor-based interval 
+                                        refinements on goto level on conditions
+[1m  --k-induction-parallel[0m                Prove by k-induction, running each step
+                                        on a separate process
+[1m  --k-step nr (=1)[0m                      Set k increment (default is 1)
+[1m  --max-k-step nr (=50)[0m                 Set max number of iteration (default is
+                                        50)
+[1m  --base-k-step nr (=1)[0m                 Start the base case from n step 
+                                        (default is 1)
+[1m  --show-cex[0m                            Print the counter-example produced by 
+                                        the inductive step
+[1m  --cex-only[0m                            Do not print the state trace
+[1m  --bidirectional[0m                       Search the inductive step 
+                                        counterexample for assignments
+[1m  --unlimited-k-steps[0m                   Set max number of iteration to UINT_MAX
+[1m  --max-inductive-step nr (=-1)[0m         Set max k value for the inductive step
+[1m  --loop-invariant[0m                      Verify using loop invariant + 
+                                        k-induction (combined mode)
+[1m  --loop-invariant-check[0m                Verify using loop invariant inductive 
+                                        check (standalone mode)
+[1m  --loop-frame-rule[0m                     Enable frame rule for loop invariant 
+                                        checking (snapshot-havoc-assume 
+                                        pattern, requires [1m--loop-invariant-chec[0m
+                                        k)
+[1m  --check-vacuity[0m                       After UNSAT discharge, re-solve path 
+                                        assumptions alone; if also UNSAT, 
+                                        report VERIFICATION UNKNOWN (vacuous 
+                                        discharge) instead of SUCCESSFUL. 
+                                        Default on when [1m--loop-invariant[0m or 
+                                        [1m--loop-invariant-check[0m is set.
+[1m  --no-vacuity-check[0m                    Disable the vacuity probe (overrides 
+                                        default-on behavior).
+
+[1;36mConcurrency and Scheduling:[0m
+[1m  --schedule[0m                            Use schedule recording approach
+[1m  --context-bound nr (=-1)[0m              Limit number of context switches for 
+                                        each thread
+[1m  --state-hashing[0m                       Enable state-hashing, prunes duplicate 
+                                        states
+[1m  --no-goto-merge[0m                       Do not merge gotos when restoring paths
+                                        after a context-switch
+[1m  --no-por[0m                              Do not do partial order reduction
+[1m  --cswitch-skip-readonly-globals[0m       Skip context switches on globals that 
+                                        are never written anywhere in the 
+                                        program (off by default)
+[1m  --all-runs[0m                            Check all interleavings, even if a bug 
+                                        was already found
+
+[1;36mSolver:[0m
+[1m  --list-solvers[0m                        List available solvers and exit
+[1m  --boolector[0m                           Use Boolector
+[1m  --z3[0m                                  Use Z3
+[1m  --z3-debug[0m                            Extracts Z3 dump and SMT2 formula
+[1m  --z3-debug-dump-file z3.log[0m           Name for Z3 dump file
+[1m  --z3-debug-smt-file log.smt2[0m          Name for Z3 smt2 file
+[1m  --mathsat[0m                             Use MathSAT
+[1m  --cvc[0m                                 Alias for [1m--cvc4[0m; this may change in 
+                                        the future to [1m--cvc5[0m
+[1m  --cvc4[0m                                Use CVC4
+[1m  --cvc5[0m                                Use CVC5
+[1m  --yices[0m                               Use Yices
+[1m  --bitwuzla[0m                            Use Bitwuzla (default)
+[1m  --bv[0m                                  Use solver with bit-vector arithmetic
+[1m  --ir[0m                                  Use solver with integer/real 
+                                        arithmetic. Integer/real have an 
+                                        unbounded range, overapproximating 
+                                        normal integers/reals while 
+                                        significantly boosting performance
+[1m  --ir-ieee[0m                             Use integer/real arithmetic with 
+                                        real-arithmetic enclosure constraints 
+                                        for floating-point operations
+[1m  --parallel-solving[0m                    Solve each VCC in parallel (this 
+                                        activates [1m--multi-property[0m)
+[1m  --smtlib[0m                              Use SMT lib format
+[1m  --default-solver <solver>[0m             Override default solver used if no 
+                                        concrete one is specified
+[1m  --non-supported-models-as-zero[0m        If ESBMC can't extract a 
+                                        type/expression from the solver, then 
+                                        the value will be set to zero
+[1m  --smtlib-solver-prog arg[0m              Path to the SMT-LIB solver executable
+[1m  --output <filename>[0m                   Output VCCs in SMT lib format to given 
+                                        file (or stdout if it is '-')
+[1m  --floatbv[0m                             Encode floating-point using the SMT 
+                                        floating-point theory (default)
+[1m  --fixedbv[0m                             Encode floating-point as fixed 
+                                        bit-vectors
+[1m  --fp2bv[0m                               Encode floating-point as bit-vectors 
+                                        (default for solvers that don't support
+                                        the SMT floating-point theory)
+[1m  --tuple-node-flattener[0m                Encode tuples using our tuple to node 
+                                        API
+[1m  --tuple-sym-flattener[0m                 Encode tuples using our tuple to symbol
+                                        API
+[1m  --array-flattener[0m                     Encode arrays using our array API
+[1m  --no-return-value-opt[0m                 Disable return value optimization to 
+                                        compute the stack size
+
+[1;36mIncremental SMT:[0m
+[1m  --smt-during-symex[0m                    Enable incremental SMT solving
+[1m  --smt-thread-guard[0m                    Check the thread guard during thread 
+                                        exploration
+[1m  --smt-symex-guard[0m                     Check conditional goto statements 
+                                        during symbolic execution
+[1m  --smt-symex-assert[0m                    Check assertion statements during 
+                                        symbolic execution
+[1m  --smt-symex-assume[0m                    Check assume statements during symbolic
+                                        execution
+
+[1;36mProperty checking:[0m
+[1m  --multi-property[0m                      Verify satisfiability of all claims of 
+                                        the current bound
+[1m  --no-standard-checks[0m                  Disable default checks
+[1m  --no-assertions[0m                       Ignore assertions
+[1m  --no-bounds-check[0m                     Do not do array bounds check
+[1m  --no-div-by-zero-check[0m                Do not do division by zero check
+[1m  --no-pointer-check[0m                    Do not do pointer check
+[1m  --no-align-check[0m                      Do not check pointer alignment
+[1m  --no-unlimited-scanf-check[0m            Do not do overflow check for 
+                                        scanf/fscanf with unlimited character 
+                                        width
+[1m  --no-vla-size-check[0m                   Do not check whether the size of VLAs 
+                                        overflows the available address space
+[1m  --no-abnormal-memory-leak[0m             Affects [1m--memory-leak-check[0m; if both 
+                                        are enabled, the check for memory leaks
+                                        is only performed for normal 
+                                        termination, that is, not for abort()
+[1m  --no-reachable-memory-leak[0m            Exclude still reachable objects from 
+                                        [1m--memory-leak-check[0m
+[1m  --printf-check[0m                        Enable pointer validation for printf 
+                                        arguments
+[1m  --nan-check[0m                           Check floating-point for NaN
+[1m  --is-instance-check[0m                   Enable runtime isinstance assertions 
+                                        for annotated code
+[1m  --memory-leak-check[0m                   Enable memory leak check
+[1m  --overflow-check[0m                      Enable arithmetic over- and underflow 
+                                        check
+[1m  --unsigned-overflow-check[0m             Enable arithmetic over- and underflow 
+                                        check for unsigned integers
+[1m  --ub-shift-check[0m                      Enable undefined behavior check on 
+                                        shift operations
+[1m  --clz-zero-check[0m                      Enable undefined behavior check on 
+                                        __builtin_clz of a zero argument
+[1m  --struct-fields-check[0m                 Enable over-sized read checks for 
+                                        struct fields
+[1m  --deadlock-check[0m                      Enable global and local deadlock check 
+                                        with mutex
+[1m  --data-races-check[0m                    Enable data races check
+[1m  --data-races-check-only[0m               Enable data races check and only focus 
+                                        on race checks to reduce thread 
+                                        interleaving
+[1m  --lock-order-check[0m                    Enable for lock acquisition ordering 
+                                        check
+[1m  --atomicity-check[0m                     Enable atomicity check at visible 
+                                        assignments
+[1m  --uninitialised-vars-check[0m            Enable check for reads of uninitialised
+                                        local variables (CWE-457)
+[1m  --unchecked-return-value-check[0m        Enable check for unchecked return 
+                                        values of fallible calls (CWE-252)
+[1m  --volatile-check[0m                      Enable check for volatile variable
+[1m  --stack-limit bits (=-1)[0m              Check if stack limit is respected
+[1m  --error-label label[0m                   Check if label is unreachable
+[1m  --force-malloc-success[0m                Do not check for malloc/new failure
+[1m  --force-realloc-success[0m               Do not check for realloc failure
+[1m  --malloc-zero-is-null[0m                 Force malloc(0) to return NULL
+[1m  --max-symbolic-realloc-copy nr (=128) Set maximum number of elements to copy [0m
+                                        symbolically in realloc (default is 
+                                        128)
+[1m  --enable-unreachability-intrinsic[0m     Enable unreach-call style checking: 
+                                        activates __ESBMC_unreachable() and 
+                                        treats reach_error()/__VERIFIER_error()
+                                        as error sentinels
+[1m  --conv-assert-to-assume[0m               Convert assertions for bounds and 
+                                        pointer checks into assumptions
+[1m  --unknown-method-args-check[0m           Check pointer type arguments passed to 
+                                        the unknown function call
+
+[1;36mInterval Analysis:[0m
+[1m  --interval-analysis[0m                   Enable interval analysis for integer 
+                                        and float variables and add assumes to 
+                                        the program
+[1m  --interval-analysis-dump[0m              Dump resulting intervals for the 
+                                        analysis
+[1m  --interval-analysis-csv-dump arg[0m      Dump resulting intervals for the 
+                                        analysis in a csv file
+[1m  --interval-analysis-wrapped[0m           Enable analysis using wrapped intervals
+                                        (disables Integers)
+[1m  --interval-analysis-arithmetic[0m        Enable interval arithmetic for integer 
+                                        variables (Integers and Wrapped)
+[1m  --interval-analysis-bitwise[0m           Enable interval bitwise for integer 
+                                        variables (Integers and Wrapped)
+[1m  --interval-analysis-modular[0m           Enable modular arithmetic for integer 
+                                        variables (Integers and Wrapped)
+[1m  --interval-analysis-simplify[0m          Enable assertion simplification during 
+                                        interval analysis (all)
+[1m  --interval-analysis-no-contract[0m       Disable use of contractors in abstract 
+                                        states (Integers, Reals)
+[1m  --interval-analysis-assume-asserts[0m    Propagate assertions as invariants 
+                                        during interval analysis (Integers, 
+                                        Reals)
+[1m  --interval-analysis-eval-assumptions[0m  Evaluate assumptions and guards as 
+                                        boolean operators to accelerate 
+                                        convergence (Integers, Reals)
+[1m  --interval-analysis-ibex-contractor[0m   Enable use of ibex contractors
+[1m  --interval-analysis-extrapolate[0m       Enable extrapolation in abstract states
+                                        (all)
+[1m  --interval-analysis-extrapolate-limit nr (=1)[0m
+                                        Set limit for reaching a fixpoint 
+                                        (default is 1)
+[1m  --interval-analysis-extrapolate-under-approximate [0m
+                                        Assume integers will not overflow 
+                                        (Integers)
+[1m  --interval-analysis-narrowing[0m         Enable narrowing in abstract states 
+                                        (Integers and Reals)
+[1m  --no-interval-symex-guard[0m             Disable interval-based guard pruning 
+                                        during symbolic execution (enabled by 
+                                        default)
+[1m  --interval-symex-assert[0m               Use interval-based assertion pruning 
+                                        during symbolic execution to skip 
+                                        assertions that are provably true under
+                                        the tracked intervals
+
+[1;36mCoverage options:[0m
+[1m  --assertion-coverage[0m                  Show the coverage of assertion 
+                                        statements
+[1m  --assertion-coverage-claims[0m           Enable assertion-coverage and show all 
+                                        claims, both reached and unreached
+[1m  --condition-coverage[0m                  This activates [1m--multi-property[0m, 
+                                        deactivates [1m--keep-verified-claims[0m, and
+                                        shows the coverage of condition 
+                                        statements
+[1m  --condition-coverage-claims[0m           Enable condition-coverage and shows the
+                                        instrumented claims
+[1m  --condition-coverage-rm[0m               Use '[1m--condition-coverage[0m' while 
+                                        disable '[1m--no-remove-unreachable[0m'
+[1m  --condition-coverage-claims-rm[0m        Use '[1m--condition-coverage-claims[0m' while
+                                        disable '[1m--no-remove-unreachable[0m'
+[1m  --no-cov-asserts[0m                      Do not count the guard in the 
+                                        assertions
+[1m  --cov-assume-asserts[0m                  Convert assertions to assumptions in 
+                                        coverage mode to preserve path 
+                                        constraints
+[1m  --branch-coverage[0m                     Show the coverage of branches
+[1m  --branch-coverage-claims[0m              Enable branch-coverage and shows all 
+                                        reached claims
+[1m  --branch-function-coverage[0m            Show the coverage of branches and 
+                                        function entry
+[1m  --branch-function-coverage-claims[0m     Enable branch-coverage-ext and shows 
+                                        all reached claims
+[1m  --k-path-coverage [=N(=-2147483648)][0m  Show the coverage of k-path witnesses 
+                                        (PathCrawler-style; Williams et al., 
+                                        EDCC 2005). N is the prefix depth 
+                                        (1..30); if omitted, tied to [1m--unwind[0m, 
+                                        falling back to 4 when [1m--unwind[0m is 
+                                        unset
+[1m  --k-path-coverage-claims[0m              Enable [1m--k-path-coverage[0m with default N
+                                        (use [1m--k-path-coverage[0m=N directly to 
+                                        override) and show all reached claims
+[1m  --k-path-witness-depth D (=8)[0m         Cap on post-simplification witness 
+                                        expression depth in [1m--k-path-coverage[0m; 
+                                        deeper witnesses are dropped (default 
+                                        8)
+[1m  --k-path-max-goals M (=10000)[0m         Per-function goal cap for 
+                                        [1m--k-path-coverage[0m; on overflow the 
+                                        instrumentation aborts rather than 
+                                        truncating (default 10000)
+[1m  --assign-param-nondet[0m                 Explicitly assign every function 
+                                        parameters to NONDET in function mode
+[1m  --cov-report-json[0m                     Output coverage report as JSON file 
+                                        (cov-report.json)
+
+[1;36mMiscellaneous options:[0m
+[1m  --memlimit limit[0m                      Configure memory limit, of form "100m" 
+                                        or "2g"; without suffix the default 
+                                        unit is 'm'
+[1m  --memstats[0m                            Print memory usage statistics
+[1m  --timeout t[0m                           Configure time limit, integer followed 
+                                        by {s,m,h}
+[1m  --enable-core-dump[0m                    Do not disable core dump output
+[1m  --no-simplify[0m                         Do not simplify any expression
+[1m  --no-propagation[0m                      Disable constant propagation
+[1m  --gcse[0m                                Adds intermediate variables to 
+                                        precompute common sub-expressions 
+                                        between assignments
+[1m  --add-symex-value-sets[0m                Enable value-set analysis for pointers 
+                                        and add assumes to the program
+[1m  --segfault-handler[0m                    Print stacktrace on segmentation fault
+
+[1;36mDEBUG options:[0m
+[1m  --double-assign-check[0m                 Check for duplicate SSA symbol 
+                                        assignments
+[1m  --no-pointer-relation-check[0m           Do not check whether pointers in order 
+                                        relations refer to the same object 
+                                        (unsound)
+[1m  --abort-on-recursion[0m                  Abort if the program contains recursion
+[1m  --ltl[0m                                 Enable Linear Temporal Logic property 
+                                        checking
+[1m  --break-at arg[0m                        Trigger a breakpoint at the given GOTO 
+                                        instruction number
+[1m  --direct-interleavings[0m                Use directed thread interleavings via 
+                                        intrinsics
+[1m  --show-ileave-points[0m                  Show instructions that access global 
+                                        variables and exit
+[1m  --print-stack-traces[0m                  Print all thread stack traces at each 
+                                        interleaving point
+[1m  --interactive-ileaves[0m                 Interactively choose thread scheduling 
+                                        at interleaving points
+
+[1;36mIREP2 migration (esbmc/esbmc#4715):[0m
+[1m  --irep2-bodies[0m                        Deprecated no-op (accepted for backward
+                                        compatibility). goto_convert always 
+                                        lowers function bodies through the 
+                                        IREP2 round-trip (migrate legacy codet 
+                                        → code_*2t → codet) since V.4.4; 
+                                        the legacy bypass and the 
+                                        [1m--no-irep2-bodies[0m escape hatch have 
+                                        been removed.

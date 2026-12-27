@@ -1,0 +1,10 @@
+{
+  "variantes": 7,
+  "hashes_80_preservados": true,
+  "por_status": {
+    "FAIL": 19,
+    "PASS": 33
+  },
+  "workers_com_erro": 0,
+  "nominais_com_erro": 1
+}

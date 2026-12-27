@@ -1,0 +1,26 @@
+{
+  "campaign": "CE05-F0",
+  "start": "2026-12-16T02:38:31.559135+00:00",
+  "commit": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "hypothesis": "6.170.34",
+  "property_sha256": "a3a47b8c0730a2bed5fae6eca369df0435cac1651460bd2fed416b3ec227e516",
+  "freeze_archive_sha256": "aa3e6a96adf19ecdd7d1ab79ecde834f65b9207f45450d7936036c10a9372d58",
+  "archive_sha256": "422be479877ce03490107f096faaaaea5d514b08afb841ad15ff3b82e1d5d731",
+  "sources_verified": 80,
+  "frozen_verified": 108,
+  "baseline_timeout_s": 60,
+  "cosmic_ray": "__HOME_02__/mestrado/ferramentas/cosmic-ray-venv/bin/cosmic-ray",
+  "planned_programs": 40,
+  "complete": true,
+  "end": "2026-12-16T02:40:19.495184+00:00",
+  "programs_processed": 40,
+  "baseline_counts": {
+    "PASS": 38,
+    "FAIL": 2
+  },
+  "sessions_initialized": 40,
+  "dumps_successful": 40,
+  "source_integrity_after": true,
+  "mutations_executed": 0
+}

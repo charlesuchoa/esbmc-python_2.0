@@ -1,0 +1,23 @@
+{
+  "fonte_registros_observados": "consolidacao_ce05/CE05-H4/RELATORIO_CE05-H4.md",
+  "fonte_resposta_historica": {
+    "arquivo": "releases_esbmc.json",
+    "sha256": "e2b4351f39ba8ca7c3db6ff4315c0a900dd7d940be2e048d7a1c4ba52008f81e",
+    "bytes": 339325
+  },
+  "versoes": [
+    {
+      "versao": "8.8.0",
+      "commit_observado": "63cdd6b913795b65e345b9f20748b5d86f6302b7",
+      "sha256_executavel_observado": "ff49af6b708bd0e5df3f6dd40f6db34f28dec3acee19812676e70414c934a0f1",
+      "registros_na_resposta_historica": []
+    },
+    {
+      "versao": "8.9.0",
+      "commit_observado": "90b1b58d16839b5de7a3698b1e9a14a6840c7a8c",
+      "sha256_executavel_observado": "6207f6462ba081245d54c539dbf1b428da430edd8b88c8f090328c2822912594",
+      "registros_na_resposta_historica": []
+    }
+  ],
+  "nota": "A resposta histórica foi preservada no acervo. Os commits e hashes observados são do ambiente experimental; não são inferidos de target_commitish. A ausência de uma tag na resposta histórica não indica sua inexistência."
+}

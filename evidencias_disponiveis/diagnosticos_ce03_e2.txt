@@ -9,7 +9,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P06/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P06/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -27,7 +27,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P07/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P07/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -45,7 +45,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P08/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P08/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -63,7 +63,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P11/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P11/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 4.018s
@@ -88,7 +88,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P13/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P13/sem_mutacao/modelo.py
 Converting
 ERROR: Module member 'pi' not found in module 'math'
 timeout: o comando monitorado despejou núcleo
@@ -106,7 +106,7 @@ Found 3 errors in 1 file (checked 1 source file)
 ESBMC version 8.4.0 64-bit x86_64 linux
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P14/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P14/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 4.005s
@@ -125,7 +125,7 @@ Building error trace
 [Counterexample]
 
 
-State 1 file /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P14/sem_mutacao/modelo.py line 8 column 0 thread 0
+State 1 file __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P14/sem_mutacao/modelo.py line 8 column 0 thread 0
 ----------------------------------------------------
   a = 2.000000e+0 (01000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001)
 
@@ -152,7 +152,7 @@ Found 5 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P20/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P20/sem_mutacao/modelo.py
 Converting
 ERROR: Module member 'pi' not found in module 'math'
 timeout: o comando monitorado despejou núcleo
@@ -169,7 +169,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P21/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P21/sem_mutacao/modelo.py
 Converting
 ERROR: Module member 'pi' not found in module 'math'
 timeout: o comando monitorado despejou núcleo
@@ -186,7 +186,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P21/corrigido_proposto/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P21/corrigido_proposto/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -210,7 +210,7 @@ Found 9 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P23/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P23/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 3.522s
@@ -241,7 +241,7 @@ Found 9 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P23/corrigido_proposto/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P23/corrigido_proposto/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -259,7 +259,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P27/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P27/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -277,7 +277,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P30/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P30/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -295,7 +295,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P32/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P32/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -313,7 +313,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P33/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P33/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 3.496s
@@ -339,7 +339,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P36/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P36/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -361,7 +361,7 @@ Found 7 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P37/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P37/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 3.497s
@@ -387,7 +387,7 @@ Found 3 errors in 1 file (checked 1 source file)
 
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P40/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/P40/sem_mutacao/modelo.py
 Converting
 ERROR: Module member 'pi' not found in module 'math'
 timeout: o comando monitorado despejou núcleo

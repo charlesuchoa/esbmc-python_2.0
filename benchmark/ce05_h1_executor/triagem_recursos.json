@@ -1,0 +1,25 @@
+{
+  "excluded": [
+    {
+      "case": "880_P04_lote_inicial",
+      "reason": "out_of_memory_error under 4 GiB cap"
+    },
+    {
+      "case": "880_P39_originais",
+      "reason": "out_of_memory_error under 4 GiB cap"
+    },
+    {
+      "case": "880_P06_lote_inicial",
+      "reason": "Z3 unknown: out of memory"
+    },
+    {
+      "case": "880_P07_lote_inicial",
+      "reason": "Z3 unknown: out of memory"
+    },
+    {
+      "case": "CE03-E3_P13",
+      "reason": "SIGKILL, unknown cause"
+    }
+  ],
+  "policy": "Resource exhaustion and timeouts are inconclusive, distinct from independently reproducible software errors. Unwinding and program counterexamples are not issue candidates."
+}

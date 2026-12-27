@@ -1,0 +1,54 @@
+{
+  "c": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-C_20261208T183131671959Z/resultados_ce03_c.csv",
+    "sha256": "367fd49fd20f5a471aad3b6846ce95dbc4967a74854b3e393601c184a38d312c"
+  },
+  "d": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-D_20261208T191927195465Z/resultados_ce03_d.csv",
+    "sha256": "f5dec3d0e757489ef9f91fa0ee29d79ffd797a9130edf6f1c83f85e8039310ab"
+  },
+  "e": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/resultados_ce03_e.csv",
+    "sha256": "5b397fa102dc40abfacfefc58703d331a6ead6e21175f62a0bf05bd3f32b627c"
+  },
+  "e2": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E2_20261208T202621629903Z/resultados_ce03_e2.csv",
+    "sha256": "b7a62df90c11d8b33174fc93db11c332cec7f5fb4b6495e1f3257c7aa1cae5d0"
+  },
+  "e3": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E3_20261208T220229139543Z/resultados_ce03_e3.csv",
+    "sha256": "36c1c34e16289a74062055834e600b739a7fc6b5829c60816c8dddb5c38dd47b"
+  },
+  "f": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-F_20261208T222053235299Z/resultados_ce03_f.csv",
+    "sha256": "d6b10b59d2bed735fc31e580fb31a397e8c465bf9e1f30bd9be71b782a215cbe"
+  },
+  "manifesto": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/documentacao/manifesto.csv",
+    "sha256": "0c3715a30bd08c0d74df2781ab7f7d4336fc25913cb82174fff007f085f2102d"
+  },
+  "ce02": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/esbmc/analises/CE02_20261121T223048299538Z_POS/classificacao_revisada.csv",
+    "sha256": "eea35c9135af6cf9c314f2042ee0e33a5dd9943e0b669be0f6847bd43f2ace7d"
+  },
+  "historico": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/consolidacao_global/CG01-C4A-R1_20261207T154807842429010Z/matriz_cg01_c4a.csv",
+    "sha256": "f7dac4b842a80cbae085fae431e71e18be42b63c8e2be47e4a6cf49129ddbf9a"
+  },
+  "repro": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/consolidacao_global/CG01-C4B_20261207T164344727494710Z/matriz_cg01_c4b.csv",
+    "sha256": "51c9aeadbca006d7f9857fd97e1eb64f0b265163aced871c66ecdcfa8278f50b"
+  },
+  "fjson": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-F_20261208T222053235299Z/resultados_ce03_f.json",
+    "sha256": "e313db97d3db665953d5caeabbac52dfdedda1279a4039af63dc47d5e1ff12ec"
+  },
+  "inventario": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/consolidado/CE04-A-R1_20261208T224535254613Z/inventario_global.csv",
+    "sha256": "2e6a7f160b76491ae55daa2990467d5aa142fb96e36646a73efd82c50b95ec68"
+  },
+  "auditoria": {
+    "arquivo": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/consolidado/CE04-A-R1_20261208T224535254613Z/resumo_ce04_a_r1.json",
+    "sha256": "08fd064514807964451ee9306c78032fac03113e2eaf899c1f66bcad8700f008"
+  }
+}

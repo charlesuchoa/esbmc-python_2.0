@@ -1,0 +1,27 @@
+CE05-H2b — confirmação focalizada na release 8.9, antes das issues
+H2 auditada: 627/627 hashes, 36/36 casos, 6 famílias confirmadas na 8.8;
+4 delas mantiveram texto/retorno em duas execuções 8.9. F01 e A00
+mantiveram mensagens mas passaram de rc 254 a rc 6, sem nova repetição.
+Este pacote não refaz a campanha inteira: 14 entradas (17 execuções
+iniciais), incluindo 2 repetições 8.9 de F01, A00, H01; 8 controles 8.9;
+3 candidatos manuais para tentar reduzir Z00. Se um candidato Z00 mantiver
+a assinatura 134, o menor será confirmado duas vezes em ambas as versões.
+H01 é um diagnóstico de sort envolvendo struct_type_complex observado
+uma vez na 8.9, não uma reprodução de SIGSEGV.
+Configuração: as mesmas versões exatas 8.8/8.9 e Python 3.12.3 do H2,
+4 GiB RLIMIT_AS, 60 s ou 120 s para H01. O executor valida SHA-256 do
+binário 8.9 recém-auditado, além do binário 8.8. Não instala nem altera
+ferramentas, programas, repositório ou issues.
+
+cd "$HOME/mestrado/benchmark_verificacao_python_v1"
+unzip -n "$HOME/Downloads/CE05-H2b_executor.zip" -d "$PWD/ce05_h2b_executor"
+.venv/bin/python ce05_h2b_executor/ce05_h2b.py --preflight
+.venv/bin/python ce05_h2b_executor/ce05_h2b.py --run
+
+O caminho da 8.9 foi obtido do pacote H2:
+$HOME/mestrado/ferramentas/esbmc-8.9/release/release/bin/esbmc
+Se necessário, --esbmc89 /caminho/completo.
+Só executar se PREFLIGHT PASS. Enviar SOMENTE o arquivo
+CE05-H2b_<carimbo>_evidencias.tar.gz emitido por ARQUIVO_FINAL.
+Validação local: 14 casos, sintaxe/hash e smoke tests CPython auxiliar
+PASS; sem execução real ESBMC no ambiente auxiliar.

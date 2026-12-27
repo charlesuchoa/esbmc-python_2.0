@@ -1,0 +1,15 @@
+Verificação auxiliar CE05-H1 (não constitui resultados oficiais ESBMC):
+- Sintaxe Python do controlador e dos 18 arquivos de fonte incorporados: PASS.
+- Hash dos 18 arquivos incorporados versus plan.json: PASS.
+- Integridade do corpus de 80 fontes extraídas do pacote auditado CE05-C:
+  PASS, 80/80 hashes do manifesto congelado.
+- Seis sondas CPython (Python auxiliar 3.12.16, não 3.12.3 oficial): PASS
+  nos testes concretos, incluindo uma entrada por função verificar.
+- Classificador: 13 exemplos de logs/retornos sintéticos, PASS.
+- Distinção de mudança de rc e exaustão de memória: PASS.
+- Busca de modelo por hash exato: PASS em fixture sintético.
+- Redução limitada, preservação da assertiva e da assinatura simulada,
+  duas confirmações simuladas e verificação do tar.gz: PASS.
+- Sem ESBMC nem GNU time disponíveis no ambiente auxiliar; portanto não
+  foram executados os experimentos ESBMC oficiais. A validação real é
+  responsabilidade da execução CE05-H1 no Ubuntu do autor.

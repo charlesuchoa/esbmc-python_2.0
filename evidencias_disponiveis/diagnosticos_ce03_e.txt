@@ -3,7 +3,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P06/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P06/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -15,7 +15,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P07/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P07/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -27,7 +27,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P08/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P08/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -39,7 +39,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P11/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P11/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 1.900s
@@ -58,7 +58,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P13/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P13/sem_mutacao/modelo.py
 Converting
 ERROR: Module member 'pi' not found in module 'math'
 timeout: o comando monitorado despejou núcleo
@@ -70,7 +70,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
 ESBMC version 8.4.0 64-bit x86_64 linux
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P14/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P14/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 1.912s
@@ -89,7 +89,7 @@ Building error trace
 [Counterexample]
 
 
-State 1 file /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P14/sem_mutacao/modelo.py line 8 column 0 thread 0
+State 1 file __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P14/sem_mutacao/modelo.py line 8 column 0 thread 0
 ----------------------------------------------------
   a = 2.000000e+0 (01000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001)
 
@@ -108,7 +108,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P20/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P20/sem_mutacao/modelo.py
 Converting
 ERROR: Module member 'pi' not found in module 'math'
 timeout: o comando monitorado despejou núcleo
@@ -119,7 +119,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P21/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P21/sem_mutacao/modelo.py
 Converting
 ERROR: Module member 'pi' not found in module 'math'
 timeout: o comando monitorado despejou núcleo
@@ -130,7 +130,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P21/corrigido_proposto/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P21/corrigido_proposto/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -142,7 +142,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P23/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P23/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 1.443s
@@ -161,7 +161,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P23/corrigido_proposto/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P23/corrigido_proposto/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -173,7 +173,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P27/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P27/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -185,7 +185,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P30/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P30/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -197,7 +197,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P32/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P32/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -209,7 +209,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P33/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P33/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 1.435s
@@ -229,7 +229,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P36/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P36/sem_mutacao/modelo.py
 Converting
 terminate called after throwing an instance of 'nlohmann::json_abi_v3_11_3::detail::type_error'
   what():  [json.exception.type_error.305] cannot use operator[] with a string argument with null
@@ -241,7 +241,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P37/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P37/sem_mutacao/modelo.py
 Converting
 Generating GOTO Program
 GOTO program creation time: 1.431s
@@ -261,7 +261,7 @@ Warning: mypy not found on PATH; type checking will be skipped.
   Install with: pip install mypy  or  pipx install mypy
 
 Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
-Parsing /home/charlesuchoa/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P40/sem_mutacao/modelo.py
+Parsing __HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE03-E_20261208T194652380859Z/P40/sem_mutacao/modelo.py
 Converting
 ERROR: Module member 'pi' not found in module 'math'
 timeout: o comando monitorado despejou núcleo

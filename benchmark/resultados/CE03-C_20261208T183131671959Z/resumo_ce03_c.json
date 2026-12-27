@@ -1,0 +1,62 @@
+{
+  "campanha": "CE03-C",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "plataforma": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+  "programas_distintos": 56,
+  "execucoes_previstas": 168,
+  "execucoes_realizadas": 168,
+  "timeout_s": 30,
+  "resultados_por_ferramenta": {
+    "python": {
+      "ERRO_EXECUCAO": 3,
+      "EXECUCAO_SEM_EXCECAO": 53
+    },
+    "bandit": {
+      "NO_FINDINGS": 56
+    },
+    "flake8": {
+      "NO_FINDINGS": 31,
+      "FINDINGS": 25
+    }
+  },
+  "resultados_por_variante": {
+    "python": {
+      "mutante": {
+        "ERRO_EXECUCAO": 3,
+        "EXECUCAO_SEM_EXCECAO": 13
+      },
+      "original_referencia": {
+        "EXECUCAO_SEM_EXCECAO": 16
+      },
+      "sem_mutacao": {
+        "EXECUCAO_SEM_EXCECAO": 24
+      }
+    },
+    "bandit": {
+      "mutante": {
+        "NO_FINDINGS": 16
+      },
+      "original_referencia": {
+        "NO_FINDINGS": 16
+      },
+      "sem_mutacao": {
+        "NO_FINDINGS": 24
+      }
+    },
+    "flake8": {
+      "mutante": {
+        "NO_FINDINGS": 10,
+        "FINDINGS": 6
+      },
+      "original_referencia": {
+        "NO_FINDINGS": 10,
+        "FINDINGS": 6
+      },
+      "sem_mutacao": {
+        "FINDINGS": 13,
+        "NO_FINDINGS": 11
+      }
+    }
+  },
+  "programas_base_modificados": false
+}

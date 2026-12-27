@@ -1,0 +1,61 @@
+===== DATA DA AUDITORIA =====
+2026-12-14T20:03:18-04:00
+===== ESBMC VERSION =====
+ESBMC version 8.4.0 64-bit x86_64 linux
+===== ESBMC GIT HASH =====
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+ESBMC built from  no-hash 2026-07-14 12:59:33.365909 by buildd@lcy02-amd64-037 (dirty tree)
+ESBMC version 8.4.0 64-bit x86_64 linux
+===== SOLVERS DISPONIVEIS =====
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Available solvers: smtlib z3 smtlib
+ESBMC version 8.4.0 64-bit x86_64 linux
+===== SHA256 DO EXECUTAVEL =====
+e4337a2d9df2d3b95803cc8890fcc7c91635cc44c14c0e2018a116c519c9c9be  /usr/bin/esbmc
+===== BIBLIOTECAS VINCULADAS =====
+	linux-vdso.so.1 (0x00007ffca8d4d000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x000071e99e200000)
+	libz3.so.4 => /lib/x86_64-linux-gnu/libz3.so.4 (0x000071e99d200000)
+	libboost_program_options.so.1.83.0 => /lib/x86_64-linux-gnu/libboost_program_options.so.1.83.0 (0x000071e9a0280000)
+	libboost_filesystem.so.1.83.0 => /lib/x86_64-linux-gnu/libboost_filesystem.so.1.83.0 (0x000071e9a025d000)
+	libyaml-cpp.so.0.8 => /lib/x86_64-linux-gnu/libyaml-cpp.so.0.8 (0x000071e9a0214000)
+	libfmt.so.9 => /lib/x86_64-linux-gnu/libfmt.so.9 (0x000071e9a01f1000)
+	libclang-cpp.so.18.1 => /lib/x86_64-linux-gnu/libclang-cpp.so.18.1 (0x000071e999400000)
+	libLLVM.so.18.1 => /lib/x86_64-linux-gnu/libLLVM.so.18.1 (0x000071e991c00000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x000071e99e517000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000071e9a01c3000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000071e991800000)
+	/lib64/ld-linux-x86-64.so.2 (0x000071e9a02d7000)
+	libffi.so.8 => /lib/x86_64-linux-gnu/libffi.so.8 (0x000071e9a01b5000)
+	libedit.so.2 => /lib/x86_64-linux-gnu/libedit.so.2 (0x000071e99e4dd000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x000071e9a0199000)
+	libzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x000071e999346000)
+	libtinfo.so.6 => /lib/x86_64-linux-gnu/libtinfo.so.6 (0x000071e99e4a9000)
+	libxml2.so.2 => /lib/x86_64-linux-gnu/libxml2.so.2 (0x000071e991a1e000)
+	libbsd.so.0 => /lib/x86_64-linux-gnu/libbsd.so.0 (0x000071e99e493000)
+	libicuuc.so.74 => /lib/x86_64-linux-gnu/libicuuc.so.74 (0x000071e991400000)
+	liblzma.so.5 => /lib/x86_64-linux-gnu/liblzma.so.5 (0x000071e99e1ce000)
+	libmd.so.0 => /lib/x86_64-linux-gnu/libmd.so.0 (0x000071e9a0188000)
+	libicudata.so.74 => /lib/x86_64-linux-gnu/libicudata.so.74 (0x000071e98f600000)
+===== PACOTE ESBMC =====
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Nome           Versão       Arquitectura Descrição
++++-==============-============-============-=================================================
+ii  esbmc          8.4.0+dfsg-1 amd64        Efficient SMT-based Context-Bounded Model Checker
+===== VERSOES DISPONIVEIS VIA APT =====
+esbmc:
+  Instalado: 8.4.0+dfsg-1
+  Candidato: 8.4.0+dfsg-1
+  Tabela de versão:
+ *** 8.4.0+dfsg-1 500
+        500 https://ppa.launchpadcontent.net/esbmc/esbmc/ubuntu noble/main amd64 Packages
+        100 /var/lib/dpkg/status
+===== Z3 =====
+Z3 version 4.8.12 - 64 bit
+===== MYPY =====
+__HOME_02__/mestrado/benchmark_verificacao_python_v1/.venv/bin/mypy
+mypy 1.9.0 (compiled: yes)
+===== PYTHON =====
+Python 3.12.3

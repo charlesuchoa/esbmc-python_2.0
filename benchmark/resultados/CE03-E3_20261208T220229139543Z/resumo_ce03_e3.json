@@ -1,0 +1,17 @@
+{
+  "total": 18,
+  "por_status": {
+    "SIGABRT": 5,
+    "SUCCESS": 10,
+    "SIGKILL_CAUSA_INDETERMINADA": 1,
+    "FAIL": 2
+  },
+  "por_tipo": {
+    "ESTRUTURAL": 11,
+    "ESPECIALIZADO": 5,
+    "PROJECAO": 2
+  },
+  "tempo_acumulado_s": 276.107866,
+  "timeout_s": 60,
+  "divergencias": 0
+}

@@ -1,0 +1,45 @@
+{
+  "campaign": "CE05-E",
+  "start": "2026-12-16T01:38:01.101661+00:00",
+  "complete": true,
+  "base_commit": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "root": "__HOME_02__/mestrado/benchmark_verificacao_python_v1",
+  "repo": "__HOME_02__/mestrado/esbmc-python_2.0",
+  "freeze": "__HOME_02__/mestrado/congelamento_ce05_e_20261216T013002Z",
+  "archive_sha256": "aa3e6a96adf19ecdd7d1ab79ecde834f65b9207f45450d7936036c10a9372d58",
+  "freeze_manifest_sha256": "ae223ff48449950e1a4989429f7b598187f57e57f66e3bef336c692446128137",
+  "binary": "__HOME_02__/mestrado/ferramentas/esbmc-8.8/release/release/bin/esbmc",
+  "binary_sha256": "ff49af6b708bd0e5df3f6dd40f6db34f28dec3acee19812676e70414c934a0f1",
+  "version": "ESBMC version 8.8.0 64-bit x86_64 linux",
+  "python": "/usr/bin/python3",
+  "python_version": "Python 3.12.3",
+  "core_tools": {
+    "/usr/bin/time": "time (GNU Time) UNKNOWN",
+    "/usr/bin/timeout": "timeout (GNU coreutils) 9.4",
+    "/usr/bin/prlimit": "prlimit de util-linux 2.39.3"
+  },
+  "timeout_s": 900,
+  "kill_after_s": 5,
+  "unwind": 20,
+  "address_space_bytes": 4294967296,
+  "solver": "Z3 (versão efetiva nos logs)",
+  "floatbv": true,
+  "multi_property": false,
+  "planned_runs": 32,
+  "cwd": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE05-E_20261216T013801092076Z/snapshot",
+  "environment": {
+    "PATH": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin",
+    "LC_ALL": "C",
+    "LANG": "C",
+    "PYTHONHASHSEED": "0",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "note": "Modelos instrumentados históricos; resultados não equivalem a verificação integral dos programas.",
+  "source_integrity_after": true,
+  "end": "2026-12-16T01:43:54.615361+00:00",
+  "completed_runs": 32,
+  "counts": {
+    "FAILED_REVISAR_PROPRIEDADE": 17,
+    "SUCCESSFUL": 15
+  }
+}

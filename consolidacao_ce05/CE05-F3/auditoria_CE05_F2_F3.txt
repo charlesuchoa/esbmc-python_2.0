@@ -1,0 +1,104 @@
+AUDITORIA E CONSOLIDAÇÃO DA CAMPANHA CE05-F — CE05-F3
+UFAM / PPGEE — Verificação Híbrida de Programas Python
+Data: 16/12/2026 (Manaus)
+
+1. IDENTIFICAÇÃO E INTEGRIDADE
+Commit histórico: 627443ad57a5a8c967d7e0fe84c1926db0179451
+Propriedade congelada CE03-D — SHA-256: a3a47b8c0730a2bed5fae6eca369df0435cac1651460bd2fed416b3ec227e516
+Python 3.12.3 | Hypothesis 6.170.34 | Cosmic Ray 8.9.0
+Seed 20261208 | max_examples=1000 | timeout=60 s | mutações de primeira ordem.
+CE05-F0 SHA-256 do pacote: 0c10177233ee30dbfb19cb868cb036a912b872a01900122c3596fb3c7d6f06ee
+CE05-F1 SHA-256 do pacote: 04b54ad78744c562a47061917becb4ae267e33bf710dc09a18c4d18b0e4f7ae4
+CE05-F2 SHA-256 do pacote: 3dd5b4bd3366a935f6cfdeb742d96d84a2469da0a50b7c82345b442c68586c63
+
+2. AUDITORIA INDEPENDENTE (SEM EXECUTAR MUTANTES)
+CE05-F0: 668/668 hashes; 40 bases SQLite e 4.389 work orders conciliados.
+CE05-F1: 2.362/2.362 hashes; 179 resultados individuais conciliados.
+CE05-F2: 55.780/55.780 hashes; 3.962 checkpoints conciliados.
+Cobertura dos manifestos completa, com verificação das fontes, diffs, identificadores, JSON/CSV e hashes por checkpoint.
+F1 e F2 possuem conjuntos de jobs disjuntos; a união é exatamente o universo elegível de F0 (4.141 IDs).
+P01/P35 não foram repetidos na CE05-F2; 36 originais restantes tiveram baseline revalidada.
+38/38 rechecks passaram. P18 registra 300 chamadas, coincidentes com F0; não se força 1.000 quando a estratégia finita encerra antes.
+Os artefatos históricos replicados, versões registradas e propriedades congeladas coincidem byte a byte com F0/F1.
+A integridade do repositório de 80 fontes foi declarada pelo runner no ambiente histórico; foram verificadas independentemente as cópias no pacote e as referências de hashes, não o Git local do pesquisador.
+
+3. UNIVERSO EXPERIMENTAL E RESULTADOS
+40 originais, 38 PASS e 2 FAIL (P21, P23).
+4.389 candidatos gerados, 248 excluídos por baseline FAIL (P21: 125; P23: 123).
+4.141 elegíveis, todos processados (179 piloto + 3.962 ampliação).
+Classificação | F1 | F2 | Consolidado
+KILLED       | 10 | 600 | 610
+SURVIVED     | 164 | 2.748 | 2.912
+INCONCLUSIVE | 5 | 613 | 618
+TOOL_ERROR   | 0 | 1 | 1
+TIMEOUT      | 0 | 0 | 0
+Não há APPLY_ERROR, INVALID_MUTANT ou NO_CHANGE. Pendências de execução: 0.
+Tempo F1: 280,605 s; F2: 6.000,116 s; total: 6.280,720 s (aprox. 1 h 44 min 41 s).
+Chamadas registradas nos workers dos mutantes: 3.019.206; o caso TOOL_ERROR não tem worker JSON.
+
+4. MÉTRICAS E CRITÉRIOS
+K/(K+S) = 610/3.522 = 17,31970471% (escore condicionado aos resultados conclusivos).
+K/N_elegíveis = 610/4.141 = 14,73074137% (fração detectada em todo o universo elegível).
+Resolução: 3.522/4.141 = 85,05191983%. Inconclusivos: 618/4.141 = 14,92393142%; erro: 1/4.141 = 0,02414876%.
+38/38 programas elegíveis tiveram ao menos um mutante KILLED.
+Média não ponderada dos escores condicionais por programa: 18.42%; mediana: 12.13%.
+Menor P03: 1/75 = 1,33%; maior P11: 62/78 = 79,49%.
+Não se assume equivalência de sobreviventes, nem se convertem inconclusivos em KILLED.
+Os 16 defeitos semeados manualmente constituem outra campanha; não misturar denominadores nem atribuir os 610 KILLED à abordagem híbrida completa: aqui somente Hypothesis e propriedades congeladas foram avaliados sobre mutantes Cosmic Ray.
+
+5. DIAGNÓSTICO DE INCONCLUSIVOS E ERRO
+Os 618 INCONCLUSIVE apresentam TypeError no traceback; a maioria por operadores bit a bit sobre operandos float, int/float ou complexos. O worker congelado exclui essa categoria de falhas da classificação KILLED quando tratada isoladamente.
+P37, job 521aa55d29744032be122e9aeb7a0341; core/ReplaceUnaryOperator_USub_Invert, occurrence 0.
+O parâmetro padrão coef=-0.004 foi alterado para coef=~0.004. Python avalia o argumento padrão durante a definição da função; o TypeError ocorre em runpy.run_path, antes do teste Hypothesis e da produção do worker JSON. O estado formalmente registrado permanece TOOL_ERROR; não há evidência de defeito da infraestrutura externa nem de teste concluído.
+73 KILLED registraram ExceptionGroup de múltiplas falhas. O JSON do worker guarda apenas o último contraexemplo; o traceback mantém os demais. Exemplo P37 cd8a87d681104c5cbd5a25f714f1ecf0: AssertionError e TypeError em entradas distintas; mantém-se KILLED por violação documentada da propriedade.
+Tipos do último contraexemplo dos 610 KILLED: AssertionError=483, OverflowError=21, TypeError=1, ValueError=6, ZeroDivisionError=99. Esses números não são contagens completas de exceções em grupos.
+Não foi alterado o protocolo congelado. Se futuramente houver análise de sensibilidade com TypeError, deve ser etapa suplementar pré-especificada, separada dos resultados originais.
+
+6. RESULTADOS POR PROGRAMA
+Programa | baseline | gerados | elegíveis | mortos | sobreviventes | inconcl. | erro | excluídos | MS cond. (%)
+P01 | PASS | 85 | 85 | 6 | 74 | 5 | 0 | 0 | 7.50
+P02 | PASS | 159 | 159 | 15 | 129 | 15 | 0 | 0 | 10.42
+P03 | PASS | 75 | 75 | 1 | 74 | 0 | 0 | 0 | 1.33
+P04 | PASS | 113 | 113 | 10 | 83 | 20 | 0 | 0 | 10.75
+P05 | PASS | 167 | 167 | 17 | 130 | 20 | 0 | 0 | 11.56
+P06 | PASS | 155 | 155 | 18 | 117 | 20 | 0 | 0 | 13.33
+P07 | PASS | 174 | 174 | 22 | 132 | 20 | 0 | 0 | 14.29
+P08 | PASS | 156 | 156 | 54 | 62 | 40 | 0 | 0 | 46.55
+P09 | PASS | 176 | 176 | 18 | 133 | 25 | 0 | 0 | 11.92
+P10 | PASS | 141 | 141 | 60 | 36 | 45 | 0 | 0 | 62.50
+P11 | PASS | 114 | 114 | 62 | 16 | 36 | 0 | 0 | 79.49
+P12 | PASS | 82 | 82 | 4 | 68 | 10 | 0 | 0 | 5.56
+P13 | PASS | 125 | 125 | 7 | 108 | 10 | 0 | 0 | 6.09
+P14 | PASS | 57 | 57 | 22 | 13 | 22 | 0 | 0 | 62.86
+P15 | PASS | 82 | 82 | 8 | 64 | 10 | 0 | 0 | 11.11
+P16 | PASS | 84 | 84 | 10 | 59 | 15 | 0 | 0 | 14.49
+P17 | PASS | 74 | 74 | 9 | 50 | 15 | 0 | 0 | 15.25
+P18 | PASS | 78 | 78 | 17 | 61 | 0 | 0 | 0 | 21.79
+P19 | PASS | 99 | 99 | 4 | 90 | 5 | 0 | 0 | 4.26
+P20 | PASS | 73 | 73 | 9 | 54 | 10 | 0 | 0 | 14.29
+P21 | FAIL | 125 | 0 | 0 | 0 | 0 | 0 | 125 | N/A
+P22 | PASS | 86 | 86 | 16 | 50 | 20 | 0 | 0 | 24.24
+P23 | FAIL | 123 | 0 | 0 | 0 | 0 | 0 | 123 | N/A
+P24 | PASS | 123 | 123 | 9 | 79 | 35 | 0 | 0 | 10.23
+P25 | PASS | 85 | 85 | 6 | 73 | 6 | 0 | 0 | 7.59
+P26 | PASS | 68 | 68 | 9 | 49 | 10 | 0 | 0 | 15.52
+P27 | PASS | 103 | 103 | 9 | 74 | 20 | 0 | 0 | 10.84
+P28 | PASS | 128 | 128 | 31 | 87 | 10 | 0 | 0 | 26.27
+P29 | PASS | 130 | 130 | 4 | 121 | 5 | 0 | 0 | 3.20
+P30 | PASS | 75 | 75 | 18 | 42 | 15 | 0 | 0 | 30.00
+P31 | PASS | 84 | 84 | 15 | 59 | 10 | 0 | 0 | 20.27
+P32 | PASS | 89 | 89 | 10 | 71 | 8 | 0 | 0 | 12.35
+P33 | PASS | 110 | 110 | 11 | 84 | 15 | 0 | 0 | 11.58
+P34 | PASS | 82 | 82 | 6 | 71 | 5 | 0 | 0 | 7.79
+P35 | PASS | 94 | 94 | 4 | 90 | 0 | 0 | 0 | 4.26
+P36 | PASS | 123 | 123 | 10 | 98 | 15 | 0 | 0 | 9.26
+P37 | PASS | 131 | 131 | 19 | 71 | 40 | 1 | 0 | 21.11
+P38 | PASS | 99 | 99 | 6 | 73 | 20 | 0 | 0 | 7.59
+P39 | PASS | 153 | 153 | 28 | 114 | 11 | 0 | 0 | 19.72
+P40 | PASS | 109 | 109 | 26 | 53 | 30 | 0 | 0 | 32.91
+
+7. CONCLUSÃO E PARECER
+CE05-F0/F1/F2 auditadas e consolidadas; CE05-F3 concluída sem reexecução de mutantes.
+O escore de mutação mede a capacidade de detecção do conjunto de propriedades congelado no universo elegível e sob o protocolo definido. O número de sobreviventes sinaliza potenciais lacunas no poder discriminativo; não demonstra que todos sejam defeitos não detectados, pois equivalência não foi determinada.
+Próxima etapa recomendada: incorporar os resultados ao capítulo experimental da dissertação, discutir ameaças à validade e preservar a separação entre defeitos semeados, mutações automáticas e verificações formais.
+Limitação: não houve execução independente de ferramentas ou acesso à máquina original; a auditoria confrontou integralmente as evidências fornecidas e as referências imutáveis.

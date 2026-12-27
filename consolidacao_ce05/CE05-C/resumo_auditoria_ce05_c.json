@@ -1,0 +1,338 @@
+{
+  "campaign": "CE05-C",
+  "archive": "CE05-C_20261217T021013310638Z_evidencias.tar.gz",
+  "archive_sha256": "f0b08c5df182495c102022b8ca0ed2293045ef8e23b4fafb9cf6dac52ada6357",
+  "manifest_hashes_verified": 1503,
+  "archive_files": 1504,
+  "source_hashes_verified": 80,
+  "same_executor_and_inputs": true,
+  "commit_reported": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "versions_reported": {
+    "python": "3.12.3",
+    "bandit": "1.9.4",
+    "flake8": "7.5.0",
+    "hypothesis": "6.170.34"
+  },
+  "dependencies_identical_to_reference": true,
+  "platform_reported": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "start_utc": "2026-12-17T02:10:13.310794+00:00",
+  "end_utc": "2026-12-17T02:11:16.828481+00:00",
+  "controller_duration_s_reported": 63.474974,
+  "completed_runs": 224,
+  "historical_matches": 224,
+  "historical_divergences": 0,
+  "hypothesis_call_counts_equal_n": 56,
+  "hypothesis_witnesses_equal_n": 18,
+  "hypothesis_witnesses_total": 18,
+  "hypothesis_fail_types": {
+    "ZeroDivisionError": 1,
+    "AssertionError": 17
+  },
+  "hypothesis_fail_ids": [
+    {
+      "id": "P01",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          1.0,
+          1.0
+        ],
+        "tipo": "ZeroDivisionError",
+        "mensagem": "float division by zero"
+      }
+    },
+    {
+      "id": "P02",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          0.0,
+          1000.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P03",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          100.0,
+          100.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P04",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          100.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P05",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P09",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P12",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          0.5
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P15",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          110.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P18",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          1500
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P21",
+      "variante": "sem_mutacao",
+      "testemunha": {
+        "entradas": [
+          0.0,
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P22",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          200.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P23",
+      "variante": "sem_mutacao",
+      "testemunha": {
+        "entradas": [
+          1000.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P25",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          1000.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P28",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          4.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P31",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          0.0,
+          0.0,
+          0.0,
+          2.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P35",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P38",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          0.0,
+          1.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    },
+    {
+      "id": "P39",
+      "variante": "mutante",
+      "testemunha": {
+        "entradas": [
+          10.0,
+          0.0
+        ],
+        "tipo": "AssertionError",
+        "mensagem": "Propriedade violada"
+      }
+    }
+  ],
+  "python_exceptions": [
+    {
+      "id": "P01",
+      "variante": "mutante",
+      "exception": "ZeroDivisionError: float division by zero"
+    },
+    {
+      "id": "P31",
+      "variante": "mutante",
+      "exception": "ZeroDivisionError: float division by zero"
+    },
+    {
+      "id": "P35",
+      "variante": "mutante",
+      "exception": "ZeroDivisionError: float division by zero"
+    }
+  ],
+  "flake8_codes": {
+    "E501": 22,
+    "E741": 15
+  },
+  "flake8_paired_diagnostics_identical": true,
+  "by_tool": {
+    "python": {
+      "n": 56,
+      "status": {
+        "ERRO_EXECUCAO": 3,
+        "EXECUCAO_SEM_EXCECAO": 53
+      },
+      "historical_matches": 56,
+      "historical_divergences": 0,
+      "achados": null,
+      "chamadas": null,
+      "controller_total_s": 1.120219,
+      "controller_media_s": 0.020004,
+      "controller_max_s": 0.022505,
+      "gnu_time_total_s": 0.62,
+      "rss_max_kib": 9728,
+      "historical_total_s": 1.095945,
+      "historical_rss_max_kib": 10112
+    },
+    "bandit": {
+      "n": 56,
+      "status": {
+        "NO_FINDINGS": 56
+      },
+      "historical_matches": 56,
+      "historical_divergences": 0,
+      "achados": 0,
+      "chamadas": null,
+      "controller_total_s": 11.044637,
+      "controller_media_s": 0.197226,
+      "controller_max_s": 0.244221,
+      "gnu_time_total_s": 10.7,
+      "rss_max_kib": 27520,
+      "historical_total_s": 10.78253,
+      "historical_rss_max_kib": 27776
+    },
+    "flake8": {
+      "n": 56,
+      "status": {
+        "NO_FINDINGS": 31,
+        "FINDINGS": 25
+      },
+      "historical_matches": 56,
+      "historical_divergences": 0,
+      "achados": 37,
+      "chamadas": null,
+      "controller_total_s": 7.817172,
+      "controller_media_s": 0.139592,
+      "controller_max_s": 0.153529,
+      "gnu_time_total_s": 7.44,
+      "rss_max_kib": 20592,
+      "historical_total_s": 7.638738,
+      "historical_rss_max_kib": 20972
+    },
+    "hypothesis": {
+      "n": 56,
+      "status": {
+        "FAIL": 18,
+        "PASS": 38
+      },
+      "historical_matches": 56,
+      "historical_divergences": 0,
+      "achados": null,
+      "chamadas": 40021,
+      "controller_total_s": 40.795364,
+      "controller_media_s": 0.728489,
+      "controller_max_s": 2.450359,
+      "gnu_time_total_s": 40.41,
+      "rss_max_kib": 88672,
+      "historical_total_s": 41.15702,
+      "historical_rss_max_kib": 88960
+    }
+  },
+  "no_timeout_or_tool_error": true,
+  "result": "PASS",
+  "scope": "Auditoria documental e de integridade dos resultados recebidos; não é nova execução independente das ferramentas."
+}

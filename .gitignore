@@ -4,3 +4,8 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .env
+
+# Configurações e saídas locais
+/config/ambientes.json
+/config/ambientes.local.json
+/resultados/

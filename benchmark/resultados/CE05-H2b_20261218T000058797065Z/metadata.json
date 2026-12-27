@@ -1,0 +1,87 @@
+{
+  "campaign": "CE05-H2b",
+  "parent_sha256": "02e85b5d36b4f93a6fe61a329e2dba1f4f54dd831fb0a6635319e287d513cdfc",
+  "versions": {
+    "8.8": {
+      "path": "__HOME_02__/mestrado/ferramentas/esbmc-8.8/release/release/bin/esbmc",
+      "sha256": "ff49af6b708bd0e5df3f6dd40f6db34f28dec3acee19812676e70414c934a0f1",
+      "version": {
+        "argv": [
+          "__HOME_02__/mestrado/ferramentas/esbmc-8.8/release/release/bin/esbmc",
+          "--version"
+        ],
+        "rc": 0,
+        "stdout": "ESBMC version 8.8.0 64-bit x86_64 linux\n",
+        "stderr": ""
+      },
+      "git_hash": {
+        "argv": [
+          "__HOME_02__/mestrado/ferramentas/esbmc-8.8/release/release/bin/esbmc",
+          "--git-hash"
+        ],
+        "rc": 0,
+        "stdout": "ESBMC version 8.8.0 64-bit x86_64 linux\n",
+        "stderr": "Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nESBMC built from  63cdd6b913795b65e345b9f20748b5d86f6302b7 2026-11-23 19:28:21.747552 by runner@runnervmeozm8\n"
+      }
+    },
+    "8.9": {
+      "path": "__HOME_02__/mestrado/ferramentas/esbmc-8.9/release/release/bin/esbmc",
+      "sha256": "6207f6462ba081245d54c539dbf1b428da430edd8b88c8f090328c2822912594",
+      "version": {
+        "argv": [
+          "__HOME_02__/mestrado/ferramentas/esbmc-8.9/release/release/bin/esbmc",
+          "--version"
+        ],
+        "rc": 0,
+        "stdout": "ESBMC version 8.9.0 64-bit x86_64 linux\n",
+        "stderr": ""
+      },
+      "git_hash": {
+        "argv": [
+          "__HOME_02__/mestrado/ferramentas/esbmc-8.9/release/release/bin/esbmc",
+          "--git-hash"
+        ],
+        "rc": 0,
+        "stdout": "ESBMC version 8.9.0 64-bit x86_64 linux\n",
+        "stderr": "Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc\nESBMC built from  90b1b58d16839b5de7a3698b1e9a14a6840c7a8c 2026-12-16 20:08:13.029121 by runner@runnervmdxvd2\n"
+      }
+    }
+  },
+  "python": {
+    "argv": [
+      "/usr/bin/python3.12",
+      "--version"
+    ],
+    "rc": 0,
+    "stdout": "Python 3.12.3\n",
+    "stderr": ""
+  },
+  "source_integrity": {
+    "expected": 80,
+    "errors": []
+  },
+  "rlimit_as": 4294967296,
+  "repo_head": {
+    "argv": [
+      "git",
+      "-C",
+      "__HOME_02__/mestrado/esbmc-python_2.0",
+      "rev-parse",
+      "HEAD"
+    ],
+    "rc": 0,
+    "stdout": "627443ad57a5a8c967d7e0fe84c1926db0179451\n",
+    "stderr": ""
+  },
+  "uname": {
+    "argv": [
+      "uname",
+      "-a"
+    ],
+    "rc": 0,
+    "stdout": "Linux charlesuchoa-linux 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+    "stderr": ""
+  },
+  "timeout_s": 60,
+  "historical_retest_timeout_s": 120
+}

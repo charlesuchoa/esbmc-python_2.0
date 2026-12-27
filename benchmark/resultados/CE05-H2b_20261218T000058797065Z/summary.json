@@ -1,0 +1,15 @@
+{
+  "campaign": "CE05-H2b",
+  "complete": true,
+  "planned_screen_measurements": 17,
+  "records": 17,
+  "selected_Z00_candidate": null,
+  "repo_integrity_after": {
+    "expected": 80,
+    "errors": []
+  },
+  "snapshots_intact": true,
+  "esbmc88_intact": true,
+  "esbmc89_intact": true,
+  "scope": "Confirmation of observed new exit codes; 8.9 controls; exploratory new complex sort and shorter Z00 candidates. No publication."
+}

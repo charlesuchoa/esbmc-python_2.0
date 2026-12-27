@@ -1,0 +1,18 @@
+{
+  "total": 56,
+  "por_variante": {
+    "mutante": {
+      "FAIL": 16
+    },
+    "original_referencia": {
+      "PASS": 16
+    },
+    "sem_mutacao": {
+      "PASS": 22,
+      "FAIL": 2
+    }
+  },
+  "seed": 20261208,
+  "max_examples": 1000,
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]"
+}

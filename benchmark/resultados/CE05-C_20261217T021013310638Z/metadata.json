@@ -1,0 +1,50 @@
+{
+  "campaign": "CE05-C",
+  "commit_referencia": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "commit_local": "627443ad57a5a8c967d7e0fe84c1926db0179451",
+  "commit_igual_referencia": true,
+  "git_status_tracked": "",
+  "repo": "__HOME_02__/mestrado/esbmc-python_2.0",
+  "python_executable": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/.venv/bin/python",
+  "versions": {
+    "python": "3.12.3",
+    "bandit": "1.9.4",
+    "flake8": "7.5.0",
+    "hypothesis": "6.170.34"
+  },
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "python_full": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "historical_requirements_missing": [],
+  "extra_requirements": [],
+  "planned_cases": 56,
+  "planned_runs": 224,
+  "source_hashes_verified": 80,
+  "frozen_worker_sha256": "a3a47b8c0730a2bed5fae6eca369df0435cac1651460bd2fed416b3ec227e516",
+  "timeouts_s": {
+    "python": 30,
+    "bandit": 30,
+    "flake8": 30,
+    "hypothesis": 60
+  },
+  "kill_after_s": 5,
+  "hypothesis_seed": 20261208,
+  "max_examples": 1000,
+  "historical_reference_sha256": "652d60030514668b695dd7369646450575fafc3403471366ac5b80f7a4785d12",
+  "static_configuration": "Bandit JSON, arquivo isolado; Flake8 --isolated, formato default",
+  "execution_directory": "snapshot independente; programas não alterados",
+  "environment_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONHASHSEED": "0",
+    "LC_ALL": "C",
+    "LANG": "C"
+  },
+  "start": "2026-12-17T02:10:13.310794+00:00",
+  "complete": true,
+  "output": "__HOME_02__/mestrado/benchmark_verificacao_python_v1/resultados/CE05-C_20261217T021013310638Z",
+  "end": "2026-12-17T02:11:16.828481+00:00",
+  "completed_runs": 224,
+  "source_integrity_after": true,
+  "frozen_worker_integrity_after": true,
+  "error": null
+}

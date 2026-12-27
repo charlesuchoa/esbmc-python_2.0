@@ -1,0 +1,77 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing ambiente/CE05-A/teste_simbolico_invalido.py
+Converting
+Generating GOTO Program
+GOTO program creation time: 1.154s
+GOTO program processing time: 0.009s
+Starting Bounded Model Checking
+Symex completed in: 0.004s (138 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 126 assignments)
+Generated 3 VCC(s), 3 remaining after simplification (12 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 2.666s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file ambiente/CE05-A/teste_simbolico_invalido.py line 1 column 0 thread 0
+----------------------------------------------------
+  tensao = 6.695976e+0 (01000000 00011010 11001000 10101101 11011000 00000000 01110111 10100110)
+
+State 2 file ambiente/CE05-A/teste_simbolico_invalido.py line 1 column 0 thread 0
+----------------------------------------------------
+  resistencia = 2.219116e+0 (01000000 00000001 11000000 11000000 00000000 00000000 01001111 01010000)
+
+State 3 file ambiente/CE05-A/teste_simbolico_invalido.py line 4 column 12 function verificar thread 0
+----------------------------------------------------
+  corrente = 3.017406e+0 (01000000 00001000 00100011 10100110 00000011 11001101 01011100 01000101)
+
+State 4 file ambiente/CE05-A/teste_simbolico_invalido.py line 5 column 12 function verificar thread 0
+----------------------------------------------------
+Violated property:
+  file ambiente/CE05-A/teste_simbolico_invalido.py line 5 column 12 function verificar
+  assertion corrente <= 1.0
+  corrente <= 1.0
+
+
+** Results:
+ambiente/CE05-A/teste_simbolico_invalido.py
+  NOT CHECKED  [global.assertion.1]     line 0  uncaught exception
+ambiente/CE05-A/teste_simbolico_invalido.py, function verificar
+  NOT CHECKED  [verificar.assertion.1]  line 4  uncaught exception: ZeroDivisionError
+  FAILED       [verificar.assertion.2]  line 5  assertion corrente <= 1.0
+
+** 1 of 3 properties failed, 2 not checked
+   (this mode stops at the first violation; use --multi-property for a verdict on every property)
+
+VERIFICATION FAILED
+ESBMC version 8.8.0 64-bit x86_64 linux
+Command exited with non-zero status 1
+	Command being timed: "timeout --kill-after=5s 120s __HOME_02__/mestrado/ferramentas/esbmc-8.8/release/release/bin/esbmc ambiente/CE05-A/teste_simbolico_invalido.py --python /usr/bin/python3 --z3 --floatbv --function verificar --assign-param-nondet --unwind 5 --color never"
+	User time (seconds): 3.77
+	System time (seconds): 0.11
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 161808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45601
+	Voluntary context switches: 6
+	Involuntary context switches: 50
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 14848
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+EXIT_CODE=1

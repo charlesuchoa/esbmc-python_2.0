@@ -1,0 +1,7 @@
+PASS: 224 registros planejados; referência por chave/hash íntegra.
+PASS: 80 fontes de teste conferidas com SHA-256 congelados; 16 mutantes manuais reconstruídos byte a byte.
+PASS: teste auxiliar CPython (não medição oficial) reproduziu 56/56 estados: {'ERRO_EXECUCAO': 3, 'EXECUCAO_SEM_EXCECAO': 53}
+PASS: interferência em um dos 80 arquivos rejeitada.
+PASS: classificação de saídas, erros, inconclusivos e limites temporais (fixtures sintéticas).
+PASS: integração simulada de logs, recursos, comparação, manifesto e empacotamento.
+Python local: 3.12.16

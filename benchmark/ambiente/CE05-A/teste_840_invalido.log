@@ -1,0 +1,67 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing ambiente/CE05-A/teste_simbolico_invalido.py
+Converting
+Generating GOTO Program
+GOTO program creation time: 3.468s
+GOTO program processing time: 0.020s
+Starting Bounded Model Checking
+Symex completed in: 0.001s (77 assignments)
+Caching time: 0.001s (removed 0 assertions)
+Slicing time: 0.000s (removed 71 assignments)
+Generated 1 VCC(s), 1 remaining after simplification (6 assignments)
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.8.12
+Runtime decision procedure: 2.320s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file ambiente/CE05-A/teste_simbolico_invalido.py line 1 column 0 thread 0
+----------------------------------------------------
+  tensao = 1.500000e+0 (00111111 11111000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 2 file ambiente/CE05-A/teste_simbolico_invalido.py line 1 column 0 thread 0
+----------------------------------------------------
+  resistencia = 1.000000 (00111111 11110000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 3 file ambiente/CE05-A/teste_simbolico_invalido.py line 4 column 12 function verificar thread 0
+----------------------------------------------------
+  corrente = 1.500000e+0 (00111111 11111000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 4 file ambiente/CE05-A/teste_simbolico_invalido.py line 5 column 12 function verificar thread 0
+----------------------------------------------------
+Violated property:
+  file ambiente/CE05-A/teste_simbolico_invalido.py line 5 column 12 function verificar
+  assertion corrente <= 1.000000
+  corrente <= 1.000000
+
+
+VERIFICATION FAILED
+ESBMC version 8.4.0 64-bit x86_64 linux
+Command exited with non-zero status 1
+	Command being timed: "timeout --kill-after=5s 120s /usr/bin/esbmc ambiente/CE05-A/teste_simbolico_invalido.py --python /usr/bin/python3 --z3 --floatbv --function verificar --assign-param-nondet --unwind 5 --color never"
+	User time (seconds): 5.77
+	System time (seconds): 0.16
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 228520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 66020
+	Voluntary context switches: 12
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 21256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+EXIT_CODE=1

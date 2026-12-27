@@ -1,0 +1,3 @@
+# Limitações
+
+Os 16 defeitos semeados foram detectados por Hypothesis e ESBMC instrumentado; não há ganho quantitativo da união sobre Hypothesis. Propriedades e domínios diferem. A instrumentação não prova o programa integral; P31 usa obrigações composicionais. Seis programas têm resultado formal inconclusivo. FAIL bruto em E/E2 para P14 é exceção, não violação matemática confirmada. SIGKILL de P13 tem causa indeterminada. P21/P23 são limitações de modelos físicos simplificados; P35 tem instabilidade numérica adicional. Correção numérica P35 não verificada formalmente. Cinco reproduções históricas confirmadas em CG01-C4B; onze revisadas historicamente. Ausência de achados estáticos não garante segurança.

@@ -1,26 +1,51 @@
-# Benchmark de verificação híbrida de programas Python
+# Verificação híbrida de programas Python
 
-Autor: Francisco Charles Uchoa de Lima — UFAM/PPGEE.
+Artefatos da dissertação **Verificação híbrida de programas Python: análise estática, testes baseados em propriedades e bounded model checking**.
 
-**Pacote preliminar de publicação**, não é a cópia integral do repositório experimental. Os 80 códigos-base foram conferidos contra o manifesto (40 originais e 40 do lote, 56 casos distintos). Os relatórios históricos disponíveis foram preservados em `evidencias_disponiveis/`, sem reconstruir logs ausentes. Caminhos absolutos nos relatórios são históricos e podem não existir nesta cópia.
+Francisco Charles Uchoa de Lima — Programa de Pós-Graduação em Engenharia Elétrica, Universidade Federal do Amazonas (PPGEE/UFAM).
 
-## Execução (Ubuntu, Python 3.12.3)
+## Objetivo e escopo
+
+Avaliar experimentalmente a complementaridade entre análise estática (Bandit e Flake8), testes baseados em propriedades (Hypothesis) e bounded model checking (ESBMC-Python), empregando programas de Engenharia Elétrica e Eletrônica. O estudo caracteriza o uso das ferramentas e suas limitações observadas; não propõe alterações no ESBMC.
+
+- 40 programas originais e 40 arquivos do lote inicial, 56 casos distintos e 16 defeitos semeados manualmente. Os 80 arquivos congelados são preservados byte a byte.
+- CE05-C: 224 execuções previstas e concluídas; as propriedades do Hypothesis detectaram os 16 defeitos semeados, com 16 originais pareados aprovados.
+- CE05-D: verificação de 56 programas completos; CE05-E: 32 modelos instrumentados. Resultados sobre modelos instrumentados não equivalem a provas integrais dos programas.
+- CE05-F/G: 4.389 mutantes automáticos gerados; 248 excluídos devido a violações na baseline, 4.141 elegíveis, dos quais 610 mortos, 2.912 sobreviventes, 618 inconclusivos e um erro de ferramenta. O mutation score condicionado a resultados conclusivos foi 17,32% (610/3.522); a proporção de mortos entre todos os elegíveis foi 14,73% (610/4.141). Esses indicadores avaliam as propriedades do Hypothesis, não toda a metodologia híbrida. A equivalência dos sobreviventes não foi determinada.
+- CE05-H: sete reprodutores confirmados em ESBMC 8.9, quatro relatos publicados no repositório oficial; os casos não submetidos também são documentados. Não se infere que sejam sete defeitos independentes ou que os mantenedores tenham confirmado as causas.
+
+## Organização dos artefatos
+
+| Diretório ou arquivo | Conteúdo |
+| --- | --- |
+| `originais/`, `lote_inicial/` | Conjuntos de programas congelados |
+| `scripts/`, `ambiente/`, `config/` | Executores e configuração |
+| `evidencias_disponiveis/` | Evidências históricas selecionadas |
+| `benchmark/` | Complementos experimentais, modelos, executores e resultados resumidos |
+| `consolidacao_ce05/` | Consolidações das campanhas C, F3, G e H |
+| `REPRODUCAO.md` | Integridade, configuração e instruções de execução |
+| `NOTA_ARTEFATOS.md` | Proveniência e limites do acervo |
+| `SHA256SUMS_PUBLICACAO.txt` | Manifesto da árvore de divulgação, exceto o próprio manifesto |
+
+## Execução inicial
+
+A partir da raiz do repositório, em Ubuntu com Python 3.12.3 (ambiente experimental de referência):
 
 ```bash
-cd benchmark_verificacao_python_v1
+sha256sum -c SHA256SUMS_PUBLICACAO.txt
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r ambiente/requirements.txt
-sha256sum -c SHA256SUMS.txt
-python originais/01_lei_de_ohm_circuito_cc.py
-python lote_inicial/01_lei_de_ohm_circuito_cc.py
-python -u scripts/ce03_d.py
+python scripts/configurar_ambiente.py
+python scripts/executar.py --ferramenta python --conjunto originais --id 01 --timeout 30
+python scripts/executar.py --ferramenta python --conjunto lote_inicial --id 01 --timeout 30
 ```
 
-O mutante P01 pode terminar com exceção esperada. CE03-D usa seed 20261208, max_examples=1000 e propriedades definidas no script. CE03-F: `python -u scripts/ce03_f.py`. CE03-E: `python -u scripts/ce03_e.py`, exige ESBMC 8.4.0 no PATH, /usr/bin/python3 e GNU time/timeout. Mypy 1.9.0 foi introduzido em E2 (`python -m pip install mypy==1.9.0`). Não confundir Z3 do sistema com solver interno. E3 depende dos modelos históricos de E2 e não é executável integralmente nesta cópia. Scripts CE04 dependem da árvore histórica completa. Os comandos não foram executados neste ambiente para validar reprodução integral. Resultados novos são gravados em resultados/ com timestamps.
+A primeira execução deve concluir normalmente; a segunda deve registrar ZeroDivisionError. Trata-se de demonstração de execução, não de nova medição da campanha nem de prova formal. Consulte [REPRODUCAO.md](REPRODUCAO.md) antes de executar outras técnicas.
 
-## Evidências e lacunas
+## Relatos no ESBMC
 
-Os CSV/JSON e diagnósticos disponíveis incluem resultados e contraexemplos registrados. Não há garantia de armazenamento de cada entrada gerada pelo Hypothesis. Faltam os diretórios históricos completos com modelos, comandos e logs individuais, e os scripts CE03-C e CE03-E2 não estão disponíveis como arquivos independentes nesta cópia. Para completar, recuperar a árvore local original ou o ZIP CE04-DEF final. Não publicar antes de revisar dados privados, licenças e referências de caminhos. Não há licença atribuída automaticamente.
+C01 [#12386](https://github.com/esbmc/esbmc/issues/12386), H01 [#12387](https://github.com/esbmc/esbmc/issues/12387), R00 [#12388](https://github.com/esbmc/esbmc/issues/12388) e Z00 [#12389](https://github.com/esbmc/esbmc/issues/12389). A situação registrada em 17/12/2026 está no [relatório CE05-H.4](consolidacao_ce05/CE05-H4/RELATORIO_CE05-H4.md). As referências dos binários observados estão em [referências ESBMC](benchmark/ambiente/CE05-A/referencias_releases_esbmc.json).
 
-Resultados: 16/16 defeitos semeados detectados por Hypothesis e pelos modelos instrumentados (síntese histórica); 34/40 IDs com resultados conclusivos em propriedades instrumentadas. Não constitui prova integral dos programas nem ganho quantitativo sobre Hypothesis isolado.
+## Citação e dados
+
+Metadados de citação: [CITATION.cff](CITATION.cff). O depósito complementar de evidências volumosas é uma etapa distinta; o DOI será indicado somente após sua disponibilização. Não se pressupõe que todos os arquivos históricos estejam nesta árvore.

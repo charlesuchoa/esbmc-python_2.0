@@ -1,0 +1,70 @@
+CE05-H.2 — VALIDAÇÃO DOS REPRODUTORES E COMPARATIVO DE VERSÕES
+PPGEE/UFAM — Charles Uchôa — 17/12/2026
+
+A CE05-H1 foi auditada: 534 hashes e 41 execuções, quatro candidatos
+reduzidos confirmados duas vezes. AUDITORIA_CE05-H1.md contém a análise.
+O pacote CE05-H2 contém 36 entradas: 7 âncoras observadas, 16 candidatos
+manuais, 8 controles e 5 retestes históricos. As hipóteses manuais NÃO são
+evidências ESBMC até a execução no Ubuntu do autor.
+
+A release v8.9 saiu em 16/12/2026. Para atender ao orientador sem misturar
+versões, recomenda-se manter o ESBMC 8.8 original e baixar a release v8.9
+(a página oficial lista Assets; escolher Linux x86_64):
+https://github.com/esbmc/esbmc/releases/tag/v8.9
+Extraia em pasta separada, por exemplo ~/mestrado/ferramentas/esbmc-8.9.
+Localize o binário:
+  find "$HOME/mestrado/ferramentas/esbmc-8.9" -type f -name esbmc
+Defina ESBMC89 com o caminho COMPLETO encontrado (não o diretório).
+  ESBMC89="/caminho/completo/para/esbmc"
+  "$ESBMC89" --version
+  "$ESBMC89" --git-hash
+O executor valida o commit oficial 90b1b58d16839b5de7a3698b1e9a14a6840c7a8c,
+a versão 8.9, registra o SHA-256 do binário e mantém a 8.8.0 intacta.
+O pacote não baixa nem instala automaticamente a release.
+
+EXECUÇÃO
+  cd "$HOME/mestrado/benchmark_verificacao_python_v1"
+  unzip -n "$HOME/Downloads/CE05-H2_executor.zip" -d "$PWD/ce05_h2_executor"
+  .venv/bin/python ce05_h2_executor/ce05_h2.py --preflight --esbmc89 "$ESBMC89"
+  .venv/bin/python ce05_h2_executor/ce05_h2.py --run --esbmc89 "$ESBMC89"
+
+Se não conseguir instalar 8.9, pode executar sem --esbmc89, mas o
+comparativo com a versão atual ficará pendente; informe na devolução.
+Opcional: --esbmc84 /caminho/binário/8.4 captura ajuda e versão histórica.
+PREFLIGHT PASS é obrigatório; não contornar erros alterando o corpus.
+
+A execução usa os perfis registrados na CE05-H1, 4 GiB RLIMIT_AS;
+60 s por entrada, 120 s para os cinco retestes históricos explícitos
+--floatbv --unwind 20. Esses retestes não equivalem à chamada histórica
+sem unwind; a comparação 8.8 vs 8.9 usa o mesmo perfil para cada entrada.
+Para cada família será selecionado o candidato de menor tamanho em bytes
+dentre os casos com código de saída, diagnóstico exato e smoke test
+CPython bem-sucedido, excluindo controles. Duas confirmações adicionais.
+Não se garante minimalidade global, nem equivalência semântica.
+Versão 8.9 avalia âncoras, retestes históricos e candidatos 8.8 confirmados;
+para cada assinatura exata na 8.9 realiza nova repetição. Ausência da
+assinatura não prova fix (pode haver outro diagnóstico ou timeout).
+Controles avaliam hipóteses de construção, não são aceitos como candidatos.
+As assinaturas FP e RM+FP do Z3 são comparadas separadamente.
+
+A duração varia com os timeouts. A campanha não modifica os 80 programas,
+não executa git push, não publica issues e preserva stdout/stderr,
+comandos, tempo/RSS, códigos de retorno, hashes e metadados de versões.
+O pacote criado é verificado por manifesto SHA-256.
+
+Quando retornar ARQUIVO_FINAL=..., envie SOMENTE:
+  CE05-H2_<carimbo>_evidencias.tar.gz
+O próximo passo será auditoria dos resultados e preparação das issues em
+inglês, após checagem de duplicatas. A busca inicial por mensagens exatas
+não permitiu concluir inexistência de duplicatas.
+
+VALIDAÇÃO AUXILIAR
+36/36 arquivos compilados, hashes conferidos e smoke tests CPython
+bem-sucedidos na versão auxiliar (3.12.16). Classificador e critérios
+de assinatura/retorno testados com dados sintéticos. Não há ESBMC nem
+GNU time disponíveis neste ambiente auxiliar; nenhuma confirmação
+experimental ESBMC foi feita para os novos candidatos.
+O teste simulado de orquestração também confirmou a seleção do candidato
+mais curto, controle bem-sucedido, duas repetições, reteste 8.9 e arquivo
+final com hashes. Resultados sintéticos não foram incorporados como
+medições.

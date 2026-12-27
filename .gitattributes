@@ -1,0 +1,3 @@
+# Preserve exact bytes of scientific CSV artifacts.
+# Required for SHA-256 reproducibility.
+*.csv -text

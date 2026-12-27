@@ -1,0 +1,133 @@
+{
+  "completed_runs": 224,
+  "complete": true,
+  "by_tool": {
+    "python": {
+      "n": 56,
+      "status": {
+        "ERRO_EXECUCAO": 3,
+        "EXECUCAO_SEM_EXCECAO": 53
+      },
+      "by_variant": {
+        "mutante": {
+          "ERRO_EXECUCAO": 3,
+          "EXECUCAO_SEM_EXCECAO": 13
+        },
+        "original_referencia": {
+          "EXECUCAO_SEM_EXCECAO": 16
+        },
+        "sem_mutacao": {
+          "EXECUCAO_SEM_EXCECAO": 24
+        }
+      },
+      "findings": null,
+      "property_calls": null,
+      "wall_total_s": 0.62,
+      "wall_measured_n": 56,
+      "controller_wall_total_s": 1.120219,
+      "wall_max_s": 0.02,
+      "max_rss_kib": 9728,
+      "rss_measured_n": 56,
+      "historical_matches": 56,
+      "historical_divergences": 0,
+      "infrastructure_or_timeout_n": 0
+    },
+    "bandit": {
+      "n": 56,
+      "status": {
+        "NO_FINDINGS": 56
+      },
+      "by_variant": {
+        "mutante": {
+          "NO_FINDINGS": 16
+        },
+        "original_referencia": {
+          "NO_FINDINGS": 16
+        },
+        "sem_mutacao": {
+          "NO_FINDINGS": 24
+        }
+      },
+      "findings": 0,
+      "property_calls": null,
+      "wall_total_s": 10.7,
+      "wall_measured_n": 56,
+      "controller_wall_total_s": 11.044637,
+      "wall_max_s": 0.24,
+      "max_rss_kib": 27520,
+      "rss_measured_n": 56,
+      "historical_matches": 56,
+      "historical_divergences": 0,
+      "infrastructure_or_timeout_n": 0
+    },
+    "flake8": {
+      "n": 56,
+      "status": {
+        "NO_FINDINGS": 31,
+        "FINDINGS": 25
+      },
+      "by_variant": {
+        "mutante": {
+          "NO_FINDINGS": 10,
+          "FINDINGS": 6
+        },
+        "original_referencia": {
+          "NO_FINDINGS": 10,
+          "FINDINGS": 6
+        },
+        "sem_mutacao": {
+          "FINDINGS": 13,
+          "NO_FINDINGS": 11
+        }
+      },
+      "findings": 37,
+      "property_calls": null,
+      "wall_total_s": 7.44,
+      "wall_measured_n": 56,
+      "controller_wall_total_s": 7.817172,
+      "wall_max_s": 0.15,
+      "max_rss_kib": 20592,
+      "rss_measured_n": 56,
+      "historical_matches": 56,
+      "historical_divergences": 0,
+      "infrastructure_or_timeout_n": 0
+    },
+    "hypothesis": {
+      "n": 56,
+      "status": {
+        "FAIL": 18,
+        "PASS": 38
+      },
+      "by_variant": {
+        "mutante": {
+          "FAIL": 16
+        },
+        "original_referencia": {
+          "PASS": 16
+        },
+        "sem_mutacao": {
+          "PASS": 22,
+          "FAIL": 2
+        }
+      },
+      "findings": null,
+      "property_calls": 40021,
+      "wall_total_s": 40.41,
+      "wall_measured_n": 56,
+      "controller_wall_total_s": 40.795364,
+      "wall_max_s": 2.44,
+      "max_rss_kib": 88672,
+      "rss_measured_n": 56,
+      "historical_matches": 56,
+      "historical_divergences": 0,
+      "infrastructure_or_timeout_n": 0
+    }
+  },
+  "historical_matches": 224,
+  "historical_divergences": 0,
+  "note": "IGUAL compara status e contagem de achados; chamadas, testemunhas e custos são informados separadamente.",
+  "duration_controller_s": 63.474974,
+  "source_integrity_after": true,
+  "frozen_worker_integrity_after": true,
+  "error": null
+}
